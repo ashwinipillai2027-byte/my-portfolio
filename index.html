@@ -1,0 +1,1804 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Ashwini Pillai | People &amp; Culture Portfolio</title>
+    <meta
+      name="description"
+      content="People & Culture portfolio for Ashwini Shreedharan Pillai: HRBP, People Analytics, and Organisation Design."
+    />
+
+    <!-- Link-preview Open Graph & Twitter meta -->
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://ashwini-pillai-portfolio.netlify.app/" />
+    <meta property="og:title" content="Ashwini Pillai | People &amp; Culture Portfolio" />
+    <meta
+      property="og:description"
+      content="HRBP, People Analytics, and Organisation Design across Think School, Goodfellows India, and Younity."
+    />
+    <meta
+      property="og:image"
+      content="https://ashwini-pillai-portfolio.netlify.app/assets/me/headshot.jpg"
+    />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Ashwini Pillai | People &amp; Culture Portfolio" />
+    <meta
+      name="twitter:description"
+      content="HRBP, People Analytics, and Organisation Design by Ashwini Shreedharan Pillai."
+    />
+    <meta
+      name="twitter:image"
+      content="https://ashwini-pillai-portfolio.netlify.app/assets/me/headshot.jpg"
+    />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css?v=20261209-v4" />
+  </head>
+  <body>
+    <!-- SCREEN 1: PROFILE GATE ("WHO'S WATCHING?") - 3 CHOICES PER D1 -->
+    <div class="profile-gate" id="profileGate" role="dialog" aria-label="Choose a viewer profile">
+      <div class="gate-brand">ASHWINI</div>
+      <h1 class="gate-title">Who's watching?</h1>
+
+      <div class="gate-profiles">
+        <button class="gate-profile-btn" type="button" data-select-mode="hr">
+          <span class="gate-avatar gate-avatar--red">
+            <img
+              class="gate-avatar-photo"
+              src="assets/me/headshot.jpg"
+              alt="Ashwini Pillai for HR roles"
+            />
+            <span class="gate-avatar-badge">HRBP &amp; Analytics</span>
+          </span>
+          <span class="gate-name">HR</span>
+        </button>
+
+        <button class="gate-profile-btn" type="button" data-select-mode="generalist">
+          <span class="gate-avatar gate-avatar--amber">
+            <img
+              class="gate-avatar-photo"
+              src="assets/me/headshot.jpg"
+              alt="Ashwini Pillai for HR Generalist roles"
+            />
+            <span class="gate-avatar-badge">Org Structuring First</span>
+          </span>
+          <span class="gate-name">HR Generalist</span>
+        </button>
+
+        <button class="gate-profile-btn" type="button" data-quick-cv>
+          <span class="gate-avatar gate-avatar--cv">
+            <svg width="58" height="58" viewBox="0 0 64 64" fill="none" aria-hidden="true">
+              <rect x="14" y="10" width="36" height="44" rx="5" stroke="#f59e0b" stroke-width="3" />
+              <line x1="22" y1="22" x2="42" y2="22" stroke="#fff9f2" stroke-width="3" stroke-linecap="round" />
+              <line x1="22" y1="32" x2="42" y2="32" stroke="#d6c8be" stroke-width="2.5" stroke-linecap="round" />
+              <line x1="22" y1="41" x2="34" y2="41" stroke="#46d369" stroke-width="2.5" stroke-linecap="round" />
+            </svg>
+            <span class="gate-avatar-badge">1-Page Scan</span>
+          </span>
+          <span class="gate-name">60-Second CV</span>
+        </button>
+      </div>
+
+      <div class="gate-actions">
+        <a
+          class="gate-manage-btn"
+          href="Ashwini_Pillai_HR_Resume.pdf"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          Resume PDF ↗
+        </a>
+        <a class="gate-manage-btn" href="mailto:ashwini.pillai2027@mastersunion.org">
+          Email Ashwini
+        </a>
+      </div>
+    </div>
+
+    <!-- TOP BAR -->
+    <header class="nf-header" id="nfHeader">
+      <div class="nf-nav-left">
+        <a href="#top" class="nf-wordmark">ASHWINI</a>
+        <nav class="nf-nav-tabs" aria-label="Browse categories">
+          <button class="nf-tab is-active" type="button" data-nav-tab="home">Home</button>
+          <button class="nf-tab" type="button" data-nav-tab="hr">HR Systems</button>
+          <button class="nf-tab" type="button" data-nav-tab="analytics">Analytics</button>
+          <button class="nf-tab" type="button" data-nav-tab="culture">Culture</button>
+          <button class="nf-tab" type="button" data-nav-tab="beyond">Beyond Work</button>
+          <button class="nf-tab" type="button" data-nav-tab="mylist">My List</button>
+        </nav>
+      </div>
+
+      <div class="nf-nav-right">
+        <button class="nav-pill-btn" type="button" data-quick-cv>60s CV</button>
+        <a
+          class="nav-pill-btn"
+          href="Ashwini_Pillai_HR_Resume.pdf"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          Resume PDF
+        </a>
+        <a class="nav-pill-btn nav-pill-btn--red" href="mailto:ashwini.pillai2027@mastersunion.org">
+          Contact
+        </a>
+
+        <div class="nf-search-wrap" id="searchWrap">
+          <button class="nf-icon-btn" id="searchToggleBtn" type="button" aria-label="Search portfolio">
+            <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+              <circle cx="11" cy="11" r="7" />
+              <path d="M21 21l-4.35-4.35" stroke-linecap="round" />
+            </svg>
+          </button>
+          <input
+            class="nf-search-input"
+            id="searchInput"
+            type="search"
+            placeholder="Search HR, data, skills"
+            aria-label="Search projects"
+          />
+        </div>
+
+        <button class="nf-icon-btn" id="notifBtn" type="button" aria-label="Jump to section">
+          <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M4 6h16M4 12h16M4 18h10" stroke-linecap="round" />
+          </svg>
+        </button>
+
+        <button class="nf-profile-pill" id="profileMenuBtn" type="button" aria-label="Profile options">
+          <span class="mini-avatar gate-avatar--red" id="navAvatar">
+            <svg width="18" height="18" viewBox="0 0 64 64" fill="none">
+              <circle cx="22" cy="24" r="5" fill="#fff" />
+              <circle cx="42" cy="24" r="5" fill="#fff" />
+              <path d="M20 38c4 6 20 6 24 0" stroke="#fff" stroke-width="5" stroke-linecap="round" />
+            </svg>
+          </span>
+          <span style="font-size: 11px">▼</span>
+        </button>
+
+        <div class="nf-dropdown" id="notifMenu" role="menu">
+          <div style="padding: 6px 16px; font-size: 11px; color: var(--nf-dim); font-weight: 700">
+            JUMP TO
+          </div>
+          <button class="nf-drop-item" type="button" data-jump-target="rowAboutMe">About Me</button>
+          <button class="nf-drop-item" type="button" data-jump-target="rowWorkExp">Work Experience</button>
+          <button class="nf-drop-item" type="button" data-jump-target="rowAnalytics">People Analytics</button>
+          <button class="nf-drop-item" type="button" data-jump-target="rowOrgStructuring">Org Design &amp; Systems</button>
+          <button class="nf-drop-item" type="button" data-jump-target="rowEducation">Education</button>
+          <button class="nf-drop-item" type="button" data-jump-target="rowConnect">Let's Connect</button>
+        </div>
+
+        <div class="nf-dropdown" id="profileMenu" role="menu" style="width: 230px">
+          <button class="nf-drop-item" id="switchProfileBtn" type="button">Switch Viewer Profile</button>
+          <button class="nf-drop-item" type="button" data-select-mode="hr">Switch to HR View</button>
+          <button class="nf-drop-item" type="button" data-select-mode="generalist">Switch to HR Generalist View</button>
+          <button class="nf-drop-item" type="button" data-quick-cv>60-Second Quick CV</button>
+          <div class="nf-drop-divider"></div>
+          <a
+            class="nf-drop-item"
+            href="https://www.linkedin.com/in/ashwini-pillai-a27s10/"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            LinkedIn Profile ↗
+          </a>
+          <a class="nf-drop-item" href="mailto:ashwini.pillai2027@mastersunion.org">
+            Email Ashwini
+          </a>
+        </div>
+      </div>
+    </header>
+
+    <!-- QUICK 60-SECOND CV VIEW (SINGLE HOME FOR "NUMBERS I CAN BACK" PER B15) -->
+    <section class="quick-cv" aria-label="60-second executive resume">
+      <div style="display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 12px">
+        <div>
+          <span style="color: var(--nf-amber); font-weight: 800; font-size: 12px; letter-spacing: 0.14em">
+            60-SECOND QUICK CV
+          </span>
+          <h1 style="font-size: 2.6rem; margin: 4px 0 0; font-family: var(--font-display)">
+            ASHWINI SHREEDHARAN PILLAI
+          </h1>
+          <p style="margin: 4px 0 0; color: var(--nf-muted)">
+            HRBP · People &amp; Culture · People Analytics · Organisation Design (Gurugram &amp; Mumbai, India)
+          </p>
+        </div>
+        <button class="nf-btn nf-btn--warm" id="backToNetflixBtn" type="button">
+          Back to Portfolio View
+        </button>
+      </div>
+
+      <div class="cv-grid">
+        <div class="cv-box">
+          <h3 style="margin-top: 0">Numbers I can back</h3>
+          <ul style="margin: 0; padding-left: 18px; color: var(--nf-muted); display: grid; gap: 8px">
+            <li><strong style="color: #fff">40%</strong> of interns due to leave after their 6-month internship chose to extend (Goodfellows engagement initiative, next year's dashboard)</li>
+            <li><strong style="color: #fff">45 to 75+</strong> staff scaled across <strong style="color: #fff">9</strong> departments (Goodfellows, <strong style="color: #fff">67%</strong> growth)</li>
+            <li><strong style="color: #fff">250+</strong> screened, <strong style="color: #fff">50+</strong> interviews, <strong style="color: #fff">25</strong> finalists shortlisted in 4 months (Think School)</li>
+            <li><strong style="color: #fff">75</strong> respondents in Mumbai startup motivation study (regression &amp; thematic coding)</li>
+            <li><strong style="color: #fff">95.43%</strong> ISB Applied Business Analytics; <strong style="color: #fff">9.96/10</strong> BMS HR CGPA (KC College)</li>
+          </ul>
+        </div>
+
+        <div class="cv-box">
+          <h3 style="margin-top: 0">Roles &amp; Contact</h3>
+          <ul style="margin: 0 0 18px; padding-left: 18px; color: var(--nf-muted); display: grid; gap: 6px">
+            <li><strong style="color: #fff">Think School (Jan to Apr 2026):</strong> Talent Acquisition Intern</li>
+            <li><strong style="color: #fff">Goodfellows India (Apr to Dec 2025):</strong> HR Executive</li>
+            <li><strong style="color: #fff">Goodfellows India (Jun 2024 to Mar 2025):</strong> HR Intern</li>
+            <li><strong style="color: #fff">Younity.in (Jul 2023 to Jun 2024):</strong> HR Team Lead</li>
+          </ul>
+          <div style="display: flex; gap: 10px; flex-wrap: wrap">
+            <a class="nf-btn nf-btn--play" style="height: 38px; padding: 0 16px; font-size: 14px" href="mailto:ashwini.pillai2027@mastersunion.org">
+              Email Ashwini
+            </a>
+            <a
+              class="nf-btn nf-btn--info"
+              style="height: 38px; padding: 0 16px; font-size: 14px"
+              href="Ashwini_Pillai_HR_Resume.pdf"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              Resume PDF ↗
+            </a>
+            <a
+              class="nf-btn nf-btn--outline"
+              style="height: 38px; padding: 0 16px; font-size: 14px"
+              href="https://www.linkedin.com/in/ashwini-pillai-a27s10/"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              LinkedIn ↗
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- MAIN STREAMING EXPERIENCE -->
+    <main id="top">
+      <!-- HERO BILLBOARD (ONE POSITIONING LINE, NO NUMBER PILLS PER D2/B17/C21) -->
+      <section class="billboard" aria-label="Featured profile">
+        <div class="billboard-bg">
+          <img
+            class="billboard-img"
+            src="assets/me/headshot.jpg"
+            alt="Ashwini Shreedharan Pillai portrait"
+          />
+          <div class="billboard-vignette"></div>
+        </div>
+
+        <!-- TOP-RIGHT HERO QUICK BUTTONS -->
+        <div class="billboard-top-actions" aria-label="Hero quick links">
+          <a
+            class="hero-top-btn"
+            href="Ashwini_Pillai_HR_Resume.pdf"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            Resume ↗
+          </a>
+          <a class="hero-top-btn" href="mailto:ashwini.pillai2027@mastersunion.org">
+            Contact
+          </a>
+          <button class="hero-top-btn hero-top-btn--video" type="button" data-play-reel>
+            ▶ My video
+          </button>
+        </div>
+
+        <div class="billboard-left">
+          <div class="nf-series-lockup">
+            <span class="nf-series-n">A</span>
+            <span>PEOPLE &amp; CULTURE PORTFOLIO</span>
+          </div>
+
+          <h1 class="billboard-title">THE PEOPLE BUILDER</h1>
+
+          <div class="billboard-facts">
+            <span class="fact-pill fact-pill--green" id="heroModeBadge">Track: HR</span>
+            <span class="fact-pill" id="heroFocusPill">All Experience</span>
+          </div>
+
+          <p class="billboard-synopsis" id="heroSynopsis">
+            I turn messy people problems into clear HR systems, structured hiring pipelines, and
+            people-first cultures.
+          </p>
+
+          <div class="billboard-btns">
+            <button class="nf-btn nf-btn--play" type="button" data-play-reel>
+              ▶ Play 60s Reel
+            </button>
+            <a
+              class="nf-btn nf-btn--warm"
+              href="Ashwini_Pillai_HR_Resume.pdf"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              Resume PDF ↗
+            </a>
+            <a class="nf-btn nf-btn--info" href="mailto:ashwini.pillai2027@mastersunion.org">
+              Email Ashwini
+            </a>
+            <button class="nf-btn nf-btn--outline" type="button" data-quick-cv>
+              60-Second CV
+            </button>
+          </div>
+        </div>
+
+        <div class="billboard-rating">
+          <span class="maturity-pill">HRBP · ANALYTICS · OD</span>
+        </div>
+      </section>
+
+      <!-- BROWSE ROWS -->
+      <div class="browse-rows" id="browseRows">
+        <!-- SECTION A: FULL-WIDTH HUMAN LINKEDIN-STYLE ABOUT ME (NO LINK LIST, NO LOGOS, NO STAT BOXES PER A1/D3) -->
+        <section class="nf-row" id="rowAboutMe" data-row-tab="home hr analytics culture">
+          <div class="row-header">
+            <div>
+              <span class="row-kicker">In My Words</span>
+              <h2 class="row-title">About Me</h2>
+            </div>
+            <span class="row-sub">People, systems, and evidence-based decision-making</span>
+          </div>
+
+          <article class="about-longform" aria-label="About Ashwini Shreedharan Pillai">
+            <div>
+              <p>
+                <strong>I have always been curious about what makes people and organisations work well together.</strong>
+                That curiosity led me to HR, and over the last few years I have had the chance to
+                experience it from the ground up: hiring people, building people processes, working
+                through employee concerns, and creating experiences that help people do their best work.
+              </p>
+              <p>
+                At <strong>Goodfellows India</strong>, I worked across the employee lifecycle, from
+                hiring and onboarding to supporting performance, employee relations, engagement, and
+                people operations. At <strong>Think School</strong>, I combined Talent Acquisition
+                with broader HR work, contributing to hiring as well as building processes and
+                systems that brought clearer structure to a growing organisation. Before that, at
+                <strong>Younity</strong>, I learned how to coach teams and run people operations in a
+                fast-moving remote environment.
+              </p>
+            </div>
+            <div>
+              <p>
+                What draws me most to HR is the intersection of people and business. Great HR is not
+                just about understanding people; it is about turning that understanding into
+                thoughtful systems, fairer decisions, and workplace experiences that work for both
+                employees and the organisation.
+              </p>
+              <p>
+                To complement that people lens with stronger analytical rigour, I completed the
+                Applied Business Analytics programme at the Indian School of Business and am
+                pursuing a PGP in Human Resources &amp; Organisation Strategy at Masters' Union.
+                Ultimately, I like working at the intersection of empathy, organisational strategy,
+                and practical evidence.
+              </p>
+            </div>
+          </article>
+        </section>
+
+        <!-- SECTION B: WORK EXPERIENCE (LATEST FIRST - ISOLATED SINGLE-HOME PER COMPANY PER A2/D4) -->
+        <section class="nf-row" id="rowWorkExp" data-row-tab="home hr analytics">
+          <div class="row-header">
+            <div>
+              <span class="row-kicker">Roles · Latest First</span>
+              <h2 class="row-title">Work Experience</h2>
+            </div>
+            <span class="row-sub">Each card opens only that organisation's role, work, numbers, and proof</span>
+          </div>
+
+          <div class="grid-3">
+            <!-- 1. THINK SCHOOL (SINGLE HOME FOR HIRING NUMBERS) -->
+            <article class="nf-card" data-show="work-think-school" data-open-modal="work-think-school">
+              <div class="card-thumb art-thinkschool">
+                <svg class="card-svg-art" viewBox="0 0 112 76" aria-hidden="true">
+                  <circle cx="56" cy="18" r="8" fill="#f59e0b" />
+                  <line x1="56" y1="26" x2="26" y2="50" stroke="#d6c8be" stroke-width="2" />
+                  <line x1="56" y1="26" x2="56" y2="50" stroke="#d6c8be" stroke-width="2" />
+                  <line x1="56" y1="26" x2="86" y2="50" stroke="#d6c8be" stroke-width="2" />
+                  <circle cx="26" cy="54" r="6" fill="#ea580c" />
+                  <circle cx="56" cy="54" r="6" fill="#46d369" />
+                  <circle cx="86" cy="54" r="6" fill="#e50914" />
+                </svg>
+                <div class="card-top-row">
+                  <span class="org-logo-badge"><img src="assets/logos/think-school.jpg" alt="Think School logo" /></span>
+                  <span class="live-tag">JAN 2026 TO APR 2026</span>
+                </div>
+                <div class="card-poster-title">
+                  <div class="card-poster-kicker">Mumbai · Talent Acquisition Intern</div>
+                  <div class="card-poster-name">THINK SCHOOL</div>
+                </div>
+              </div>
+              <div class="card-meta">
+                <div>
+                  <p style="margin: 0; font-size: 13px; color: var(--nf-text); font-weight: 600">
+                    250+ profiles screened, 50+ interviews across 6+ business functions, and 25 finalists shortlisted in 4 months through skill-based tests.
+                  </p>
+                  <p style="margin: 6px 0 0; font-size: 12.5px; color: var(--nf-muted)">
+                    Also built core HR systems and worked with founders on workforce planning and team design.
+                  </p>
+                  <div class="card-ref-links">
+                    <a class="card-ref-link" href="https://thethinkschool.com/" target="_blank" rel="noopener noreferrer">Website ↗</a>
+                    <a class="card-ref-link" href="https://www.instagram.com/thethinkschool" target="_blank" rel="noopener noreferrer">IG @thethinkschool ↗</a>
+                    <a class="card-ref-link" href="https://www.instagram.com/thinkschoolinsights" target="_blank" rel="noopener noreferrer">IG @thinkschoolinsights ↗</a>
+                  </div>
+                </div>
+                <div class="card-actions">
+                  <div class="card-left-btns">
+                    <button class="nf-circle nf-circle--play" type="button" data-open-modal="work-think-school" aria-label="Open Think School details">▶</button>
+                    <button class="nf-circle" type="button" data-list-toggle="work-think-school" aria-label="Add to shortlist">+</button>
+                  </div>
+                  <span class="hover-tags">Hiring Pipeline</span>
+                </div>
+              </div>
+            </article>
+
+            <!-- 2. GOODFELLOWS (SINGLE HOME FOR SCALE, THROUGHPUT, INTERN HOURS & AWARD) -->
+            <article class="nf-card" data-show="work-goodfellows" data-open-modal="work-goodfellows">
+              <div class="card-thumb art-goodfellows">
+                <svg class="card-svg-art" viewBox="0 0 112 76" aria-hidden="true">
+                  <rect class="svg-anim-bar" x="14" y="46" width="14" height="20" rx="2" fill="#f59e0b" />
+                  <rect class="svg-anim-bar" x="36" y="34" width="14" height="32" rx="2" fill="#ea580c" />
+                  <rect class="svg-anim-bar" x="58" y="22" width="14" height="44" rx="2" fill="#46d369" />
+                  <rect class="svg-anim-bar" x="80" y="10" width="14" height="56" rx="2" fill="#46d369" />
+                </svg>
+                <div class="card-top-row">
+                  <span class="org-logo-badge org-logo-badge--wide"><img src="assets/logos/goodfellows-wordmark.png" alt="Goodfellows India logo" /></span>
+                  <span class="live-tag">EXEC: APR–DEC 2025 · INTERN: JUN 2024–MAR 2025</span>
+                </div>
+                <div class="card-poster-title">
+                  <div class="card-poster-kicker">Mumbai · HR Executive &amp; HR Intern</div>
+                  <div class="card-poster-name">GOODFELLOWS INDIA</div>
+                </div>
+              </div>
+              <div class="card-meta">
+                <div>
+                  <p style="margin: 0; font-size: 13px; color: var(--nf-text); font-weight: 600">
+                    HR Executive: 67% workforce growth across 9 departments (45 to 75+ staff), 25 interviews weekly, 15 to 30 staff onboarded monthly.
+                  </p>
+                  <p style="margin: 6px 0 0; font-size: 12.5px; color: var(--nf-muted)">
+                    HR Intern (Jun 2024 to Mar 2025): redesigned buddy onboarding, delivered 900+ companionship hours over 18 months, and became the first part-time intern to win Goodfellow of the Month.
+                  </p>
+                  <div class="card-ref-links">
+                    <a class="card-ref-link" href="https://www.thegoodfellows.in/" target="_blank" rel="noopener noreferrer">Website ↗</a>
+                    <a class="card-ref-link" href="https://www.instagram.com/goodfellowsindia" target="_blank" rel="noopener noreferrer">IG @goodfellowsindia ↗</a>
+                  </div>
+                </div>
+                <div class="card-actions">
+                  <div class="card-left-btns">
+                    <button class="nf-circle nf-circle--play" type="button" data-open-modal="work-goodfellows" aria-label="Open Goodfellows details">▶</button>
+                    <button class="nf-circle" type="button" data-list-toggle="work-goodfellows" aria-label="Add to shortlist">+</button>
+                  </div>
+                  <span class="hover-tags">HR Operations &amp; TA</span>
+                </div>
+              </div>
+            </article>
+
+            <!-- 3. YOUNITY.IN (SINGLE HOME FOR ALL YOUNITY NUMBERS & MERGED INTERNS WORK) -->
+            <article class="nf-card" data-show="work-younity" data-open-modal="work-younity">
+              <div class="card-thumb art-younity">
+                <svg class="card-svg-art" viewBox="0 0 112 76" aria-hidden="true">
+                  <circle cx="56" cy="38" r="22" fill="none" stroke="#134e4a" stroke-width="6" />
+                  <circle cx="56" cy="38" r="22" fill="none" stroke="#14b8a6" stroke-width="6" stroke-dasharray="105 150" />
+                  <circle cx="56" cy="38" r="10" fill="#f59e0b" />
+                </svg>
+                <div class="card-top-row">
+                  <span class="org-logo-badge"><img src="assets/logos/younity-official.jpg" alt="Younity.in logo" /></span>
+                  <span class="live-tag">JUL 2023 TO JUN 2024</span>
+                </div>
+                <div class="card-poster-title">
+                  <div class="card-poster-kicker">Remote · HR Team Lead</div>
+                  <div class="card-poster-name">YOUNITY.IN</div>
+                </div>
+              </div>
+              <div class="card-meta">
+                <div>
+                  <p style="margin: 0; font-size: 13px; color: var(--nf-text); font-weight: 600">
+                    Led hiring, onboarding, coaching, and reviews for 30 to 40 interns; earned 2 promotions in 11 months (BD Intern to HR Team Lead).
+                  </p>
+                  <p style="margin: 6px 0 0; font-size: 12.5px; color: var(--nf-muted)">
+                    Generated over Rs 1.3 lakh in direct sales and earned 8+ awards for lead generation, sales conversion, and people leadership.
+                  </p>
+                  <div class="card-ref-links">
+                    <a class="card-ref-link" href="https://www.linkedin.com/company/younity-in/about/" target="_blank" rel="noopener noreferrer">Younity on LinkedIn ↗</a>
+                    <a class="card-ref-link" href="https://www.instagram.com/younity.in" target="_blank" rel="noopener noreferrer">IG @younity.in ↗</a>
+                  </div>
+                </div>
+                <div class="card-actions">
+                  <div class="card-left-btns">
+                    <button class="nf-circle nf-circle--play" type="button" data-open-modal="work-younity" aria-label="Open Younity details">▶</button>
+                    <button class="nf-circle" type="button" data-list-toggle="work-younity" aria-label="Add to shortlist">+</button>
+                  </div>
+                  <span class="hover-tags">Coaching &amp; L&amp;D</span>
+                </div>
+              </div>
+            </article>
+          </div>
+        </section>
+
+        <!-- SECTION C: MY SHORTLIST (DEFAULT PLACEMENT RIGHT AFTER WORK EXPERIENCE) -->
+        <section class="nf-row is-hidden" id="rowMyList" data-row-tab="mylist">
+          <div class="row-header">
+            <h2 class="row-title">My Shortlist</h2>
+            <span class="row-sub">Saved items from your session</span>
+          </div>
+          <div class="grid-4" id="myListTrack"></div>
+        </section>
+
+        <!-- LENS & TRACK FILTER BAR (THE 4 PRESERVED PROFILE FILTERS + HR / HR GENERALIST MODE) -->
+        <div class="lens-bar" id="lensBar" aria-label="Track switcher and focus filters">
+          <div class="lens-group">
+            <span class="lens-label">Track:</span>
+            <button class="lens-chip mode-chip is-active" type="button" data-select-mode="hr">HR</button>
+            <button class="lens-chip mode-chip" type="button" data-select-mode="generalist">HR Generalist</button>
+          </div>
+
+          <div class="lens-group">
+            <span class="lens-label">Filter Focus:</span>
+            <button class="lens-chip" type="button" data-lens-chip="hrbp">HRBP &amp; Culture</button>
+            <button class="lens-chip" type="button" data-lens-chip="analytics">People Analytics</button>
+            <button class="lens-chip" type="button" data-lens-chip="org">Org Design</button>
+            <button class="lens-chip is-active" type="button" data-lens-chip="all">All Experience</button>
+          </div>
+        </div>
+
+        <!-- REORDERABLE CATALOG ROWS (DYNAMICALLY ORDERED BY HR VS HR GENERALIST MODE) -->
+        <div id="catalogRows">
+          <!-- ROW: HR RELEASES / TOP 5 HR RELEASES (POINTER TILES TO OWNING CARDS - ZERO DUPLICATED NUMBERS PER D9/B) -->
+          <section class="nf-row" id="rowTop5" data-row-tab="home hr analytics">
+            <div class="row-header">
+              <div>
+                <span class="row-kicker">HR Releases</span>
+                <h2 class="row-title">Top 5 HR Releases</h2>
+              </div>
+              <span class="row-sub">Select any release to open its owning case card</span>
+            </div>
+            <div class="grid-5">
+              <article class="top5-card" data-open-modal="goodfellows-funnel">
+                <svg class="top5-svg" viewBox="0 0 110 215" aria-hidden="true">
+                  <text x="4" y="195" font-family="Bebas Neue, sans-serif" font-size="220" fill="#1a1412" stroke="#786359" stroke-width="4">1</text>
+                </svg>
+                <div class="top5-poster art-goodfellows">
+                  <div style="display: flex; justify-content: space-between; align-items: center; width: 100%">
+                    <span class="live-tag">PEOPLE ANALYTICS</span>
+                    <span class="org-logo-badge org-logo-badge--sm"><img src="assets/logos/goodfellows.png" alt="Goodfellows logo" /></span>
+                  </div>
+                  <div>
+                    <div class="card-poster-kicker">Goodfellows</div>
+                    <div class="card-poster-name">HIRING FUNNEL</div>
+                    <div class="pointer-cta" style="margin-top: 6px">Open Funnel Case →</div>
+                  </div>
+                </div>
+              </article>
+
+              <article class="top5-card" data-open-modal="goodfellows-retention">
+                <svg class="top5-svg" viewBox="0 0 110 215" aria-hidden="true">
+                  <text x="4" y="195" font-family="Bebas Neue, sans-serif" font-size="220" fill="#1a1412" stroke="#786359" stroke-width="4">2</text>
+                </svg>
+                <div class="top5-poster art-goodfellows">
+                  <div style="display: flex; justify-content: space-between; align-items: center; width: 100%">
+                    <span class="live-tag">EMPLOYEE RELATIONS</span>
+                    <span class="org-logo-badge org-logo-badge--sm"><img src="assets/logos/goodfellows.png" alt="Goodfellows logo" /></span>
+                  </div>
+                  <div>
+                    <div class="card-poster-kicker">Goodfellows</div>
+                    <div class="card-poster-name">ENGAGEMENT INITIATIVE</div>
+                    <div class="pointer-cta" style="margin-top: 6px">Open Retention Case →</div>
+                  </div>
+                </div>
+              </article>
+
+              <article class="top5-card" data-open-modal="think-school-org">
+                <svg class="top5-svg" viewBox="0 0 110 215" aria-hidden="true">
+                  <text x="4" y="195" font-family="Bebas Neue, sans-serif" font-size="220" fill="#1a1412" stroke="#786359" stroke-width="4">3</text>
+                </svg>
+                <div class="top5-poster art-thinkschool">
+                  <div style="display: flex; justify-content: space-between; align-items: center; width: 100%">
+                    <span class="live-tag">ORG DESIGN</span>
+                    <span class="org-logo-badge org-logo-badge--sm"><img src="assets/logos/think-school.jpg" alt="Think School logo" /></span>
+                  </div>
+                  <div>
+                    <div class="card-poster-kicker">Think School</div>
+                    <div class="card-poster-name">REPORTING &amp; HR SYSTEMS</div>
+                    <div class="pointer-cta" style="margin-top: 6px">Open Org Design →</div>
+                  </div>
+                </div>
+              </article>
+
+              <article class="top5-card" data-open-modal="motivation-study">
+                <svg class="top5-svg" viewBox="0 0 110 215" aria-hidden="true">
+                  <text x="4" y="195" font-family="Bebas Neue, sans-serif" font-size="220" fill="#1a1412" stroke="#786359" stroke-width="4">4</text>
+                </svg>
+                <div class="top5-poster art-kc">
+                  <div style="display: flex; justify-content: space-between; align-items: center; width: 100%">
+                    <span class="live-tag">RESEARCH</span>
+                    <span class="org-logo-badge org-logo-badge--sm"><img src="assets/logos/kc-college.svg" alt="KC College crest" /></span>
+                  </div>
+                  <div>
+                    <div class="card-poster-kicker">KC College</div>
+                    <div class="card-poster-name">STARTUP STUDY</div>
+                    <div class="pointer-cta" style="margin-top: 6px">Open Research Study →</div>
+                  </div>
+                </div>
+              </article>
+
+              <article class="top5-card" data-open-modal="goodfellows-handbook">
+                <svg class="top5-svg" viewBox="0 0 110 215" aria-hidden="true">
+                  <text x="4" y="195" font-family="Bebas Neue, sans-serif" font-size="220" fill="#1a1412" stroke="#786359" stroke-width="4">5</text>
+                </svg>
+                <div class="top5-poster art-goodfellows">
+                  <div style="display: flex; justify-content: space-between; align-items: center; width: 100%">
+                    <span class="live-tag">SYSTEMS</span>
+                    <span class="org-logo-badge org-logo-badge--sm"><img src="assets/logos/goodfellows.png" alt="Goodfellows logo" /></span>
+                  </div>
+                  <div>
+                    <div class="card-poster-kicker">Goodfellows</div>
+                    <div class="card-poster-name">HANDBOOK, KPI &amp; SOPS</div>
+                    <div class="pointer-cta" style="margin-top: 6px">Open Systems Card →</div>
+                  </div>
+                </div>
+              </article>
+            </div>
+          </section>
+
+          <!-- ROW: PEOPLE ANALYTICS (3 SINGLE-HOME CARDS PER B3/B9/D5) -->
+          <section class="nf-row" id="rowAnalytics" data-row-tab="home analytics">
+            <div class="row-header">
+              <div>
+                <span class="row-kicker">HR Releases · People Analytics</span>
+                <h2 class="row-title">People Analytics &amp; Research</h2>
+              </div>
+              <span class="row-sub">3 recruitment dashboards, intern engagement tracking, and regression research</span>
+            </div>
+            <div class="grid-3">
+              <article class="nf-card" data-show="goodfellows-funnel" data-open-modal="goodfellows-funnel">
+                <div class="card-thumb art-goodfellows">
+                  <svg class="card-svg-art" viewBox="0 0 112 76" aria-hidden="true">
+                    <rect class="svg-anim-bar" x="10" y="10" width="92" height="12" rx="3" fill="#f59e0b" opacity="0.9" />
+                    <rect class="svg-anim-bar" x="22" y="27" width="68" height="12" rx="3" fill="#ea580c" opacity="0.85" />
+                    <rect class="svg-anim-bar" x="34" y="44" width="44" height="12" rx="3" fill="#e50914" opacity="0.85" />
+                    <rect class="svg-anim-bar" x="44" y="61" width="24" height="10" rx="3" fill="#46d369" />
+                  </svg>
+                  <div class="card-top-row">
+                    <span class="org-logo-badge org-logo-badge--sm"><img src="assets/logos/goodfellows.png" alt="Goodfellows logo" /></span>
+                    <span class="live-tag">TA ANALYTICS</span>
+                  </div>
+                  <div class="card-poster-title">
+                    <div class="card-poster-kicker">Goodfellows · Dashboards</div>
+                    <div class="card-poster-name">RECRUITMENT FUNNEL INTELLIGENCE</div>
+                    <div class="cw-progress"><div class="cw-progress-fill" style="width: 78%"></div></div>
+                  </div>
+                </div>
+                <div class="card-meta">
+                  <p style="margin: 0; font-size: 13px; color: var(--nf-muted)">
+                    Built 3 recruitment dashboards (2nd week after joining, mid-tenure, and end of 2025) to map stage drop-offs and weight rejection reasons.
+                  </p>
+                  <div class="card-actions">
+                    <div class="card-left-btns">
+                      <button class="nf-circle nf-circle--play" type="button" data-open-modal="goodfellows-funnel" aria-label="Open funnel details">▶</button>
+                      <button class="nf-circle" type="button" data-list-toggle="goodfellows-funnel" aria-label="Add to shortlist">+</button>
+                      <button class="nf-circle" type="button" data-like-toggle="goodfellows-funnel" aria-label="Like">👍</button>
+                    </div>
+                    <span class="hover-tags">3 Dashboards</span>
+                  </div>
+                </div>
+              </article>
+
+              <article class="nf-card" data-show="goodfellows-retention" data-open-modal="goodfellows-retention">
+                <div class="card-thumb art-goodfellows">
+                  <svg class="card-svg-art" viewBox="0 0 112 76" aria-hidden="true">
+                    <path d="M10 54 Q28 48 40 36 T72 26 T102 14" fill="none" stroke="#46d369" stroke-width="3" />
+                    <circle cx="40" cy="36" r="4" fill="#f59e0b" />
+                    <circle cx="72" cy="26" r="4" fill="#46d369" />
+                    <circle cx="102" cy="14" r="5" fill="#46d369" />
+                  </svg>
+                  <div class="card-top-row">
+                    <span class="org-logo-badge org-logo-badge--sm"><img src="assets/logos/goodfellows.png" alt="Goodfellows logo" /></span>
+                    <span class="live-tag">EMPLOYEE RELATIONS</span>
+                  </div>
+                  <div class="card-poster-title">
+                    <div class="card-poster-kicker">Goodfellows · Engagement Initiative</div>
+                    <div class="card-poster-name">INTERN JOURNAL &amp; ONE-ON-ONES</div>
+                    <div class="cw-progress"><div class="cw-progress-fill" style="width: 88%"></div></div>
+                  </div>
+                </div>
+                <div class="card-meta">
+                  <p style="margin: 0; font-size: 13px; color: var(--nf-muted)">
+                    Headed employee relations and co-ran an engagement initiative with the Head of HR. Next year's dashboard showed 40% of interns due to leave after their 6-month internship chose to extend.
+                  </p>
+                  <div class="card-actions">
+                    <div class="card-left-btns">
+                      <button class="nf-circle nf-circle--play" type="button" data-open-modal="goodfellows-retention" aria-label="Open engagement initiative">▶</button>
+                      <button class="nf-circle" type="button" data-list-toggle="goodfellows-retention" aria-label="Add to shortlist">+</button>
+                      <button class="nf-circle" type="button" data-like-toggle="goodfellows-retention" aria-label="Like">👍</button>
+                    </div>
+                    <span class="hover-tags">40% Extended</span>
+                  </div>
+                </div>
+              </article>
+
+              <article class="nf-card" data-show="motivation-study" data-open-modal="motivation-study">
+                <div class="card-thumb art-kc">
+                  <svg class="card-svg-art" viewBox="0 0 112 76" aria-hidden="true">
+                    <line x1="12" y1="64" x2="100" y2="14" stroke="#46d369" stroke-width="2.5" stroke-dasharray="4 3" />
+                    <circle cx="22" cy="54" r="4" fill="#f59e0b" />
+                    <circle cx="38" cy="48" r="4" fill="#f59e0b" />
+                    <circle cx="52" cy="36" r="4" fill="#ea580c" />
+                    <circle cx="70" cy="31" r="4" fill="#46d369" />
+                    <circle cx="88" cy="18" r="5" fill="#46d369" />
+                  </svg>
+                  <div class="card-top-row">
+                    <span class="org-logo-badge org-logo-badge--sm"><img src="assets/logos/kc-college.svg" alt="KC College crest" /></span>
+                    <span class="live-tag">REGRESSION STUDY</span>
+                  </div>
+                  <div class="card-poster-title">
+                    <div class="card-poster-kicker">KC College · Mumbai Startups</div>
+                    <div class="card-poster-name">WHAT MOTIVATES YOUNG TALENT</div>
+                    <div class="cw-progress"><div class="cw-progress-fill" style="width: 85%"></div></div>
+                  </div>
+                </div>
+                <div class="card-meta">
+                  <div>
+                    <p style="margin: 0; font-size: 13px; color: var(--nf-muted)">
+                      75 respondents (aged 18 to 35): intrinsic motivation correlated at R = 0.5135 (R² = 26.37%, p &lt; 0.00001) vs extrinsic R = 0.2891 (R² = 8.36%); top themes were Recognition (51%), Career Growth (47%), and Work-Life Balance (41%).
+                    </p>
+                    <div class="card-ref-links">
+                      <a class="card-ref-link" href="Ashwini_Pillai_75_Respondent_Study.pdf" target="_blank" rel="noopener noreferrer">Read Full Study PDF (92p) ↗</a>
+                    </div>
+                  </div>
+                  <div class="card-actions">
+                    <div class="card-left-btns">
+                      <button class="nf-circle nf-circle--play" type="button" data-open-modal="motivation-study" aria-label="Open study details">▶</button>
+                      <button class="nf-circle" type="button" data-list-toggle="motivation-study" aria-label="Add to shortlist">+</button>
+                      <button class="nf-circle" type="button" data-like-toggle="motivation-study" aria-label="Like">👍</button>
+                    </div>
+                    <span class="hover-tags">N = 75 Study</span>
+                  </div>
+                </div>
+              </article>
+            </div>
+          </section>
+
+          <!-- ROW: ORG DESIGN, HRBP & SYSTEMS (REORDERABLE FIRST AFTER WORK EXPERIENCE IN HR GENERALIST MODE PER D6) -->
+          <section class="nf-row" id="rowOrgStructuring" data-row-tab="home hr">
+            <div class="row-header">
+              <div>
+                <span class="row-kicker">Org Structuring &amp; Building · Org Design · HR Onboarding · People Systems</span>
+                <h2 class="row-title">Org Design, HRBP &amp; Onboarding</h2>
+              </div>
+              <span class="row-sub">Reporting structures, merged Goodfellows systems, and cohort onboarding</span>
+            </div>
+            <div class="grid-3">
+              <article class="nf-card" data-show="think-school-org" data-open-modal="think-school-org">
+                <div class="card-thumb art-thinkschool">
+                  <svg class="card-svg-art" viewBox="0 0 112 76" aria-hidden="true">
+                    <circle cx="56" cy="16" r="8" fill="#f59e0b" />
+                    <line x1="56" y1="24" x2="24" y2="48" stroke="#d6c8be" stroke-width="2" />
+                    <line x1="56" y1="24" x2="56" y2="48" stroke="#d6c8be" stroke-width="2" />
+                    <line x1="56" y1="24" x2="88" y2="48" stroke="#d6c8be" stroke-width="2" />
+                    <circle cx="24" cy="54" r="7" fill="#ea580c" />
+                    <circle cx="56" cy="54" r="7" fill="#46d369" />
+                    <circle cx="88" cy="54" r="7" fill="#e50914" />
+                  </svg>
+                  <div class="card-top-row">
+                    <span class="org-logo-badge org-logo-badge--sm"><img src="assets/logos/think-school.jpg" alt="Think School logo" /></span>
+                    <span class="live-tag">ORG DESIGN</span>
+                  </div>
+                  <div class="card-poster-title">
+                    <div class="card-poster-kicker">Think School · 0-to-1</div>
+                    <div class="card-poster-name">REPORTING LINES &amp; CORE HR SYSTEMS</div>
+                    <div class="cw-progress"><div class="cw-progress-fill" style="width: 72%"></div></div>
+                  </div>
+                </div>
+                <div class="card-meta">
+                  <p style="margin: 0; font-size: 13px; color: var(--nf-muted)">
+                    Designed reporting lines, competency frameworks, performance systems, and team design for a 15-member startup alongside founders.
+                  </p>
+                  <div class="card-actions">
+                    <div class="card-left-btns">
+                      <button class="nf-circle nf-circle--play" type="button" data-open-modal="think-school-org" aria-label="Open details">▶</button>
+                      <button class="nf-circle" type="button" data-list-toggle="think-school-org" aria-label="Add">+</button>
+                    </div>
+                    <span class="hover-tags">15-Member Team</span>
+                  </div>
+                </div>
+              </article>
+
+              <article class="nf-card" data-show="goodfellows-handbook" data-open-modal="goodfellows-handbook">
+                <div class="card-thumb art-goodfellows">
+                  <svg class="card-svg-art" viewBox="0 0 112 76" aria-hidden="true">
+                    <rect x="20" y="14" width="72" height="12" rx="3" fill="#f59e0b" opacity="0.85" />
+                    <rect x="20" y="32" width="54" height="12" rx="3" fill="#ea580c" opacity="0.85" />
+                    <rect x="20" y="50" width="66" height="12" rx="3" fill="#46d369" opacity="0.85" />
+                  </svg>
+                  <div class="card-top-row">
+                    <span class="org-logo-badge org-logo-badge--sm"><img src="assets/logos/goodfellows.png" alt="Goodfellows logo" /></span>
+                    <span class="live-tag">PEOPLE SYSTEMS</span>
+                  </div>
+                  <div class="card-poster-title">
+                    <div class="card-poster-kicker">Goodfellows · Consolidated</div>
+                    <div class="card-poster-name">HANDBOOK, KPI FRAMEWORKS &amp; SOPS</div>
+                    <div class="cw-progress"><div class="cw-progress-fill" style="width: 75%"></div></div>
+                  </div>
+                </div>
+                <div class="card-meta">
+                  <p style="margin: 0; font-size: 13px; color: var(--nf-muted)">
+                    Wrote the staff handbook, HR policies, SOPs, KPI frameworks, review systems, HR MIS dashboards, and team design frameworks to standardise people processes.
+                  </p>
+                  <div class="card-actions">
+                    <div class="card-left-btns">
+                      <button class="nf-circle nf-circle--play" type="button" data-open-modal="goodfellows-handbook" aria-label="Open details">▶</button>
+                      <button class="nf-circle" type="button" data-list-toggle="goodfellows-handbook" aria-label="Add">+</button>
+                    </div>
+                    <span class="hover-tags">Policies &amp; MIS</span>
+                  </div>
+                </div>
+              </article>
+
+              <article class="nf-card pointer-card" data-open-modal="work-younity">
+                <div class="card-thumb art-younity">
+                  <svg class="card-svg-art" viewBox="0 0 112 76" aria-hidden="true">
+                    <circle cx="56" cy="38" r="24" fill="none" stroke="#134e4a" stroke-width="6" />
+                    <circle cx="56" cy="38" r="24" fill="none" stroke="#14b8a6" stroke-width="6" stroke-dasharray="110 150" />
+                    <circle cx="56" cy="38" r="10" fill="#f59e0b" />
+                  </svg>
+                  <div class="card-top-row">
+                    <span class="org-logo-badge org-logo-badge--sm"><img src="assets/logos/younity-official.jpg" alt="Younity.in logo" /></span>
+                    <span class="live-tag">HR ONBOARDING &amp; L&amp;D</span>
+                  </div>
+                  <div class="card-poster-title">
+                    <div class="card-poster-kicker">Younity · Coaching Engine</div>
+                    <div class="card-poster-name">COHORT ONBOARDING &amp; REVIEWS</div>
+                    <div class="cw-progress"><div class="cw-progress-fill" style="width: 68%"></div></div>
+                  </div>
+                </div>
+                <div class="card-meta">
+                  <p style="margin: 0; font-size: 13px; color: var(--nf-muted)">
+                    Structured monthly intern hiring, onboarding, peer coaching, and reviews. Open the Younity role card for verified outcomes and links.
+                  </p>
+                  <div class="card-actions">
+                    <span class="pointer-cta">View Younity Role →</span>
+                  </div>
+                </div>
+              </article>
+            </div>
+          </section>
+
+          <!-- ROW: EDUCATION (5 DISTINCT CARDS, EACH OPENS ONLY ITS OWN INSTITUTION PER A3/C14/D7) -->
+          <section class="nf-row" id="rowEducation" data-row-tab="home hr">
+            <div class="row-header">
+              <div>
+                <span class="row-kicker">Academic Track &amp; Certifications</span>
+                <h2 class="row-title">Education</h2>
+              </div>
+              <span class="row-sub">Each institution opens only its own credentials, roles, and scores</span>
+            </div>
+
+            <div class="grid-5">
+              <article class="culture-card art-mu" data-open-modal="edu-mu" style="cursor: pointer">
+                <div>
+                  <div class="edu-card-head">
+                    <div>
+                      <div class="culture-num">2026 TO PRESENT</div>
+                      <h3 style="margin: 6px 0">Masters' Union</h3>
+                    </div>
+                    <span class="org-logo-badge org-logo-badge--wide-dark-sm"><img src="assets/logos/masters-union-logo.png" alt="Masters' Union official logo" /></span>
+                  </div>
+                  <p style="margin: 0; font-size: 13px; color: var(--nf-muted)">
+                    PGP in HR and Organisation Strategy (Gurugram). Founding Vice President, HROS Club.
+                  </p>
+                  <div class="card-ref-links">
+                    <a class="card-ref-link" href="https://mastersunion.org/" target="_blank" rel="noopener noreferrer">mastersunion.org ↗</a>
+                  </div>
+                </div>
+                <span class="pointer-cta">Open Details →</span>
+              </article>
+
+              <article class="culture-card art-isb" data-open-modal="edu-isb" style="cursor: pointer">
+                <div>
+                  <div class="edu-card-head">
+                    <div>
+                      <div class="culture-num">APR 2026 · 95.43%</div>
+                      <h3 style="margin: 6px 0">ISB Online</h3>
+                    </div>
+                    <span class="org-logo-badge org-logo-badge--wide-sm"><img src="assets/logos/isb-logo.png" alt="ISB Online official logo" /></span>
+                  </div>
+                  <p style="margin: 0; font-size: 13px; color: var(--nf-muted)">
+                    Applied Business Analytics programme (Score: 95.43%). Statistical analysis, regression, and decision models.
+                  </p>
+                </div>
+                <span class="pointer-cta">Open Details →</span>
+              </article>
+
+              <article class="culture-card art-kc" data-open-modal="edu-kc" style="cursor: pointer">
+                <div>
+                  <div class="edu-card-head">
+                    <div>
+                      <div class="culture-num">2022 TO 2025 · 9.96/10</div>
+                      <h3 style="margin: 6px 0">KC College, HSNC University</h3>
+                    </div>
+                    <span class="org-logo-badge org-logo-badge--lg"><img src="assets/logos/kc-college.svg" alt="KC College official logo" /></span>
+                  </div>
+                  <p style="margin: 0; font-size: 13px; color: var(--nf-muted)">
+                    BMS (Human Resources), Top 5 of 250+. Head of Networking at E-Cell, annual podcast co-host, Secretary of Outreach at IIT (NEC), Assistant Contingent Leader, and KC gold medals in shot put &amp; discus.
+                  </p>
+                  <div class="card-ref-links">
+                    <a class="card-ref-link" href="https://kccollege.edu.in/" target="_blank" rel="noopener noreferrer">kccollege.edu.in ↗</a>
+                  </div>
+                </div>
+                <span class="pointer-cta">Open Details →</span>
+              </article>
+
+              <article class="culture-card art-toch" data-open-modal="edu-toch" style="cursor: pointer">
+                <div>
+                  <div class="edu-card-head">
+                    <div>
+                      <div class="culture-num">2020 TO 2022</div>
+                      <h3 style="margin: 6px 0">TOC-H (RES) Public School</h3>
+                    </div>
+                    <span class="org-logo-badge org-logo-badge--lg"><img src="assets/logos/toc-h.jpg" alt="TocH Residential Public School Punalur logo" /></span>
+                  </div>
+                  <p style="margin: 0; font-size: 13px; color: var(--nf-muted)">
+                    CBSE XII (Science): 87% · CBSE X: 94.4% · Best Outgoing Student &amp; House Captain (200-member house).
+                  </p>
+                  <div class="card-ref-links">
+                    <a class="card-ref-link" href="https://tochpunalur.com/" target="_blank" rel="noopener noreferrer">tochpunalur.com ↗</a>
+                  </div>
+                </div>
+                <span class="pointer-cta">Open Details →</span>
+              </article>
+
+              <article class="culture-card art-jhu" data-open-modal="edu-jhu" style="cursor: pointer">
+                <div>
+                  <div class="culture-num">AUG 2024 · CERTIFICATION</div>
+                  <h3 style="margin: 6px 0">Johns Hopkins University</h3>
+                  <p style="margin: 0; font-size: 13px; color: var(--nf-muted)">
+                    Psychological First Aid &amp; RAPID Model training for empathetic listening and crisis support in workplace settings.
+                  </p>
+                </div>
+                <span class="pointer-cta">Open Details →</span>
+              </article>
+            </div>
+          </section>
+
+          <!-- ROW: PROBLEMS SOLVED (POINTER CARDS ONLY - NO REPEATED STATS PER D8) -->
+          <section class="nf-row" id="rowProblems" data-row-tab="home hr analytics">
+            <div class="row-header">
+              <div>
+                <span class="row-kicker">Diagnostics · Pointers</span>
+                <h2 class="row-title">Problems Solved</h2>
+              </div>
+              <span class="row-sub">One-line problem pointers; click any card to open the full case</span>
+            </div>
+
+            <div class="grid-4">
+              <article class="culture-card pointer-card" data-open-modal="goodfellows-funnel">
+                <div>
+                  <div class="culture-num">PROBLEM 01</div>
+                  <h3 style="margin: 6px 0">Hiring Notes Without Stage Visibility</h3>
+                  <p style="margin: 0; font-size: 13px; color: var(--nf-muted)">
+                    Turned scattered interview notes into tracked funnel stages and weighted rejection reasons.
+                  </p>
+                </div>
+                <span class="pointer-cta">Open Funnel Case →</span>
+              </article>
+
+              <article class="culture-card pointer-card" data-open-modal="goodfellows-retention">
+                <div>
+                  <div class="culture-num">PROBLEM 02</div>
+                  <h3 style="margin: 6px 0">Intern Churn After Fixed 6-Month Stints</h3>
+                  <p style="margin: 0; font-size: 13px; color: var(--nf-muted)">
+                    Built regular one-on-ones and an intern reflection journal to turn short stints into longer commitments.
+                  </p>
+                </div>
+                <span class="pointer-cta">Open Engagement Case →</span>
+              </article>
+
+              <article class="culture-card pointer-card" data-open-modal="think-school-org">
+                <div>
+                  <div class="culture-num">PROBLEM 03</div>
+                  <h3 style="margin: 6px 0">Blurred Roles Inside an Early Startup</h3>
+                  <p style="margin: 0; font-size: 13px; color: var(--nf-muted)">
+                    Established reporting lines and core people processes as the team grew beyond informal coordination.
+                  </p>
+                </div>
+                <span class="pointer-cta">Open Org Design Case →</span>
+              </article>
+
+              <article class="culture-card pointer-card" data-open-modal="motivation-study">
+                <div>
+                  <div class="culture-num">PROBLEM 04</div>
+                  <h3 style="margin: 6px 0">Guesswork Around Young Startup Talent</h3>
+                  <p style="margin: 0; font-size: 13px; color: var(--nf-muted)">
+                    Measured intrinsic vs extrinsic drivers empirically rather than relying on assumptions about pay.
+                  </p>
+                </div>
+                <span class="pointer-cta">Open Research Study →</span>
+              </article>
+            </div>
+          </section>
+
+          <!-- ROW: INITIATIVES (POINTER CARDS ONLY - NO REPEATED STATS PER D8) -->
+          <section class="nf-row" id="rowInitiatives" data-row-tab="home hr">
+            <div class="row-header">
+              <div>
+                <span class="row-kicker">Ownership · Pointers</span>
+                <h2 class="row-title">Initiatives</h2>
+              </div>
+              <span class="row-sub">Programmes started across employee relations, handbooks, and campus leadership</span>
+            </div>
+
+            <div class="grid-4">
+              <article class="culture-card pointer-card" data-open-modal="goodfellows-retention">
+                <div>
+                  <div class="culture-num">INITIATIVE 01</div>
+                  <h3 style="margin: 6px 0">Intern Reflection Journal &amp; One-on-Ones</h3>
+                  <p style="margin: 0; font-size: 13px; color: var(--nf-muted)">
+                    Employee relations engagement programme designed with the Head of HR at Goodfellows.
+                  </p>
+                </div>
+                <span class="pointer-cta">Open Initiative →</span>
+              </article>
+
+              <article class="culture-card pointer-card" data-open-modal="goodfellows-handbook">
+                <div>
+                  <div class="culture-num">INITIATIVE 02</div>
+                  <h3 style="margin: 6px 0">Staff Handbooks, SOPs &amp; KPI Systems</h3>
+                  <p style="margin: 0; font-size: 13px; color: var(--nf-muted)">
+                    Built written people policies and performance review systems to replace informal processes.
+                  </p>
+                </div>
+                <span class="pointer-cta">Open Systems Card →</span>
+              </article>
+
+              <article class="culture-card pointer-card" data-open-modal="hros-better">
+                <div>
+                  <div class="culture-num">INITIATIVE 03</div>
+                  <h3 style="margin: 6px 0">HROS Club · Founding Vice President</h3>
+                  <p style="margin: 0; font-size: 13px; color: var(--nf-muted)">
+                    Interactive HROS for Better story campaign built for the Masters' Union HR club community.
+                  </p>
+                </div>
+                <span class="pointer-cta">Open Story Build →</span>
+              </article>
+
+              <article class="culture-card pointer-card" data-open-modal="edu-kc">
+                <div>
+                  <div class="culture-num">INITIATIVE 04</div>
+                  <h3 style="margin: 6px 0">Head of Networking at E-Cell &amp; Podcast</h3>
+                  <p style="margin: 0; font-size: 13px; color: var(--nf-muted)">
+                    Outreach, alumni sessions, podcast hosting, and IIT NEC representation during KC College BMS.
+                  </p>
+                </div>
+                <span class="pointer-cta">Open KC College Card →</span>
+              </article>
+            </div>
+          </section>
+
+          <!-- ROW: PROJECTS (POINTER CARDS TO SINGLE-HOME PROJECT MODALS - NO DUPLICATED CARDS PER D9) -->
+          <section class="nf-row" id="rowProjects" data-row-tab="home hr analytics">
+            <div class="row-header">
+              <div>
+                <span class="row-kicker">Deliverables Index</span>
+                <h2 class="row-title">Projects</h2>
+              </div>
+              <span class="row-sub">Direct index into core HR deliverables across research, analytics, and org design</span>
+            </div>
+
+            <div class="grid-4">
+              <article class="culture-card pointer-card" data-open-modal="motivation-study">
+                <div>
+                  <div class="culture-num">RESEARCH PROJECT</div>
+                  <h3 style="margin: 6px 0">Startup Engagement Research Study</h3>
+                  <p style="margin: 0; font-size: 13px; color: var(--nf-muted)">
+                    Primary mixed-method survey, Pearson correlation, multiple regression, and qualitative coding.
+                  </p>
+                </div>
+                <span class="pointer-cta">Open Research &amp; PDF →</span>
+              </article>
+
+              <article class="culture-card pointer-card" data-open-modal="goodfellows-funnel">
+                <div>
+                  <div class="culture-num">TA ANALYTICS PROJECT</div>
+                  <h3 style="margin: 6px 0">3 Recruitment Funnel Dashboards</h3>
+                  <p style="margin: 0; font-size: 13px; color: var(--nf-muted)">
+                    Stage tracking and rejection diagnostics shipped across three iterations at Goodfellows.
+                  </p>
+                </div>
+                <span class="pointer-cta">Open Dashboards Case →</span>
+              </article>
+
+              <article class="culture-card pointer-card" data-open-modal="think-school-org">
+                <div>
+                  <div class="culture-num">0-TO-1 HR SYSTEMS</div>
+                  <h3 style="margin: 6px 0">Reporting Lines &amp; Assessment Design</h3>
+                  <p style="margin: 0; font-size: 13px; color: var(--nf-muted)">
+                    Founder-facing reporting clarity, competency frameworks, and structured hiring scorecards.
+                  </p>
+                </div>
+                <span class="pointer-cta">Open Think School Case →</span>
+              </article>
+
+              <article class="culture-card pointer-card" data-open-modal="goodfellows-handbook">
+                <div>
+                  <div class="culture-num">DOCUMENTATION PROJECT</div>
+                  <h3 style="margin: 6px 0">Employee Handbook &amp; Performance Matrix</h3>
+                  <p style="margin: 0; font-size: 13px; color: var(--nf-muted)">
+                    Written people handbook, SOP library, and structured KPI review trackers.
+                  </p>
+                </div>
+                <span class="pointer-cta">Open Handbook Case →</span>
+              </article>
+            </div>
+          </section>
+
+          <!-- ROW: HOW I WORK (PLAIN PRINCIPLES, ZERO STAT STRIPS PER C12/D10) -->
+          <section class="nf-row" id="rowHowIWork" data-row-tab="home hr">
+            <div class="row-header">
+              <div>
+                <span class="row-kicker">Operating Approach</span>
+                <h2 class="row-title">How I Work</h2>
+              </div>
+              <span class="row-sub">Listen first, isolate the real root leak, ship lightweight systems, track outcomes</span>
+            </div>
+
+            <div class="grid-4">
+              <article class="culture-card">
+                <div>
+                  <div class="culture-num">STEP 01</div>
+                  <h3 style="margin: 6px 0">Listen Before Prescribing</h3>
+                  <p style="margin: 0; font-size: 13px; color: var(--nf-muted)">
+                    Spend time close to employees and teams first so real friction surfaces before drafting rules.
+                  </p>
+                </div>
+              </article>
+
+              <article class="culture-card">
+                <div>
+                  <div class="culture-num">STEP 02</div>
+                  <h3 style="margin: 6px 0">Diagnose the Root Leak</h3>
+                  <p style="margin: 0; font-size: 13px; color: var(--nf-muted)">
+                    Use stage logs, structured feedback check-ins, and rejection weighting to separate symptoms from causes.
+                  </p>
+                </div>
+              </article>
+
+              <article class="culture-card">
+                <div>
+                  <div class="culture-num">STEP 03</div>
+                  <h3 style="margin: 6px 0">Write Light, Clear Systems</h3>
+                  <p style="margin: 0; font-size: 13px; color: var(--nf-muted)">
+                    Ship clear reporting lines, SOPs, handbooks, and buddy guides that teams actually open and use.
+                  </p>
+                </div>
+              </article>
+
+              <article class="culture-card">
+                <div>
+                  <div class="culture-num">STEP 04</div>
+                  <h3 style="margin: 6px 0">Measure What Changed</h3>
+                  <p style="margin: 0; font-size: 13px; color: var(--nf-muted)">
+                    Track conversion, retention, and engagement in dashboards so decisions rely on evidence, not guesswork.
+                  </p>
+                </div>
+              </article>
+            </div>
+          </section>
+
+          <!-- ROW: THINGS I'VE BUILT (CLEAN SIDE BUILDS, NO HR NUMBERS PER D11) -->
+          <section class="nf-row" id="rowThingsBuilt" data-row-tab="home beyond">
+            <div class="row-header">
+              <div>
+                <span class="row-kicker">Side Builds</span>
+                <h2 class="row-title">Things I've Built</h2>
+              </div>
+              <span class="row-sub">NXT, LocalLens India, Piece by Piece, and HROS for Better</span>
+            </div>
+
+            <div class="grid-4">
+              <article class="nf-card" data-show="piece-by-piece" data-open-modal="piece-by-piece">
+                <div class="card-thumb art-side">
+                  <svg class="card-svg-art" viewBox="0 0 112 76" aria-hidden="true">
+                    <rect x="22" y="18" width="28" height="28" rx="6" fill="#e50914" opacity="0.85" />
+                    <rect x="58" y="28" width="28" height="28" rx="6" fill="#f59e0b" opacity="0.9" />
+                  </svg>
+                  <div class="card-top-row">
+                    <span class="live-tag">LIVE GAME</span>
+                  </div>
+                  <div class="card-poster-title">
+                    <div class="card-poster-kicker">Side Build · UX</div>
+                    <div class="card-poster-name">PIECE BY PIECE</div>
+                  </div>
+                </div>
+                <div class="card-meta">
+                  <p style="margin: 0; font-size: 13px; color: var(--nf-muted)">
+                    A collaborative mystery game where talking to each other moves the story forward.
+                  </p>
+                  <div class="card-actions">
+                    <a class="nf-btn nf-btn--play" style="height: 32px; padding: 0 14px; font-size: 12px" href="https://piece-by-piece.ai.studio/" target="_blank" rel="noopener noreferrer">▶ Play</a>
+                    <button class="nf-circle" type="button" data-list-toggle="piece-by-piece" aria-label="Add">+</button>
+                  </div>
+                </div>
+              </article>
+
+              <article class="nf-card" data-show="nxt-ai" data-open-modal="nxt-ai">
+                <div class="card-thumb art-side">
+                  <svg class="card-svg-art" viewBox="0 0 112 76" aria-hidden="true">
+                    <circle cx="56" cy="38" r="26" fill="none" stroke="#f59e0b" stroke-width="1.8" stroke-dasharray="5 4" />
+                    <circle cx="56" cy="38" r="14" fill="none" stroke="#ea580c" stroke-width="2" />
+                    <circle cx="56" cy="38" r="4" fill="#46d369" />
+                  </svg>
+                  <div class="card-top-row">
+                    <span class="live-tag">WORK IN PROGRESS</span>
+                  </div>
+                  <div class="card-poster-title">
+                    <div class="card-poster-kicker">Side Build · Product</div>
+                    <div class="card-poster-name">NXT INTERFACE</div>
+                  </div>
+                </div>
+                <div class="card-meta">
+                  <p style="margin: 0; font-size: 13px; color: var(--nf-muted)">
+                    An executive intelligence interface. Live, and still actively evolving.
+                  </p>
+                  <div class="card-actions">
+                    <a class="nf-btn nf-btn--info" style="height: 32px; padding: 0 14px; font-size: 12px" href="https://nxt-ai.me/" target="_blank" rel="noopener noreferrer">Open ↗</a>
+                    <button class="nf-circle" type="button" data-list-toggle="nxt-ai" aria-label="Add">+</button>
+                  </div>
+                </div>
+              </article>
+
+              <article class="nf-card" data-show="local-lens" data-open-modal="local-lens">
+                <div class="card-thumb art-side">
+                  <svg class="card-svg-art" viewBox="0 0 112 76" aria-hidden="true">
+                    <path d="M18 56 C36 20, 74 56, 94 20" fill="none" stroke="#46d369" stroke-width="3" />
+                    <circle cx="18" cy="56" r="5" fill="#f59e0b" />
+                    <circle cx="94" cy="20" r="5" fill="#46d369" />
+                  </svg>
+                  <div class="card-top-row">
+                    <span class="live-tag">SHIPPED</span>
+                  </div>
+                  <div class="card-poster-title">
+                    <div class="card-poster-kicker">Side Build · Travel</div>
+                    <div class="card-poster-name">LOCALLENS INDIA</div>
+                  </div>
+                </div>
+                <div class="card-meta">
+                  <p style="margin: 0; font-size: 13px; color: var(--nf-muted)">
+                    A local-first travel planner highlighting hidden spots and custom routes.
+                  </p>
+                  <div class="card-actions">
+                    <a class="nf-btn nf-btn--info" style="height: 32px; padding: 0 14px; font-size: 12px" href="https://local-lens-india-me.lovable.app/" target="_blank" rel="noopener noreferrer">Open ↗</a>
+                    <button class="nf-circle" type="button" data-list-toggle="local-lens" aria-label="Add">+</button>
+                  </div>
+                </div>
+              </article>
+
+              <article class="nf-card" data-show="hros-better" data-open-modal="hros-better">
+                <div class="card-thumb art-side">
+                  <svg class="card-svg-art" viewBox="0 0 112 76" aria-hidden="true">
+                    <rect x="20" y="16" width="32" height="44" rx="4" fill="#ea580c" opacity="0.8" />
+                    <rect x="58" y="16" width="32" height="44" rx="4" fill="#f59e0b" opacity="0.9" />
+                  </svg>
+                  <div class="card-top-row">
+                    <span class="live-tag">STORY</span>
+                  </div>
+                  <div class="card-poster-title">
+                    <div class="card-poster-kicker">Masters' Union Club</div>
+                    <div class="card-poster-name">HROS FOR BETTER</div>
+                  </div>
+                </div>
+                <div class="card-meta">
+                  <p style="margin: 0; font-size: 13px; color: var(--nf-muted)">
+                    My HROS Club campaign designed and shipped as an interactive story.
+                  </p>
+                  <div class="card-actions">
+                    <a class="nf-btn nf-btn--info" style="height: 32px; padding: 0 14px; font-size: 12px" href="https://hros4better.lovable.app/" target="_blank" rel="noopener noreferrer">Open ↗</a>
+                    <button class="nf-circle" type="button" data-list-toggle="hros-better" aria-label="Add">+</button>
+                  </div>
+                </div>
+              </article>
+            </div>
+          </section>
+
+          <!-- ROW: HOW I THINK ABOUT CULTURE (PRINCIPLES STAND ALONE, STAT STRIPS REMOVED PER B19/D10) -->
+          <section class="nf-row" id="culture-row" data-row-tab="home culture hr">
+            <div class="row-header">
+              <div>
+                <span class="row-kicker">Values &amp; Handbook Notes</span>
+                <h2 class="row-title">How I Think About Culture (In My Own Words)</h2>
+              </div>
+              <span class="row-sub">Five principles written from my own work, built to pair with teams like Duolingo</span>
+            </div>
+
+            <div class="grid-5">
+              <article class="culture-card">
+                <div>
+                  <div class="culture-num">01</div>
+                  <h3 style="margin: 8px 0 6px">Get close to the people first.</h3>
+                  <p style="margin: 0; font-size: 13px; color: var(--nf-muted)">
+                    Context before conclusions. The human layer is usually where the real problem lives,
+                    so that is where I start.
+                  </p>
+                </div>
+              </article>
+
+              <article class="culture-card">
+                <div>
+                  <div class="culture-num">02</div>
+                  <h3 style="margin: 8px 0 6px">Find the real problem under the first one.</h3>
+                  <p style="margin: 0; font-size: 13px; color: var(--nf-muted)">
+                    The first brief is rarely the whole brief. I keep asking until the actual problem
+                    shows itself.
+                  </p>
+                </div>
+              </article>
+
+              <article class="culture-card">
+                <div>
+                  <div class="culture-num">03</div>
+                  <h3 style="margin: 8px 0 6px">Structure is for thriving, not control.</h3>
+                  <p style="margin: 0; font-size: 13px; color: var(--nf-muted)">
+                    Keep the individuality, lose the chaos. Systems should help people do their best
+                    work, not box them in.
+                  </p>
+                </div>
+              </article>
+
+              <article class="culture-card">
+                <div>
+                  <div class="culture-num">04</div>
+                  <h3 style="margin: 8px 0 6px">Let the data settle it.</h3>
+                  <p style="margin: 0; font-size: 13px; color: var(--nf-muted)">
+                    Measure, then argue. People analytics turns opinions into decisions everyone can
+                    see the reasoning behind.
+                  </p>
+                </div>
+              </article>
+
+              <article class="culture-card">
+                <div>
+                  <div class="culture-num">05</div>
+                  <h3 style="margin: 8px 0 6px">Make it fun, then make it work.</h3>
+                  <p style="margin: 0; font-size: 13px; color: var(--nf-muted)">
+                    Ship the first version, watch what happens, improve it in the open. Play is a
+                    feature, not a distraction.
+                  </p>
+                </div>
+              </article>
+            </div>
+
+            <div class="culture-quote-band">
+              If a few of these remind you of
+              <a href="https://handbook.duolingo.com/" target="_blank" rel="noopener noreferrer"
+                >Duolingo's culture handbook</a
+              >, that is deliberate. It is the kind of workplace I am building toward, and the
+              standard I hold my own work to.
+            </div>
+          </section>
+
+          <!-- ROW: PANEL Q&A EPISODES (ANSWERS CONSISTENT WORD-FOR-NUMBER PER B20/D13) -->
+          <section class="nf-row" id="rowQA" data-row-tab="home hr analytics">
+            <div class="episodes-box">
+              <div class="episodes-head">
+                <div>
+                  <h2 class="row-title" style="margin-bottom: 2px">Panel Q&amp;A · Season 1</h2>
+                  <span style="font-size: 13px; color: var(--nf-muted)">
+                    Tap any episode to read the honest answer. Prewritten from real work, not a live AI.
+                  </span>
+                </div>
+                <span style="font-size: 13px; color: var(--nf-amber); font-weight: 700">5 Episodes</span>
+              </div>
+
+              <div class="episode-row is-active" data-qa-ep="ep1">
+                <div class="ep-num">1</div>
+                <div class="ep-thumb art-thinkschool">EP 1</div>
+                <div>
+                  <div class="ep-meta">
+                    <span>Why HR, without the straight-line path?</span>
+                    <span style="color: var(--nf-dim); font-weight: 500">1m read</span>
+                  </div>
+                  <p class="ep-desc">
+                    How Think School and Goodfellows led into Masters' Union HR &amp; Organisation Strategy.
+                  </p>
+                </div>
+              </div>
+
+              <div class="episode-row" data-qa-ep="ep2">
+                <div class="ep-num">2</div>
+                <div class="ep-thumb art-goodfellows">EP 2</div>
+                <div>
+                  <div class="ep-meta">
+                    <span>Show me a real people problem you solved</span>
+                    <span style="color: var(--nf-dim); font-weight: 500">1m read</span>
+                  </div>
+                  <p class="ep-desc">
+                    Building 3 recruitment dashboards at Goodfellows and fixing intern extensions.
+                  </p>
+                </div>
+              </div>
+
+              <div class="episode-row" data-qa-ep="ep3">
+                <div class="ep-num">3</div>
+                <div class="ep-thumb art-kc">EP 3</div>
+                <div>
+                  <div class="ep-meta">
+                    <span>How do you actually use data?</span>
+                    <span style="color: var(--nf-dim); font-weight: 500">1m read</span>
+                  </div>
+                  <p class="ep-desc">
+                    Funnel dashboards plus a 75-person regression study with an honest caveat.
+                  </p>
+                </div>
+              </div>
+
+              <div class="episode-row" data-qa-ep="ep4">
+                <div class="ep-num">4</div>
+                <div class="ep-thumb art-mu">EP 4</div>
+                <div>
+                  <div class="ep-meta">
+                    <span>What are the first 90 days with you like?</span>
+                    <span style="color: var(--nf-dim); font-weight: 500">1m read</span>
+                  </div>
+                  <p class="ep-desc">Listen first, diagnose the root problem, ship measured fixes.</p>
+                </div>
+              </div>
+
+              <div class="episode-row" data-qa-ep="ep5">
+                <div class="ep-num">5</div>
+                <div class="ep-thumb art-younity">EP 5</div>
+                <div>
+                  <div class="ep-meta">
+                    <span>What do you actually believe?</span>
+                    <span style="color: var(--nf-dim); font-weight: 500">1m read</span>
+                  </div>
+                  <p class="ep-desc">Five plain working rules tested across startups.</p>
+                </div>
+              </div>
+
+              <div
+                style="
+                  margin-top: 16px;
+                  padding: 16px;
+                  background: #1a1412;
+                  border: 1px solid var(--nf-border);
+                  border-radius: 6px;
+                "
+                aria-live="polite"
+              >
+                <div style="font-size: 11px; color: var(--nf-amber); font-weight: 800; letter-spacing: 0.1em; margin-bottom: 6px">
+                  NOW PLAYING ANSWER
+                </div>
+                <p id="qaActiveAns" style="margin: 0; color: #fff9f2; font-size: 14px">
+                  The work found me before the title did. At Think School I helped set up core HR
+                  systems and reporting lines for a 15-member startup. At Goodfellows I built 3
+                  recruitment dashboards and authored the employee handbook, KPI frameworks, and SOPs
+                  myself. Masters' Union is me matching the degree to the work I already do.
+                </p>
+              </div>
+            </div>
+          </section>
+
+          <!-- ROW: BEYOND WORK (PUBLIC SPEAKING, SPORTS, KALA - NO WORK/CAMPUS OVERLAP PER B11-B13/D12) -->
+          <section class="nf-row" id="rowBeyondWork" data-row-tab="home beyond">
+            <div class="row-header">
+              <div>
+                <span class="row-kicker">Life Outside Work</span>
+                <h2 class="row-title">Beyond Work · Speaking, Sports &amp; Kala</h2>
+              </div>
+              <span class="row-sub">Public speaking, Wesness 5K &amp; athletics, and Kala (dance and acting)</span>
+            </div>
+
+            <div class="grid-3">
+              <article class="nf-card" data-show="beyond-stage" data-open-modal="beyond-stage">
+                <div class="card-thumb">
+                  <img class="card-thumb-photo" src="assets/me/candid-3-stage.jpg" alt="Ashwini speaking on stage" />
+                  <div class="card-thumb-scrim"></div>
+                  <div class="card-top-row">
+                    <span class="live-tag">PUBLIC SPEAKING</span>
+                  </div>
+                  <div class="card-poster-title">
+                    <div class="card-poster-kicker">Stage &amp; Hosting</div>
+                    <div class="card-poster-name">SPEAKING ON STAGE</div>
+                  </div>
+                </div>
+                <div class="card-meta">
+                  <p style="margin: 0; font-size: 13px; color: var(--nf-muted)">
+                    Stage sessions, live event hosting, and moderating panels with clarity and composure.
+                  </p>
+                  <div class="card-actions">
+                    <button class="nf-circle nf-circle--play" type="button" data-open-modal="beyond-stage" aria-label="Open photo">▶</button>
+                    <button class="nf-circle" type="button" data-list-toggle="beyond-stage" aria-label="Add">+</button>
+                  </div>
+                </div>
+              </article>
+
+              <article class="nf-card" data-show="beyond-running" data-open-modal="beyond-running">
+                <div class="card-thumb">
+                  <img class="card-thumb-photo" src="assets/me/candid-1-running.jpg" alt="Ashwini at Wesness 5K" />
+                  <div class="card-thumb-scrim"></div>
+                  <div class="card-top-row">
+                    <span class="live-tag">MARATHON &amp; SPORTS</span>
+                  </div>
+                  <div class="card-poster-title">
+                    <div class="card-poster-kicker">Athletics &amp; Endurance</div>
+                    <div class="card-poster-name">WESNESS 5K &amp; ATHLETICS</div>
+                  </div>
+                </div>
+                <div class="card-meta">
+                  <p style="margin: 0; font-size: 13px; color: var(--nf-muted)">
+                    Wesness 5K finisher, school district/state shot put and discus medals, Kerala State Sub-Junior Netball, school basketball Vice Captain, and KC College gold in shot put &amp; discus.
+                  </p>
+                  <div class="card-actions">
+                    <button class="nf-circle nf-circle--play" type="button" data-open-modal="beyond-running" aria-label="Open photo">▶</button>
+                    <button class="nf-circle" type="button" data-list-toggle="beyond-running" aria-label="Add">+</button>
+                  </div>
+                </div>
+              </article>
+
+              <article class="nf-card" data-show="beyond-dance" data-open-modal="beyond-dance">
+                <div class="card-thumb">
+                  <img class="card-thumb-photo" src="assets/me/candid-2-bharatanatyam.jpg" alt="Ashwini performing Bharatanatyam" />
+                  <div class="card-thumb-scrim"></div>
+                  <div class="card-top-row">
+                    <span class="live-tag">KALA · DANCE &amp; ACTING</span>
+                  </div>
+                  <div class="card-poster-title">
+                    <div class="card-poster-kicker">Bharatanatyam &amp; Theatre</div>
+                    <div class="card-poster-name">KALA · STAGE CRAFT</div>
+                  </div>
+                </div>
+                <div class="card-meta">
+                  <p style="margin: 0; font-size: 13px; color: var(--nf-muted)">
+                    Years of Bharatanatyam training and stage performance alongside acting and cultural awards.
+                  </p>
+                  <div class="card-actions">
+                    <button class="nf-circle nf-circle--play" type="button" data-open-modal="beyond-dance" aria-label="Open photo">▶</button>
+                    <button class="nf-circle" type="button" data-list-toggle="beyond-dance" aria-label="Add">+</button>
+                  </div>
+                </div>
+              </article>
+            </div>
+          </section>
+
+          <!-- ROW: LET'S CONNECT (THE ONLY CONTACT BLOCK ON THE MAIN PAGE PER D14/B16/B21) -->
+          <section class="nf-row" id="rowConnect" data-row-tab="home hr culture beyond">
+            <div class="row-header">
+              <div>
+                <span class="row-kicker">Direct Contact</span>
+                <h2 class="row-title">Let's Connect</h2>
+              </div>
+              <span class="row-sub">Email, phone, HR Resume (Dec 8), and LinkedIn</span>
+            </div>
+
+            <div class="grid-3">
+              <div class="cv-box">
+                <span class="row-kicker">Direct Reach</span>
+                <h3 style="margin: 2px 0 8px">Email &amp; Phone</h3>
+                <p style="margin: 0 0 6px; font-size: 13.5px; color: var(--nf-text)">
+                  ashwini.pillai2027@mastersunion.org
+                </p>
+                <p style="margin: 0 0 14px; font-size: 13px; color: var(--nf-muted)">
+                  +91 8848433804 · Gurugram / Mumbai
+                </p>
+                <div style="display: flex; gap: 8px; flex-wrap: wrap">
+                  <a class="nf-btn nf-btn--play" style="height: 34px; padding: 0 14px; font-size: 12.5px" href="mailto:ashwini.pillai2027@mastersunion.org">
+                    Email Ashwini
+                  </a>
+                  <button class="nf-btn nf-btn--outline" id="copyEmailConnectBtn" style="height: 34px; padding: 0 14px; font-size: 12.5px" type="button">
+                    Copy Email
+                  </button>
+                </div>
+              </div>
+
+              <div class="cv-box">
+                <span class="row-kicker">Resume</span>
+                <h3 style="margin: 2px 0 8px">HR Resume &amp; Quick Scan</h3>
+                <p style="margin: 0 0 14px; font-size: 13px; color: var(--nf-muted)">
+                  Updated HR Resume (Dec 8, hosted on this site) or one-page 60-Second CV view.
+                </p>
+                <div style="display: flex; gap: 8px; flex-wrap: wrap">
+                  <a
+                    class="nf-btn nf-btn--warm"
+                    style="height: 34px; padding: 0 14px; font-size: 12.5px"
+                    href="Ashwini_Pillai_HR_Resume.pdf"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >
+                    HR Resume PDF ↗
+                  </a>
+                  <button class="nf-btn nf-btn--info" style="height: 34px; padding: 0 14px; font-size: 12.5px" type="button" data-quick-cv>
+                    60s CV
+                  </button>
+                </div>
+              </div>
+
+              <div class="cv-box">
+                <span class="row-kicker">Profile &amp; Reel</span>
+                <h3 style="margin: 2px 0 8px">LinkedIn &amp; Video Reel</h3>
+                <p style="margin: 0 0 14px; font-size: 13px; color: var(--nf-muted)">
+                  Connect on LinkedIn or watch the 4-part story reel across my roles and research.
+                </p>
+                <div style="display: flex; gap: 8px; flex-wrap: wrap">
+                  <a
+                    class="nf-btn nf-btn--info"
+                    style="height: 34px; padding: 0 14px; font-size: 12.5px"
+                    href="https://www.linkedin.com/in/ashwini-pillai-a27s10/"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >
+                    LinkedIn ↗
+                  </a>
+                  <button class="nf-btn nf-btn--outline" style="height: 34px; padding: 0 14px; font-size: 12.5px" type="button" data-play-reel>
+                    ▶ My video
+                  </button>
+                </div>
+              </div>
+            </div>
+          </section>
+        </div>
+      </div>
+    </main>
+
+    <!-- FOOTER (CLEAN FOOTER PER B21/C18) -->
+    <footer class="nf-footer">
+      <div>
+        Questions? Email
+        <a href="mailto:ashwini.pillai2027@mastersunion.org" style="text-decoration: underline">
+          ashwini.pillai2027@mastersunion.org
+        </a>
+        · +91 8848433804
+      </div>
+
+      <div class="footer-links">
+        <a href="Ashwini_Pillai_HR_Resume.pdf" target="_blank" rel="noopener noreferrer">HR Resume PDF</a>
+        <a href="Ashwini_Pillai_75_Respondent_Study.pdf" target="_blank" rel="noopener noreferrer">75-Person Study PDF ↗</a>
+        <a href="https://www.linkedin.com/in/ashwini-pillai-a27s10/" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a>
+        <button type="button" data-open-modal="goodfellows-funnel">Hiring Funnel Case</button>
+        <button type="button" data-open-modal="goodfellows-retention">Intern Extension Initiative</button>
+        <button type="button" data-open-modal="think-school-org">Reporting Lines &amp; Systems</button>
+        <button type="button" data-open-modal="motivation-study">Motivation Study</button>
+        <button type="button" id="copyEmailBtn">Copy Email Address</button>
+        <button type="button" data-quick-cv>60-Second Quick CV</button>
+      </div>
+
+      <p style="margin: 0">
+        An independent Netflix-inspired portfolio by Ashwini Shreedharan Pillai. Not affiliated
+        with Netflix.
+      </p>
+    </footer>
+
+    <!-- "MORE INFO" MODAL (ONLY WORK & EDUCATION CARDS SHOW THEIR OWN EPISODES BLOCK PER C23) -->
+    <div
+      class="modal-backdrop"
+      id="infoModal"
+      role="dialog"
+      aria-modal="true"
+      aria-labelledby="mTitle"
+      aria-hidden="true"
+    >
+      <div class="nf-modal">
+        <div class="nf-modal-hero">
+          <button class="nf-modal-close" id="closeInfoBtn" type="button" aria-label="Close">×</button>
+          <img
+            id="mImg"
+            src=""
+            alt=""
+            style="display: none; position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; opacity: 0.35"
+          />
+          <div style="position: relative; z-index: 2">
+            <h2 id="mTitle" style="font-family: var(--font-display); font-size: 2.5rem; margin-bottom: 10px">
+              Title
+            </h2>
+            <div style="display: flex; gap: 10px; align-items: center; flex-wrap: wrap">
+              <button class="nf-btn nf-btn--play" style="height: 38px; padding: 0 18px; font-size: 14px" type="button" data-play-reel>
+                ▶ Play Reel
+              </button>
+              <button class="nf-circle" id="mListBtn" type="button" aria-label="Add to My List">+</button>
+              <a
+                class="nf-btn nf-btn--info"
+                id="mLink"
+                href="#"
+                target="_blank"
+                rel="noopener noreferrer"
+                style="display: none; height: 38px; padding: 0 16px; font-size: 14px"
+              >
+                Open Live ↗
+              </a>
+            </div>
+            <div class="card-ref-links" id="mExtraLinks" style="margin-top: 10px"></div>
+          </div>
+        </div>
+
+        <div class="nf-modal-grid">
+          <div style="display: grid; gap: 14px">
+            <div style="display: flex; gap: 10px; align-items: center; font-size: 14px; flex-wrap: wrap">
+              <span style="color: var(--nf-amber); font-weight: 700" id="mMeta">2025</span>
+            </div>
+            <div id="mProblemWrap">
+              <strong style="font-size: 12px; color: var(--nf-dim); text-transform: uppercase" id="mProblemLabel">The Problem</strong>
+              <p id="mProblem" style="margin: 4px 0 0; font-size: 14px"></p>
+            </div>
+            <div id="mDidWrap">
+              <strong style="font-size: 12px; color: var(--nf-dim); text-transform: uppercase" id="mDidLabel">What I Built</strong>
+              <p id="mDid" style="margin: 4px 0 0; font-size: 14px"></p>
+            </div>
+            <div id="mMovedWrap">
+              <strong style="font-size: 12px; color: var(--nf-dim); text-transform: uppercase" id="mMovedLabel">Confirmed Outcome</strong>
+              <p id="mMoved" style="margin: 4px 0 0; font-size: 14px; color: var(--nf-green); font-weight: 600"></p>
+            </div>
+          </div>
+
+          <div class="nf-modal-credits">
+            <div><span>Organisation:</span> <strong id="mOrg">Organisation</strong></div>
+            <div><span>Focus:</span> <strong id="mTags">Focus</strong></div>
+            <div><span>Contact:</span> ashwini.pillai2027@mastersunion.org</div>
+          </div>
+        </div>
+
+        <div class="modal-season-bar" id="modalEpisodesBar" style="display: none">
+          <div style="display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 10px; margin-bottom: 12px">
+            <h3 style="margin: 0" id="modalEpisodesHeading">Sub-Items</h3>
+          </div>
+          <div id="seasonEpisodes"></div>
+        </div>
+      </div>
+    </div>
+
+    <!-- VIDEO REEL PLAYER MODAL -->
+    <div
+      class="modal-backdrop"
+      id="playerModal"
+      role="dialog"
+      aria-modal="true"
+      aria-labelledby="playerTitle"
+      aria-hidden="true"
+    >
+      <div class="player-modal">
+        <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 12px">
+          <span id="playerEp" style="font-size: 13px; font-weight: 700; color: var(--nf-amber)">
+            Episode 1 of 4
+          </span>
+          <button class="nf-circle" id="closePlayerBtn" type="button" aria-label="Close player">×</button>
+        </div>
+
+        <div class="player-stage">
+          <div>
+            <h2 id="playerTitle" style="font-family: var(--font-display); font-size: 2rem; margin-bottom: 10px">
+              Headline
+            </h2>
+            <p id="playerBody" style="color: var(--nf-muted); margin: 0"></p>
+          </div>
+          <img
+            id="playerImg"
+            src="assets/me/headshot.jpg"
+            alt="Reel preview"
+            style="width: 100%; height: 220px; object-fit: cover; object-position: center 20%; border-radius: 6px"
+          />
+        </div>
+
+        <div class="player-scrubber">
+          <div class="player-scrubber-fill" id="playerFill"></div>
+        </div>
+
+        <div style="display: flex; justify-content: space-between; gap: 10px">
+          <button class="nf-btn nf-btn--info" style="height: 38px; padding: 0 18px; font-size: 14px" id="playerPrev" type="button">
+            ‹ Prev Episode
+          </button>
+          <button class="nf-btn nf-btn--play" style="height: 38px; padding: 0 18px; font-size: 14px" id="playerNext" type="button">
+            Next Episode ›
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <div class="nf-toast" id="nfToast" role="status" aria-live="polite">Saved</div>
+
+    <script src="app.js?v=20261209-v4"></script>
+  </body>
+</html>

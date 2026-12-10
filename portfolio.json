@@ -1,0 +1,314 @@
+{
+  "version": 1,
+  "me": {
+    "name": "Ashwini Shreedharan Pillai",
+    "target_role": "HR Business Partner / People & Culture / People Analyst",
+    "domain": "HR",
+    "target_companies": [
+      "Duolingo",
+      "Deloitte",
+      "Mercer",
+      "Unilever",
+      "Microsoft",
+      "Amazon",
+      "Adobe"
+    ],
+    "line": "I bring structure to people problems—backed by 250+ profiles screened, 45→75+ scale, and a 75-person study.",
+    "bio60": "PGP in HR & Organisation Strategy candidate at Masters' Union with an ISB Applied Business Analytics certificate (95.43%) and BMS HR (9.96/10). At Think School's founder's office I designed reporting structures for a 15-member startup; at Goodfellows I scaled 45 to 75+ staff and wrote the employee handbook, performance framework, and burnout inventory.",
+    "unusual": "District and state-level Shot Put and Discus medallist, years of Bharatanatyam, Wesness 5K finisher, Kerala State Sub-Junior Netball player, and public speaking on stage—showing up and steady discipline across sport, craft, and work.",
+    "location": "Gurugram, Haryana, India",
+    "buckets": [
+      "Attract",
+      "Hire",
+      "Onboard",
+      "Grow",
+      "Retain"
+    ],
+    "work_intro": "My work spans the full employee journey across Attract, Hire, Onboard, Grow, and Retain—combining hands-on HR operations with people analytics and organisation design.",
+    "photos": {
+      "headshot": "assets/me/headshot.jpg",
+      "candids": [
+        "assets/me/candid-1-running.jpg",
+        "assets/me/candid-2-bharatanatyam.jpg",
+        "assets/me/candid-3-stage.jpg"
+      ]
+    }
+  },
+  "experience": [
+    {
+      "company": "Think School",
+      "role": "Founder's Office & Talent Acquisition Intern",
+      "start": "Jan 2026",
+      "end": "Apr 2026",
+      "team_line": "Designed reporting structures, hiring frameworks, and core HR policies for a 15-member startup while screening 250+ profiles and interviewing 50+ candidates."
+    },
+    {
+      "company": "Goodfellows India",
+      "role": "HR Executive",
+      "start": "Apr 2025",
+      "end": "Dec 2025",
+      "team_line": "Supported 67% workforce growth (45 to 75+ staff across 9 departments), built recruitment funnel analytics and MIS dashboards, and wrote the employee handbook, performance framework, and burnout inventory."
+    },
+    {
+      "company": "Goodfellows India",
+      "role": "HR Intern",
+      "start": "Jun 2024",
+      "end": "Mar 2025",
+      "team_line": "Redesigned onboarding journeys and buddy programmes while delivering 900+ companionship hours over 18 months."
+    },
+    {
+      "company": "Younity.in",
+      "role": "HR Team Lead (Part-time)",
+      "start": "Jul 2023",
+      "end": "Jun 2024",
+      "team_line": "Earned 2 promotions in 11 months, leading hiring, onboarding, coaching, and reviews for 30–40 interns monthly."
+    }
+  ],
+  "projects": [
+    {
+      "id": "goodfellows-recruitment-funnel",
+      "title": "Recruitment Funnel Intelligence & Rejection Weighting",
+      "context": "work",
+      "problem": "Hiring at Goodfellows generated information at every step, but nobody could say where candidates were being lost or why.",
+      "did": "Mapped the hiring funnel from application to offer across 100+ monthly apps and 25 weekly interviews, tracking conversion by stage and weighting every rejection reason to turn raw records into a process diagnosis.",
+      "role": "HR Executive (Owner)",
+      "team_size": null,
+      "number": "67% workforce growth (45 to 75+ staff across 9 departments)",
+      "approx": false,
+      "proof_url": "",
+      "tags": ["People Analytics", "Talent Acquisition", "Funnel Diagnostics", "Workforce Planning"],
+      "bucket": "Hire",
+      "brief": "Mapped application-to-offer conversion and weighted rejection reasons during 45 to 75+ staff expansion.",
+      "strength": 4,
+      "hero": true,
+      "cover": "",
+      "shots": [],
+      "writeup": ""
+    },
+    {
+      "id": "goodfellows-rotational-retention",
+      "title": "Rotational Retention, Culture Pulse & Burnout Inventory",
+      "context": "work",
+      "problem": "Rotational employees risked early drop-off during rapid expansion without structured sentiment tracking or burnout detection.",
+      "did": "Wrote the burnout inventory, built feedback frameworks and culture pulse reviews, and ran structured engagement programmes to surface trends for leadership.",
+      "role": "HR Executive (Owner)",
+      "team_size": null,
+      "number": "+40% tenure among rotational employees",
+      "approx": false,
+      "proof_url": "",
+      "tags": ["Employee Experience", "Retention", "Culture Pulse", "People Analytics"],
+      "bucket": "Retain",
+      "brief": "Lifted rotational employee tenure by 40% via burnout inventory, culture pulse reviews, and engagement programmes.",
+      "strength": 4,
+      "hero": true,
+      "cover": "",
+      "shots": [],
+      "writeup": ""
+    },
+    {
+      "id": "independent-motivation-study",
+      "title": "What Actually Drives Young Professionals (75-Person Study)",
+      "context": "side",
+      "problem": "What motivates 18 to 35-year-old professionals working in Mumbai startups?",
+      "did": "Ran an independent 75-respondent mixed-method study combining structured questionnaires, correlation and regression analysis, and thematic coding of open-ended responses.",
+      "role": "Lead Researcher",
+      "team_size": 1,
+      "number": "75 respondents (mixed-method correlation & regression)",
+      "approx": false,
+      "proof_url": "",
+      "tags": ["Organisational Research", "People Analytics", "Behavioural Science", "Retention"],
+      "bucket": "Retain",
+      "brief": "75-respondent mixed-method study finding intrinsic motivation had the stronger association with engagement.",
+      "strength": 4,
+      "hero": true,
+      "cover": "",
+      "shots": [],
+      "writeup": ""
+    },
+    {
+      "id": "think-school-org-design",
+      "title": "0-to-1 Organisation Design & Hiring Frameworks",
+      "context": "internship",
+      "problem": "In a fast-moving 15-member startup, roles evolved quickly and reporting lines blurred across Product, Marketing, and Operations.",
+      "did": "Designed reporting structures, clarified ownership, built competency frameworks, PMS, and HR policies, and screened 250+ profiles and 50+ interviews to shortlist 15 finalists.",
+      "role": "Founder's Office & Talent Acquisition Intern",
+      "team_size": null,
+      "number": "15-member org structure; 250+ screened, 50+ interviewed, 15 shortlisted",
+      "approx": false,
+      "proof_url": "",
+      "tags": ["Organisation Design", "HRBP", "Competency Frameworks", "Talent Acquisition"],
+      "bucket": "Hire",
+      "brief": "Designed reporting lines and hiring frameworks for a 15-member startup; screened 250+, shortlisted 15.",
+      "strength": 4,
+      "hero": true,
+      "cover": "",
+      "shots": [],
+      "writeup": ""
+    },
+    {
+      "id": "goodfellows-handbook-performance",
+      "title": "Employee Handbook, Performance Framework & MIS",
+      "context": "work",
+      "problem": "Growing across 9 departments meant onboarding, policies, and performance evaluation needed written standards and real-time tracking.",
+      "did": "Wrote the employee handbook and performance framework from scratch, built KPI frameworks and HR MIS dashboards for 45–75 staff, and redesigned onboarding buddy programmes.",
+      "role": "HR Executive / HR Intern",
+      "team_size": null,
+      "number": "3 core org documents written; 45–75 staff tracked",
+      "approx": false,
+      "proof_url": "",
+      "tags": ["Performance Management", "Onboarding", "MIS Dashboards", "HR Policies"],
+      "bucket": "Grow",
+      "brief": "Wrote the employee handbook, performance framework, and MIS dashboards for 45–75 staff.",
+      "strength": 4,
+      "hero": true,
+      "cover": "",
+      "shots": [],
+      "writeup": ""
+    },
+    {
+      "id": "younity-intern-engine",
+      "title": "High-Volume Intern Onboarding & Coaching Engine",
+      "context": "work",
+      "problem": "Remote monthly intern cohorts needed consistent hiring, onboarding, skill coaching, and performance accountability.",
+      "did": "Led hiring, onboarding, training, and performance reviews for 30–40 interns monthly while coaching teams on execution.",
+      "role": "HR Team Lead (Part-time)",
+      "team_size": null,
+      "number": "30–40 interns/month; Rs 1.3 lakh+ revenue",
+      "approx": false,
+      "proof_url": "",
+      "tags": ["L&D", "Onboarding", "Talent Management", "Coaching"],
+      "bucket": "Onboard",
+      "brief": "Led hiring, onboarding, and coaching for 30–40 interns monthly while driving Rs 1.3 lakh+ in revenue.",
+      "strength": 4,
+      "hero": false,
+      "cover": "",
+      "shots": [],
+      "writeup": ""
+    },
+    {
+      "id": "attract-employer-branding",
+      "title": "LinkedIn Hiring Ads & Employer Brand Strategy",
+      "context": "work",
+      "problem": "Early-stage teams at Think School and Goodfellows needed stronger inbound candidate pipelines and clearer employer positioning.",
+      "did": "Ran LinkedIn ads and shaped employer branding strategy at Think School and Goodfellows, alongside leading E-Cell networking and hosting the annual podcast series.",
+      "role": "HR Executive / TA Intern / Head of Networking",
+      "team_size": null,
+      "number": "2 startup employer-brand programmes + LinkedIn ads",
+      "approx": false,
+      "proof_url": "",
+      "tags": ["Employer Branding", "Attract", "Talent Acquisition", "Community"],
+      "bucket": "Attract",
+      "brief": "Ran LinkedIn hiring ads and employer branding strategy across Think School and Goodfellows.",
+      "strength": 3,
+      "hero": false,
+      "cover": "",
+      "shots": [],
+      "writeup": ""
+    },
+    {
+      "id": "piece-by-piece-experiment",
+      "title": "Piece by Piece — Collaborative Mystery Game",
+      "context": "side",
+      "problem": "Can a digital product make people put their phones down and actually talk to each other?",
+      "did": "Designed a collaborative mystery game where face-to-face conversation and listening between players is the core mechanic moving the story forward.",
+      "role": "Creator / Product & UX",
+      "team_size": 1,
+      "number": "Live playable product experiment",
+      "approx": false,
+      "proof_url": "https://piece-by-piece.ai.studio/",
+      "tags": ["Product Experiment", "UX", "Gamification", "Team Dynamics"],
+      "bucket": "Onboard",
+      "brief": "Built a collaborative mystery game where listening and conversation move the story forward.",
+      "strength": 4,
+      "hero": false,
+      "cover": "",
+      "shots": [],
+      "writeup": ""
+    }
+  ],
+  "education": [
+    {
+      "school": "Masters' Union",
+      "degree": "PGP in Human Resources and Organisation Strategy (Founding Vice President, HROS Club)",
+      "year": "2026–2027"
+    },
+    {
+      "school": "Indian School of Business (ISB)",
+      "degree": "Applied Business Analytics (Score: 95.43%)",
+      "year": "Apr 2026"
+    },
+    {
+      "school": "Kishinchand Chellaram College, HSNC University",
+      "degree": "Bachelor of Management Studies (Human Resources) — CGPA: 9.96/10, Top 5 of 250+",
+      "year": "2023–2025"
+    },
+    {
+      "school": "Shree L.R. Tiwari Degree College",
+      "degree": "Bachelor of Management Studies (Class Representative & Assistant Contingent Leader)",
+      "year": "2022–2023"
+    },
+    {
+      "school": "Toc-H (Res) Public School",
+      "degree": "CBSE XII (87%) & CBSE X (94.4%) — Best Outgoing Student",
+      "year": "2020–2022"
+    }
+  ],
+  "wins": [
+    {
+      "what": "First part-time intern to earn Goodfellow of the Month at Goodfellows",
+      "number": "1st part-time intern",
+      "year": "2024–2025"
+    },
+    {
+      "what": "2 promotions in 11 months at Younity (BD Intern to HR Team Lead) + 8+ performance awards",
+      "number": "2 promotions, 8+ awards",
+      "year": "2023–2024"
+    },
+    {
+      "what": "Top 5 of 250+ students in BMS (HR) at KC College",
+      "number": "9.96/10 CGPA",
+      "year": "2025"
+    },
+    {
+      "what": "Applied Business Analytics at Indian School of Business",
+      "number": "95.43%",
+      "year": "2026"
+    }
+  ],
+  "testimonials": [],
+  "outside": [
+    {
+      "what": "District & state-level athletics + Wesness 5K",
+      "detail": "District and state medals in Shot Put and Discus, Kerala State Sub-Junior Netball player (Kollam), school basketball Vice Captain, and Wesness 5K finisher.",
+      "link": "",
+      "photos": [
+        "assets/me/candid-1-running.jpg"
+      ]
+    },
+    {
+      "what": "Bharatanatyam & Stage Speaking",
+      "detail": "Years of Bharatanatyam training and stage performance, plus public speaking and hosting E-Cell's annual podcast series.",
+      "link": "",
+      "photos": [
+        "assets/me/candid-2-bharatanatyam.jpg",
+        "assets/me/candid-3-stage.jpg"
+      ]
+    },
+    {
+      "what": "Experiments Shelf: NXT, LocalLens India, HROS for Better",
+      "detail": "Live builds and interactive prototypes across executive intelligence (nxt-ai.me), travel (local-lens-india-me.lovable.app), and HROS Club presidency storytelling (hros4better.lovable.app).",
+      "link": "https://nxt-ai.me/",
+      "photos": []
+    }
+  ],
+  "logos": {
+    "worked_with": [],
+    "tools": []
+  },
+  "contact": {
+    "email": "ashwini.pillai2027@mastersunion.org",
+    "linkedin": "https://www.linkedin.com/in/ashwini-pillai-a27s10",
+    "resume_url": "https://melodic-marigold-80cf8b.netlify.app/Ashwini_Pillai_Resume.pdf",
+    "calendar_url": ""
+  }
+}
