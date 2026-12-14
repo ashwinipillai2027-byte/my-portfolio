@@ -1788,3 +1788,72 @@ body.quick-mode .browse-rows {
     transition: none;
   }
 }
+
+/* ---- Density pass (Dec 14): same content, fewer and tighter bands ---- */
+.nf-row { margin-bottom: 30px; }
+.row-header { margin-bottom: 10px; }
+.pointer-cta { display: none; }
+#rowTop5 .top5-card { height: 184px; padding-left: 56px; }
+.culture-card { padding: 13px 14px; }
+.culture-card h3 { font-size: 1rem; margin: 6px 0 4px !important; }
+.culture-card p { font-size: 12.5px !important; line-height: 1.45; }
+#rowProblems .row-sub, #rowInitiatives .row-sub, #rowProjects .row-sub, #rowQA .row-sub { display: none; }
+.episode-row { padding: 9px 10px; }
+.billboard { min-height: 560px; padding: 84px 4% 84px; }
+
+@media (min-width: 581px) {
+  #rowProblems .grid-4, #rowInitiatives .grid-4, #rowProjects .grid-4 {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 12px;
+  }
+}
+@media (min-width: 581px) and (max-width: 900px) {
+  .grid-4 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (max-width: 580px) {
+  .nf-row { margin-bottom: 24px; }
+  #rowProblems .grid-4, #rowInitiatives .grid-4, #rowProjects .grid-4 {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* ---- More Work index (Dec 14): six card rows collapsed into one compact index ---- */
+.morework {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 14px 22px;
+}
+.mw-group {
+  background: rgba(255, 255, 255, 0.02);
+  border: 1px solid var(--nf-border);
+  border-radius: 8px;
+  padding: 12px 14px;
+}
+.mw-label {
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--nf-amber);
+  margin-bottom: 8px;
+}
+.mw-list { list-style: none; margin: 0; padding: 0; display: grid; gap: 2px; }
+.mw-list button {
+  display: grid;
+  gap: 1px;
+  width: 100%;
+  text-align: left;
+  background: none;
+  border: 0;
+  padding: 6px 4px;
+  border-radius: 5px;
+  cursor: pointer;
+  font-family: inherit;
+}
+.mw-list button:hover { background: rgba(255, 255, 255, 0.06); }
+.mw-t { font-size: 13.5px; font-weight: 700; color: var(--nf-text); }
+.mw-d { font-size: 12px; color: var(--nf-dim); line-height: 1.35; }
+@media (max-width: 900px) {
+  .morework { grid-template-columns: 1fr; }
+}
+.mw-d { display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
