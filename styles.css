@@ -2079,3 +2079,11 @@ body.quick-mode .browse-rows {
 .career-fill { stroke-width: 3; }
 .career-rail { stroke-width: 3; }
 @media (max-width: 1200px) { .nf-status { display: none; } }
+
+/* Printing: reveals must never print blank, and the spine must print complete */
+@media print {
+  .reveal, .reveal.is-in { opacity: 1 !important; transform: none !important; transition: none !important; }
+  .career-fill { stroke-dashoffset: 0 !important; }
+  .nf-status { display: none !important; }
+  .case-card { transform: none !important; }
+}
