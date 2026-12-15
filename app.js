@@ -1033,12 +1033,15 @@
 
   const qaRows = document.querySelectorAll("[data-qa-ep]");
   const qaActiveAns = document.getElementById("qaActiveAns");
+  const qaPanel = qaActiveAns ? qaActiveAns.parentElement : null;
+  if (qaPanel) qaPanel.style.display = "none";
   qaRows.forEach((row) => {
     row.addEventListener("click", () => {
       qaRows.forEach((r) => r.classList.remove("is-active"));
       row.classList.add("is-active");
       const key = row.getAttribute("data-qa-ep");
       if (qaActiveAns && QA_ANSWERS[key]) qaActiveAns.textContent = QA_ANSWERS[key];
+      if (qaPanel) qaPanel.style.display = "block";
     });
   });
 

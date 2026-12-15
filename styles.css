@@ -1890,3 +1890,89 @@ body.quick-mode .browse-rows {
   /* the hero already offers Resume PDF directly below; drop the duplicate corner link */
   .billboard-top-actions .hero-top-btn[href$=".pdf"] { display: none; }
 }
+
+/* ---- Restructure (Dec 15): one case anatomy, compact education, merged beliefs ---- */
+.case-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 16px;
+}
+.case-card {
+  background: var(--nf-surface);
+  border: 1px solid var(--nf-border);
+  border-radius: 8px;
+  padding: 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  cursor: pointer;
+  transition: transform 0.2s ease, border-color 0.2s ease;
+}
+.case-card:hover { transform: translateY(-4px); border-color: rgba(245, 158, 11, 0.5); }
+.case-head { display: flex; align-items: baseline; justify-content: space-between; }
+.case-num { font-family: var(--font-display); font-size: 26px; color: var(--nf-amber); line-height: 1; }
+.case-year { font-size: 11px; letter-spacing: 0.1em; text-transform: uppercase; color: var(--nf-dim); }
+.case-title { font-size: 1.02rem; font-weight: 700; margin: 0; color: var(--nf-text); line-height: 1.3; }
+.case-line { margin: 0; font-size: 12.8px; line-height: 1.5; color: var(--nf-muted); }
+.case-label {
+  display: block;
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--nf-amber);
+  margin-bottom: 2px;
+}
+.case-moved .case-label { color: var(--nf-green); }
+.case-moved { color: var(--nf-text); }
+.case-foot {
+  margin-top: auto;
+  padding-top: 10px;
+  border-top: 1px solid var(--nf-border);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  font-size: 11.5px;
+  color: var(--nf-dim);
+}
+.case-link { color: var(--nf-amber); font-weight: 700; text-decoration: none; }
+.case-link:hover { text-decoration: underline; }
+
+.edu-list { list-style: none; margin: 0; padding: 0; border-top: 1px solid var(--nf-border); }
+.edu-list button {
+  display: grid;
+  grid-template-columns: 150px 210px 1fr auto;
+  gap: 14px;
+  align-items: baseline;
+  width: 100%;
+  text-align: left;
+  background: none;
+  border: 0;
+  border-bottom: 1px solid var(--nf-border);
+  padding: 12px 6px;
+  cursor: pointer;
+  font-family: inherit;
+}
+.edu-list button:hover { background: rgba(255, 255, 255, 0.04); }
+.edu-when { font-size: 11.5px; font-weight: 800; letter-spacing: 0.08em; text-transform: uppercase; color: var(--nf-amber); }
+.edu-name { font-size: 14px; font-weight: 700; color: var(--nf-text); }
+.edu-what { font-size: 12.5px; color: var(--nf-muted); line-height: 1.45; }
+.edu-go { font-size: 11.5px; color: var(--nf-dim); font-weight: 700; }
+
+.culture-practice {
+  margin-top: 10px;
+  padding-top: 8px;
+  border-top: 1px dashed var(--nf-border);
+  font-size: 11.5px;
+  color: var(--nf-dim);
+}
+.culture-practice strong { color: var(--nf-amber); font-weight: 700; }
+
+@media (max-width: 900px) {
+  .case-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .edu-list button { grid-template-columns: 1fr auto; }
+  .edu-what { grid-column: 1 / -1; }
+}
+@media (max-width: 580px) {
+  .case-grid { grid-template-columns: 1fr; }
+}
