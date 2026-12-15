@@ -1857,3 +1857,36 @@ body.quick-mode .browse-rows {
   .morework { grid-template-columns: 1fr; }
 }
 .mw-d { display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+
+/* ---- First-visit pass (Dec 15): short About with the long version one tap away ---- */
+.about-wrap { max-width: 980px; }
+.about-lead {
+  font-size: clamp(1rem, 1.5vw, 1.12rem);
+  line-height: 1.6;
+  color: var(--nf-text);
+  margin: 0;
+}
+.about-more { margin-top: 10px; }
+.about-more summary {
+  cursor: pointer;
+  display: inline-block;
+  font-size: 13px;
+  font-weight: 700;
+  color: var(--nf-amber);
+  list-style: none;
+  padding: 4px 0;
+}
+.about-more summary::-webkit-details-marker { display: none; }
+.about-more summary::after { content: " +"; }
+.about-more[open] summary::after { content: " \2212"; }
+.about-more .about-longform { margin-top: 12px; }
+
+/* Phones: one control row in the header, the hero carries the actions */
+@media (max-width: 580px) {
+  .nf-nav-right .nav-pill-btn { display: none; }
+  .about-lead { font-size: 15.5px; }
+}
+@media (max-width: 580px) {
+  /* the hero already offers Resume PDF directly below; drop the duplicate corner link */
+  .billboard-top-actions .hero-top-btn[href$=".pdf"] { display: none; }
+}
