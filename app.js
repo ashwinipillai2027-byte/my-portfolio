@@ -1065,3 +1065,101 @@
     }
   });
 })();
+
+/* Motion pass (Dec 16): scroll reveals, case-card tilt, career spine, name decode, header clock.
+   No library. Every effect has a reduced-motion fallback in styles.css. */
+(function () {
+  var reduce = matchMedia("(prefers-reduced-motion: reduce)").matches;
+  var fine = matchMedia("(hover: hover) and (pointer: fine)").matches;
+
+  // 1. scroll reveals
+  var targets = document.querySelectorAll(".nf-row, .case-card, .culture-card, .mw-group, .edu-list li");
+  if (!reduce && "IntersectionObserver" in window && targets.length) {
+    document.querySelectorAll(".nf-row").forEach(function (row) {
+      row.querySelectorAll(".case-card, .culture-card, .mw-group, .edu-list li").forEach(function (el, i) {
+        el.style.setProperty("--d", Math.min(i * 55, 280) + "ms");
+      });
+    });
+    targets.forEach(function (el) { el.classList.add("reveal"); });
+    var io = new IntersectionObserver(function (entries) {
+      entries.forEach(function (e) {
+        if (e.isIntersecting) { e.target.classList.add("is-in"); io.unobserve(e.target); }
+      });
+    }, { rootMargin: "0px 0px -6% 0px", threshold: 0.04 });
+    targets.forEach(function (el) { io.observe(el); });
+    // safety: never leave a section invisible if the observer misbehaves
+    setTimeout(function () {
+      document.querySelectorAll(".reveal:not(.is-in)").forEach(function (el) { el.classList.add("is-in"); });
+    }, 2600);
+  }
+
+  // 2. tilt + spotlight, case cards only, fine pointers only
+  if (!reduce && fine) {
+    document.querySelectorAll(".case-card").forEach(function (card) {
+      card.addEventListener("pointermove", function (ev) {
+        var r = card.getBoundingClientRect();
+        var px = (ev.clientX - r.left) / r.width;
+        var py = (ev.clientY - r.top) / r.height;
+        card.style.setProperty("--ry", ((px - 0.5) * 6).toFixed(2) + "deg");
+        card.style.setProperty("--rx", ((0.5 - py) * 5).toFixed(2) + "deg");
+        card.style.setProperty("--mx", (px * 100).toFixed(1) + "%");
+        card.style.setProperty("--my", (py * 100).toFixed(1) + "%");
+      });
+      card.addEventListener("pointerleave", function () {
+        card.style.setProperty("--ry", "0deg");
+        card.style.setProperty("--rx", "0deg");
+      });
+    });
+  }
+
+  // 3. career spine draws as it enters
+  var fill = document.getElementById("careerFill");
+  var track = document.querySelector(".career-track");
+  if (fill && track) {
+    if (reduce) {
+      fill.style.strokeDashoffset = "0";
+    } else {
+      var raf = null;
+      var update = function () {
+        raf = null;
+        var r = track.getBoundingClientRect();
+        var vh = window.innerHeight;
+        var p = Math.min(1, Math.max(0, (vh * 0.85 - r.top) / (vh * 0.55)));
+        fill.style.strokeDashoffset = String(1000 * (1 - p));
+      };
+      addEventListener("scroll", function () { if (!raf) raf = requestAnimationFrame(update); }, { passive: true });
+      addEventListener("resize", update);
+      update();
+    }
+  }
+
+  // 4. name decode, once, on load
+  var mark = document.querySelector(".nf-wordmark");
+  if (mark && !reduce) {
+    var real = mark.textContent.trim();
+    var glyphs = "ABCDEFGHIJKLMNOPQRSTUVWXYZ#%&*";
+    var frame = 0, total = 26;
+    var tick = function () {
+      frame++;
+      var settled = Math.floor((frame / total) * real.length);
+      mark.textContent = real.split("").map(function (ch, i) {
+        if (i < settled || ch === " ") return ch;
+        return glyphs[Math.floor(Math.random() * glyphs.length)];
+      }).join("");
+      if (frame < total) requestAnimationFrame(tick); else mark.textContent = real;
+    };
+    requestAnimationFrame(tick);
+  }
+
+  // 5. header clock, her timezone
+  var clock = document.getElementById("nfClock");
+  if (clock) {
+    var paint = function () {
+      clock.textContent = new Intl.DateTimeFormat("en-GB", {
+        hour: "2-digit", minute: "2-digit", hour12: false, timeZone: "Asia/Kolkata"
+      }).format(new Date()) + " IST";
+    };
+    paint();
+    setInterval(paint, 30000);
+  }
+})();

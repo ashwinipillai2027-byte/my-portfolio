@@ -115,6 +115,13 @@
       </div>
 
       <div class="nf-nav-right">
+        <div class="nf-status" aria-label="Availability and local time">
+          <span class="nf-status-dot" aria-hidden="true"></span>
+          <span class="nf-status-text">Available <span class="gap-token">add date</span></span>
+          <span class="nf-status-sep" aria-hidden="true">·</span>
+          <span class="nf-status-clock" id="nfClock">--:-- IST</span>
+        </div>
+        
         <button class="nav-pill-btn" type="button" data-quick-cv>60s CV</button>
         <a
           class="nav-pill-btn"
@@ -394,7 +401,16 @@
             <span class="row-sub">Each card opens only that organisation's role, work, numbers, and proof</span>
           </div>
 
-          <div class="grid-3">
+          <div class="career-track" aria-hidden="true">
+              <svg viewBox="0 0 1000 8" preserveAspectRatio="none" focusable="false">
+                <line class="career-rail" x1="0" y1="4" x2="1000" y2="4" />
+                <line class="career-fill" id="careerFill" x1="0" y1="4" x2="1000" y2="4" />
+              </svg>
+              <div class="career-labels">
+                <span>Attract</span><span>Hire</span><span>Onboard</span><span>Grow</span><span>Retain</span>
+              </div>
+            </div>
+            <div class="grid-3">
             <!-- 1. THINK SCHOOL (SINGLE HOME FOR HIRING NUMBERS) -->
             <article class="nf-card" data-show="work-think-school" data-open-modal="work-think-school">
               <div class="card-thumb art-thinkschool">
