@@ -2158,3 +2158,42 @@ body.quick-mode .browse-rows {
 #rowBeyondWork .grid-3 { grid-template-columns: repeat(4, minmax(0, 1fr)); }
 @media (max-width: 1180px) { #rowBeyondWork .grid-3 { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
 @media (max-width: 580px) { #rowBeyondWork .grid-3 { grid-template-columns: 1fr; } }
+
+/* hero portrait: right-hand panel, faded into the dark, so no type crosses her face */
+.billboard-img {
+  position: absolute;
+  top: 0;
+  right: 0;
+  left: auto;
+  height: 100%;
+  width: min(46%, 680px);
+  object-fit: cover;
+  object-position: 50% 12%;
+  -webkit-mask-image: linear-gradient(90deg, transparent 0%, rgba(0, 0, 0, 0.55) 24%, #000 60%);
+  mask-image: linear-gradient(90deg, transparent 0%, rgba(0, 0, 0, 0.55) 24%, #000 60%);
+}
+@media (max-width: 700px) {
+  /* phones: the portrait becomes texture behind the copy, dimmed and faded out before the buttons */
+  /* phones: the portrait sits in its own band above the copy, so no type crosses her face */
+  .billboard { padding: 102px 4% 96px; }
+  .billboard-bg { inset: 0 0 auto 0; height: 434px; }
+  .billboard-img {
+    opacity: 1;
+    width: 100%;
+    height: 100%;
+    object-position: 66% 14%;
+    -webkit-mask-image: none;
+    mask-image: none;
+  }
+  .billboard-vignette {
+    background:
+      linear-gradient(180deg, rgba(26, 20, 18, 0.06) 0%, rgba(26, 20, 18, 0.26) 56%, #1a1412 97%);
+  }
+  .billboard-top-actions {
+    position: absolute;
+    top: 104px;
+    right: 4%;
+    margin-bottom: 0;
+  }
+  .billboard-left { padding-top: 348px; }
+}

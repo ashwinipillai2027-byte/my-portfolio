@@ -15,6 +15,7 @@
       tags: ["Talent Acquisition", "Skill Assessments", "Workforce Planning"],
       lenses: ["all", "org", "hrbp", "analytics"],
       url: "https://thethinkschool.com/",
+      img: "assets/me/thinkschool-office.jpg",
       links: [
         { label: "Think School Website ↗", href: "https://thethinkschool.com/" },
         { label: "IG @thethinkschool ↗", href: "https://www.instagram.com/thethinkschool" },
@@ -46,7 +47,7 @@
       org: "Goodfellows India",
       problem: "Rapid scaling across 9 departments (45 to 75+ staff) required reliable weekly hiring throughput, clean workforce records, and supportive onboarding.",
       did: "As HR Executive (Apr to Dec 2025): supported 67% workforce growth across 9 departments, ran 25 weekly interviews, managed HR records for 45 to 75+ staff, and onboarded 15 to 30 staff monthly. As HR Intern (Jun 2024 to Mar 2025): redesigned onboarding journeys and buddy systems and delivered 900+ companionship hours over 18 months.",
-      moved: "Supported 67% workforce growth across 9 departments (45 to 75+ staff) and became the first part-time intern to win Goodfellow of the Month.",
+      moved: "Supported 67% workforce growth across 9 departments (45 to 75+ staff) and was recognised with the Goodfellow of the Month award.",
       tags: ["Talent Acquisition", "Employee Lifecycle", "Onboarding", "HR Operations"],
       lenses: ["all", "hrbp", "analytics", "org"],
       url: "https://www.thegoodfellows.in/",
@@ -67,7 +68,7 @@
           num: "2",
           title: "Goodfellows India · HR Intern",
           dur: "Jun 2024 to Mar 2025",
-          desc: "Redesigned onboarding journeys and buddy programmes, delivered 900+ companionship hours over 18 months, and became the first part-time intern to receive Goodfellow of the Month.",
+          desc: "Redesigned onboarding journeys and buddy programmes, delivered 900+ companionship hours over 18 months, and was recognised with the Goodfellow of the Month award.",
           color: "#f59e0b",
         },
       ],
@@ -407,7 +408,7 @@
       lenses: ["all"],
       url: "",
       links: [],
-      img: "assets/me/candid-1-running.jpg",
+      img: "assets/me/shotput-gold.jpg",
     },
 
     "beyond-dance": {
@@ -422,7 +423,22 @@
       lenses: ["all"],
       url: "",
       links: [],
-      img: "assets/me/candid-2-bharatanatyam.jpg",
+      img: "assets/me/dance-stage.jpg",
+    },
+
+    "beyond-campus": {
+      title: "E-Cell, KC College · Campus Leadership",
+      badge: "Beyond Work · Campus",
+      year: "Campus",
+      org: "E-Cell & IIT Bombay NEC",
+      problem: "",
+      did: "Head of Networking at E-Cell, Secretary of Outreach at IIT Bombay's NEC, and part of the team behind E-Summit.",
+      moved: "",
+      tags: ["E-Cell", "Outreach", "E-Summit"],
+      lenses: ["all"],
+      url: "",
+      links: [],
+      img: "assets/me/esummit-team.jpg",
     },
 
     "beyond-stage": {
@@ -437,7 +453,7 @@
       lenses: ["all"],
       url: "",
       links: [],
-      img: "assets/me/candid-3-stage.jpg",
+      img: "assets/me/speaking-screen.jpg",
     },
   };
 
@@ -942,21 +958,21 @@
       ep: "Episode 2 of 4 · Goodfellows India",
       title: "45 to 75+ Staff & 40% Intern Extensions",
       body: "Supported 67% workforce growth across 9 departments, built 3 recruitment dashboards, co-ran an intern journal and one-on-ones engagement initiative where 40% of interns due to leave after their 6-month stint chose to extend, and won Goodfellow of the Month.",
-      img: "assets/me/candid-3-stage.jpg",
+      img: "assets/me/speaking-screen.jpg",
       pct: 50,
     },
     {
       ep: "Episode 3 of 4 · Analytics & Research",
       title: "75-Person Study & 95.43% ISB Analytics",
       body: "Mixed-method study of 75 young startup professionals in Mumbai showing intrinsic motivation had the stronger association with engagement (R = 0.5135 vs R = 0.2891), alongside a 95.43% score in ISB Applied Business Analytics.",
-      img: "assets/me/candid-2-bharatanatyam.jpg",
+      img: "assets/me/dance-stage.jpg",
       pct: 75,
     },
     {
       ep: "Episode 4 of 4 · Beyond Work",
       title: "Public Speaking, Sports & Kala",
       body: "Wesness 5K finisher, school district/state shot put and discus medals, Kerala State Sub-Junior Netball, KC College athletics gold, live stage hosting, and Bharatanatyam.",
-      img: "assets/me/candid-1-running.jpg",
+      img: "assets/me/shotput-gold.jpg",
       pct: 100,
     },
   ];
