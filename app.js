@@ -457,7 +457,7 @@
     },
   };
 
-  // 2. Track Switching ("HR" vs "HR Generalist") + Preserved 4 Filter Chips
+  // 2. Track Switching ("HR" vs "Generalist") + Preserved 4 Filter Chips
   const gate = document.getElementById("profileGate");
   const heroModeBadge = document.getElementById("heroModeBadge");
   const heroSynopsis = document.getElementById("heroSynopsis");
@@ -515,7 +515,7 @@
     }
 
     if (heroModeBadge) {
-      heroModeBadge.textContent = currentMode === "generalist" ? "Track: HR Generalist" : "Track: HR";
+      heroModeBadge.textContent = currentMode === "generalist" ? "Track: Generalist" : "Track: HR";
     }
     if (navAvatar) {
       navAvatar.className = "mini-avatar " + (currentMode === "generalist" ? "gate-avatar--amber" : "gate-avatar--red");
@@ -526,7 +526,7 @@
     });
 
     if (gate) gate.classList.add("is-hidden");
-    showToast(currentMode === "generalist" ? "Track switched: HR Generalist" : "Track switched: HR");
+    showToast(currentMode === "generalist" ? "Track switched: Generalist" : "Track switched: HR");
   }
 
   document.querySelectorAll("[data-select-mode]").forEach((btn) => {

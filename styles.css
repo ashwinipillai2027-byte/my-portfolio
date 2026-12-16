@@ -140,6 +140,17 @@ button {
   display: block;
 }
 
+/* The two track tiles show two different photographs of her: the black blazer
+   studio portrait on HR, the white blazer portrait on Generalist. Different
+   vertical framing keeps them visibly distinct even at the 96px phone size. */
+.gate-avatar--red .gate-avatar-photo {
+  object-position: center 40%;
+}
+
+.gate-avatar--amber .gate-avatar-photo {
+  object-position: center 14%;
+}
+
 .gate-avatar-badge {
   position: absolute;
   bottom: 8px;
