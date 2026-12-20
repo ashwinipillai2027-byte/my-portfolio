@@ -114,42 +114,36 @@
   border-radius: 999px;
 }
 
-@media (hover: hover) and (pointer: fine) {
-  .nf-card:hover .card-thumb::before,
-  .nf-card:focus-within .card-thumb::before {
-    opacity: 1;
-  }
-
-  .nf-card:hover .card-thumb::after,
-  .nf-card:focus-within .card-thumb::after {
-    animation: card-scan 0.85s ease forwards;
-  }
-
-  .nf-card:hover .card-poster-title,
-  .nf-card:focus-within .card-poster-title {
-    transform: translateY(-4px);
-  }
-
-  .nf-card:hover .hover-tags,
-  .nf-card:focus-within .hover-tags {
-    color: #1a1412;
-    background: var(--nf-amber);
-    border-color: var(--nf-amber);
-    padding: 3px 9px;
-  }
-
-  .nf-card:hover .nf-circle--play,
-  .nf-card:focus-within .nf-circle--play {
-    background: var(--nf-amber);
-    border-color: var(--nf-amber);
-    color: #1a1412;
-  }
+/* the reveal answers both a pointer and the keyboard, so it is not gated behind
+   hover capability; the poster title, tags and play button are the same state */
+.nf-card:hover .card-thumb::before,
+.nf-card:focus-within .card-thumb::before {
+  opacity: 1;
 }
 
-@keyframes card-scan {
-  0% { top: -18%; opacity: 0; }
-  12% { opacity: 1; }
-  100% { top: 100%; opacity: 0; }
+.nf-card:hover .card-thumb::after,
+.nf-card:focus-within .card-thumb::after {
+  animation: card-scan 0.85s ease forwards;
+}
+
+.nf-card:hover .card-poster-title,
+.nf-card:focus-within .card-poster-title {
+  transform: translateY(-4px);
+}
+
+.nf-card:hover .hover-tags,
+.nf-card:focus-within .hover-tags {
+  color: #1a1412;
+  background: var(--nf-amber);
+  border-color: var(--nf-amber);
+  padding: 3px 9px;
+}
+
+.nf-card:hover .nf-circle--play,
+.nf-card:focus-within .nf-circle--play {
+  background: var(--nf-amber);
+  border-color: var(--nf-amber);
+  color: #1a1412;
 }
 
 /* ---------- 3. career spine ---------- */
