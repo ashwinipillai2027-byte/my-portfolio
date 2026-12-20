@@ -171,7 +171,6 @@
     var menuItems = Array.prototype.slice.call(
       document.querySelectorAll(".nf-drop-item[data-select-mode]")
     );
-    var rowsHost = document.getElementById("catalogRows");
     var heroTitle = document.querySelector(".billboard-title");
     var chosen = false;
     var manualOpen = false;
@@ -219,47 +218,6 @@
       });
     }
 
-    function snapshot() {
-      var tops = new Map();
-      if (!rowsHost) return tops;
-      Array.prototype.forEach.call(rowsHost.children, function (row) {
-        tops.set(row, row.getBoundingClientRect().top);
-      });
-      return tops;
-    }
-
-    function playRowsIntoPlace(before) {
-      if (!rowsHost || reduced() || !before) return;
-      var moves = [];
-      Array.prototype.forEach.call(rowsHost.children, function (row) {
-        var was = before.get(row);
-        if (was == null) return;
-        var dy = was - row.getBoundingClientRect().top;
-        if (Math.abs(dy) > 1) moves.push([row, dy]);
-      });
-      if (!moves.length) return;
-
-      moves.forEach(function (pair) {
-        pair[0].classList.add("is-flipping");
-        pair[0].style.transition = "none";
-        pair[0].style.transform = "translateY(" + pair[1].toFixed(1) + "px)";
-      });
-
-      requestAnimationFrame(function () {
-        moves.forEach(function (pair) {
-          pair[0].style.transition = "transform .42s cubic-bezier(.2,.7,.2,1)";
-          pair[0].style.transform = "translateY(0)";
-        });
-        setTimeout(function () {
-          moves.forEach(function (pair) {
-            pair[0].style.transition = "";
-            pair[0].style.transform = "";
-            pair[0].classList.remove("is-flipping");
-          });
-        }, 470);
-      });
-    }
-
     function moveFocusToPage() {
       if (!heroTitle) return;
       heroTitle.setAttribute("tabindex", "-1");
@@ -274,10 +232,8 @@
         if (!target || !target.closest) return;
         var trigger = target.closest("[data-select-mode]");
         if (!trigger) return;
-        var before = snapshot();
         var keyboard = ev.detail === 0;
         setTimeout(function () {
-          playRowsIntoPlace(before);
           paintCurrent();
           chosen = true;
           manualOpen = false;
@@ -332,5 +288,150 @@
     }
 
     paintCurrent();
+  })();
+  /* ---------------------------------------------------------------------
+     5. The switch means something in content.
+     Her Dec 8 paper wireframe: both tracks carry the same sections in a
+     different order. HR reads About, then the roles descending (Goodfellows,
+     Younity, Think School), then her rows. Generalist leads with the work
+     she has built, then the roles, then the same rows. Nothing is hidden and
+     nothing new is added.
+     --------------------------------------------------------------------- */
+  (function trackOrder() {
+    var browse = document.getElementById("browseRows");
+    var catalog = document.getElementById("catalogRows");
+    var workRow = document.getElementById("rowWorkExp");
+    if (!browse || !catalog) return;
+
+    var PLANS = {
+      hr: {
+        before: ["rowAboutMe", "rowWorkExp", "rowMyList", "lensBar"],
+        inside: [
+          "rowTop5",
+          "rowEducation",
+          "rowMoreWork",
+          "culture-row",
+          "rowQA",
+          "rowBeyondWork",
+          "rowConnect"
+        ]
+      },
+      generalist: {
+        before: ["rowAboutMe", "rowTop5", "rowWorkExp", "rowMyList", "lensBar"],
+        inside: [
+          "rowEducation",
+          "rowMoreWork",
+          "culture-row",
+          "rowQA",
+          "rowBeyondWork",
+          "rowConnect"
+        ]
+      }
+    };
+
+    // her descending order, the same in both tracks
+    var ROLES = ["work-goodfellows", "work-younity", "work-think-school"];
+
+    var sections = [];
+    ["hr", "generalist"].forEach(function (mode) {
+      PLANS[mode].before.concat(PLANS[mode].inside).forEach(function (id) {
+        var el = document.getElementById(id);
+        if (el && sections.indexOf(el) === -1) sections.push(el);
+      });
+    });
+
+    var cards = [];
+    if (workRow) {
+      ROLES.forEach(function (key) {
+        var card = workRow.querySelector('.nf-card[data-show="' + key + '"]');
+        if (card) cards.push(card);
+      });
+    }
+
+    var tracked = sections.concat(cards);
+
+    function mode() {
+      var chip = document.querySelector(".mode-chip[data-select-mode].is-active");
+      return chip && chip.getAttribute("data-select-mode") === "generalist" ? "generalist" : "hr";
+    }
+
+    function place() {
+      var plan = PLANS[mode()] || PLANS.hr;
+      plan.before.forEach(function (id) {
+        var el = document.getElementById(id);
+        if (el) browse.insertBefore(el, catalog);
+      });
+      plan.inside.forEach(function (id) {
+        var el = document.getElementById(id);
+        if (el) catalog.appendChild(el);
+      });
+      var grid = workRow ? workRow.querySelector(".grid-3") : null;
+      if (grid) {
+        cards.forEach(function (card) {
+          grid.appendChild(card);
+        });
+      }
+    }
+
+    function tops() {
+      var map = new Map();
+      tracked.forEach(function (el) {
+        if (!el.getClientRects().length) return;
+        map.set(el, el.getBoundingClientRect().top);
+      });
+      return map;
+    }
+
+    // sections slide to their new place instead of snapping
+    function play(before) {
+      if (!before || reduced()) return;
+      var moves = [];
+      tracked.forEach(function (el) {
+        var was = before.get(el);
+        if (was == null || !el.getClientRects().length) return;
+        var dy = was - el.getBoundingClientRect().top;
+        if (Math.abs(dy) > 2) moves.push([el, dy]);
+      });
+      if (!moves.length) return;
+
+      moves.forEach(function (pair) {
+        pair[0].classList.add("is-flipping");
+        pair[0].style.transition = "none";
+        pair[0].style.transform = "translateY(" + pair[1].toFixed(1) + "px)";
+      });
+
+      requestAnimationFrame(function () {
+        moves.forEach(function (pair) {
+          pair[0].style.transition = "transform .42s cubic-bezier(.2,.7,.2,1)";
+          pair[0].style.transform = "translateY(0)";
+        });
+        setTimeout(function () {
+          moves.forEach(function (pair) {
+            pair[0].style.transition = "";
+            pair[0].style.transform = "";
+            pair[0].classList.remove("is-flipping");
+          });
+        }, 470);
+      });
+    }
+
+    // capture phase: read where everything sits before app.js touches the rows
+    document.addEventListener(
+      "click",
+      function (ev) {
+        var target = ev.target;
+        if (!target || !target.closest) return;
+        if (!target.closest("[data-select-mode]")) return;
+        var before = tops();
+        setTimeout(function () {
+          place();
+          play(before);
+        }, 0);
+      },
+      true
+    );
+
+    // land on her order for whichever track the page opened in
+    place();
   })();
 })();
