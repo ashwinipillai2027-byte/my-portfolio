@@ -1,0 +1,283 @@
+/* ==========================================================================
+   Interaction layer (Dec 20). Four layers, nothing else:
+   1. hero dot field      - people settling into order
+   2. card reveal         - hover/focus state before the modal
+   3. career spine        - the one scroll moment
+   4. picker as a switch  - current track marked, reorder animated
+
+   Everything here is additive. No rule in styles.css is undone, no content is
+   moved behind an interaction, and every layer has a reduced-motion path.
+   With JavaScript off, nothing below runs and the page is exactly as before.
+   ========================================================================== */
+
+/* ---------- 1. hero headline: people settling into line ---------- */
+/* The headline is split into words and letters. On first view the letters
+   settle from a scatter into their line, and a small wave runs through them
+   when the pointer crosses the headline. Decorative motion only: the words
+   are the same words, in the same order, readable with the effect ignored. */
+.billboard-title {
+  overflow-wrap: normal;
+}
+
+.bl-word {
+  display: inline-block;
+  white-space: nowrap;
+}
+
+.bl-word--space {
+  width: 0.28em;
+}
+
+.bl {
+  display: inline-block;
+  transform: translate3d(0, var(--lift, 0), 0);
+  transition: transform 0.62s cubic-bezier(0.2, 0.7, 0.2, 1) var(--d, 0ms);
+  will-change: transform;
+}
+
+.billboard-title.is-settling .bl {
+  transform: translate3d(0, 0, 0);
+}
+
+@media (hover: hover) and (pointer: fine) {
+  .billboard-title:hover .bl {
+    animation: bl-wave 0.52s cubic-bezier(0.3, 0.7, 0.3, 1) both;
+    animation-delay: calc(var(--i, 0) * 24ms);
+  }
+}
+
+@keyframes bl-wave {
+  0% { transform: translate3d(0, 0, 0); }
+  42% { transform: translate3d(0, -5px, 0); }
+  100% { transform: translate3d(0, 0, 0); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .bl {
+    transform: none !important;
+    animation: none !important;
+    transition: none !important;
+  }
+}
+
+/* ---------- 2. card reveal ---------- */
+.card-thumb::before,
+.card-thumb::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  right: 0;
+  pointer-events: none;
+}
+
+/* the veil that deepens the artwork as the card wakes up */
+.card-thumb::before {
+  inset: 0;
+  background: linear-gradient(180deg, rgba(12, 9, 8, 0) 38%, rgba(12, 9, 8, 0.62) 100%);
+  opacity: 0;
+  transition: opacity 0.34s ease;
+  z-index: 1;
+}
+
+/* a single scan line that crosses the artwork once */
+.card-thumb::after {
+  top: -18%;
+  height: 18%;
+  background: linear-gradient(180deg, rgba(245, 158, 11, 0), rgba(245, 158, 11, 0.28), rgba(245, 158, 11, 0));
+  opacity: 0;
+  z-index: 2;
+}
+
+.card-top-row,
+.card-poster-title { position: relative; z-index: 3; }
+
+.nf-card:focus-within {
+  transform: translateY(-5px) scale(1.02);
+  border-color: var(--nf-amber);
+  box-shadow: 0 16px 34px rgba(0, 0, 0, 0.6);
+  z-index: 10;
+}
+
+.nf-card:focus-within {
+  outline: 2px solid rgba(245, 158, 11, 0.55);
+  outline-offset: 3px;
+}
+
+.card-poster-title {
+  transition: transform 0.34s cubic-bezier(0.2, 0.7, 0.2, 1);
+}
+
+.hover-tags {
+  transition: color 0.3s ease, background-color 0.3s ease, padding 0.3s ease,
+    border-color 0.3s ease;
+  border: 1px solid transparent;
+  border-radius: 999px;
+}
+
+@media (hover: hover) and (pointer: fine) {
+  .nf-card:hover .card-thumb::before,
+  .nf-card:focus-within .card-thumb::before {
+    opacity: 1;
+  }
+
+  .nf-card:hover .card-thumb::after,
+  .nf-card:focus-within .card-thumb::after {
+    animation: card-scan 0.85s ease forwards;
+  }
+
+  .nf-card:hover .card-poster-title,
+  .nf-card:focus-within .card-poster-title {
+    transform: translateY(-4px);
+  }
+
+  .nf-card:hover .hover-tags,
+  .nf-card:focus-within .hover-tags {
+    color: #1a1412;
+    background: var(--nf-amber);
+    border-color: var(--nf-amber);
+    padding: 3px 9px;
+  }
+
+  .nf-card:hover .nf-circle--play,
+  .nf-card:focus-within .nf-circle--play {
+    background: var(--nf-amber);
+    border-color: var(--nf-amber);
+    color: #1a1412;
+  }
+}
+
+@keyframes card-scan {
+  0% { top: -18%; opacity: 0; }
+  12% { opacity: 1; }
+  100% { top: 100%; opacity: 0; }
+}
+
+/* ---------- 3. career spine ---------- */
+.career-track {
+  position: relative;
+}
+
+.career-fill {
+  filter: drop-shadow(0 0 5px rgba(245, 158, 11, 0.5));
+}
+
+.career-labels span {
+  transition: color 0.4s ease;
+}
+
+.career-labels span::before {
+  transition: background-color 0.4s ease, box-shadow 0.4s ease, border-color 0.4s ease;
+}
+
+.career-labels span.is-lit {
+  color: var(--nf-amber);
+}
+
+.career-labels span.is-lit::before {
+  background: var(--nf-amber);
+  box-shadow: 0 0 8px rgba(245, 158, 11, 0.7);
+}
+
+.career-lead {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 9px;
+  height: 9px;
+  margin: -0.5px 0 0 -4.5px;
+  border-radius: 50%;
+  background: #fff9f2;
+  box-shadow: 0 0 0 2px rgba(245, 158, 11, 0.55), 0 0 14px rgba(245, 158, 11, 0.65);
+  opacity: 0;
+  transition: left 0.12s linear, opacity 0.3s ease;
+  pointer-events: none;
+}
+
+.career-lead.is-active {
+  opacity: 1;
+}
+
+/* ---------- 4. picker as a real switch ---------- */
+.gate-profile-btn {
+  position: relative;
+}
+
+.gate-profile-btn .gate-avatar {
+  transition: border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+.gate-profile-btn.is-current .gate-avatar {
+  border-color: var(--nf-amber);
+  box-shadow: 0 0 0 3px rgba(245, 158, 11, 0.28);
+}
+
+.gate-profile-btn.is-current .gate-name {
+  color: var(--nf-amber);
+}
+
+.gate-profile-btn.is-current::after {
+  content: "Watching";
+  position: absolute;
+  top: -9px;
+  left: 50%;
+  transform: translateX(-50%);
+  padding: 2px 7px;
+  border-radius: 999px;
+  background: var(--nf-amber);
+  color: #1a1412;
+  font-size: 9.5px;
+  font-weight: 800;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  white-space: nowrap;
+}
+
+.nf-drop-item.is-current {
+  color: var(--nf-amber);
+}
+
+.nf-drop-item.is-current::after {
+  content: "";
+  display: inline-block;
+  width: 6px;
+  height: 6px;
+  margin-left: 8px;
+  border-radius: 50%;
+  background: var(--nf-amber);
+  vertical-align: middle;
+}
+
+/* rows settling into their new order after a track switch */
+.nf-row.is-flipping {
+  will-change: transform;
+}
+
+/* ---------- reduced motion ---------- */
+@media (prefers-reduced-motion: reduce) {
+  .career-lead,
+  .card-thumb::before,
+  .card-thumb::after {
+    transition: none !important;
+    animation: none !important;
+  }
+  .career-lead { transition: none; }
+}
+
+/* ---------- 4b. the switch itself is felt ---------- */
+@keyframes track-flip {
+  from { transform: translate3d(0, -0.5em, 0); opacity: 0; }
+  to   { transform: translate3d(0, 0, 0); opacity: 1; }
+}
+
+@keyframes track-pulse {
+  0%   { box-shadow: 0 0 0 0 rgba(255, 176, 32, 0.5); }
+  100% { box-shadow: 0 0 0 10px rgba(255, 176, 32, 0); }
+}
+
+.fact-pill.is-switching { animation: track-flip 0.42s cubic-bezier(0.2, 0.8, 0.2, 1) both; }
+.mode-chip.is-switching { animation: track-pulse 0.5s ease-out both; }
+
+@media (prefers-reduced-motion: reduce) {
+  .fact-pill.is-switching,
+  .mode-chip.is-switching { animation: none !important; }
+}
