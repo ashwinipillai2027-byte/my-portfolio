@@ -496,14 +496,11 @@
       });
     }
 
-    if (heroModeBadge) {
-      heroModeBadge.textContent = currentMode === "generalist" ? "Track: HR Generalist" : "Track: HR";
-    }
     if (navAvatar) {
       navAvatar.className = "mini-avatar " + (currentMode === "generalist" ? "gate-avatar--amber" : "gate-avatar--red");
     }
 
-    document.querySelectorAll(".mode-chip[data-select-mode]").forEach((btn) => {
+    document.querySelectorAll(".mode-chip[data-select-mode], .hero-track-btn[data-select-mode]").forEach((btn) => {
       btn.classList.toggle("is-active", btn.getAttribute("data-select-mode") === currentMode);
     });
 
@@ -515,6 +512,14 @@
   document.querySelectorAll("[data-select-mode]").forEach((btn) => {
     btn.addEventListener("click", () => selectMode(btn.getAttribute("data-select-mode")));
   });
+
+  // The landing page opens on the hero, so the intro video starts on load.
+  function startHeroOnLanding() {
+    if (gate && !gate.classList.contains("is-hidden")) return;
+    playHeroVideo();
+  }
+  if (document.readyState === "complete") startHeroOnLanding();
+  else window.addEventListener("load", startHeroOnLanding);
 
   // One-line lens descriptions with ZERO restated numbers (per B17)
   const LENS_STYLES = {

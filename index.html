@@ -42,7 +42,7 @@
   </head>
   <body>
     <!-- SCREEN 1: PROFILE GATE ("WHO'S WATCHING?") - 3 CHOICES PER D1 -->
-    <div class="profile-gate" id="profileGate" role="dialog" aria-label="Choose a viewer profile">
+    <div class="profile-gate is-hidden" id="profileGate" aria-hidden="true" aria-label="Choose a viewer profile">
       <div class="gate-brand">ASHWINI</div>
       <h1 class="gate-title">Who's watching?</h1>
 
@@ -324,7 +324,10 @@
           <h1 class="billboard-title">THE PEOPLE BUILDER</h1>
 
           <div class="billboard-facts">
-            <span class="fact-pill fact-pill--green" id="heroModeBadge">Track: HR</span>
+            <div class="hero-track-switch" role="group" aria-label="Switch track">
+              <button class="hero-track-btn is-active" type="button" data-select-mode="hr">HR</button>
+              <button class="hero-track-btn" type="button" data-select-mode="generalist">Generalist</button>
+            </div>
             <span class="fact-pill" id="heroFocusPill">All Experience</span>
           </div>
 
@@ -338,17 +341,17 @@
               ▶ Play my video
             </button>
             <a
-              class="nf-btn nf-btn--warm"
+              class="nf-btn nf-btn--info"
               href="Ashwini_Pillai_HR_Resume.pdf"
               target="_blank"
               rel="noopener noreferrer"
             >
               Resume PDF ↗
             </a>
-            <a class="nf-btn nf-btn--info" href="mailto:ashwini.pillai2027@mastersunion.org">
+            <a class="nf-btn nf-btn--ghost" href="mailto:ashwini.pillai2027@mastersunion.org">
               Email Ashwini
             </a>
-            <button class="nf-btn nf-btn--outline" type="button" data-quick-cv>
+            <button class="nf-btn nf-btn--ghost" type="button" data-quick-cv>
               60-Second CV
             </button>
           </div>

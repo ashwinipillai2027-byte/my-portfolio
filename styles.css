@@ -1,8 +1,8 @@
 :root {
-  --nf-bg: #1a1412;
-  --nf-surface: #241c19;
-  --nf-card: #2d231f;
-  --nf-border: #40322c;
+  --nf-bg: #100c0b;
+  --nf-surface: #1a1311;
+  --nf-card: #241a17;
+  --nf-border: #3a2b25;
   --nf-red: #e50914;
   --nf-red-dark: #b20710;
   --nf-amber: #f59e0b;
@@ -223,13 +223,14 @@ button {
   align-items: center;
   justify-content: space-between;
   gap: 14px;
-  background: linear-gradient(180deg, rgba(26, 20, 18, 0.96) 55%, rgba(26, 20, 18, 0.72) 100%);
-  backdrop-filter: blur(8px);
+  background: linear-gradient(180deg, rgba(8, 6, 5, 0.72) 0%, rgba(8, 6, 5, 0.28) 62%, transparent 100%);
+  backdrop-filter: none;
   transition: background-color 0.3s ease, border-color 0.3s ease;
 }
 
 .nf-header.is-scrolled {
-  background: rgba(26, 20, 18, 0.98);
+  background: rgba(12, 9, 8, 0.94);
+  backdrop-filter: blur(12px);
   border-bottom: 1px solid var(--nf-border);
 }
 
@@ -438,13 +439,13 @@ button {
 .billboard {
   position: relative;
   display: grid;
-  grid-template-columns: minmax(0, 1fr) minmax(0, 1.05fr);
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1.16fr);
   align-items: center;
-  gap: 3.5%;
-  min-height: 640px;
-  padding: 104px 4% 88px;
+  gap: 2%;
+  min-height: 600px;
+  padding: 92px 0 84px 4%;
   overflow: hidden;
-  background: #1a1412;
+  background: var(--nf-bg);
 }
 
 .billboard-bg {
@@ -460,8 +461,8 @@ button {
   height: 100%;
   object-fit: cover;
   object-position: 50% 22%;
-  opacity: 0.14;
-  filter: blur(3px);
+  opacity: 0.07;
+  filter: blur(4px);
   transform: scale(1.04);
 }
 
@@ -472,10 +473,9 @@ button {
   width: 100%;
   aspect-ratio: 848 / 464;
   overflow: hidden;
-  border-radius: 10px;
-  border: 1px solid rgba(255, 249, 242, 0.16);
-  box-shadow: 0 26px 70px rgba(0, 0, 0, 0.62);
-  background: #120d0b;
+  background: #0a0706;
+  -webkit-mask-image: linear-gradient(90deg, transparent 0%, #000 17%, #000 100%);
+  mask-image: linear-gradient(90deg, transparent 0%, #000 17%, #000 100%);
 }
 
 .billboard-video {
@@ -485,12 +485,6 @@ button {
   width: 100%;
   height: 100%;
   object-fit: cover;
-  opacity: 0;
-  transition: opacity 0.7s ease;
-}
-
-.billboard-video.is-playing {
-  opacity: 1;
 }
 
 .billboard-sound {
@@ -531,21 +525,21 @@ button {
   inset: 0;
   z-index: 2;
   background:
-    radial-gradient(circle at 16% 32%, rgba(245, 158, 11, 0.14), transparent 46%),
+    radial-gradient(circle at 14% 30%, rgba(245, 158, 11, 0.13), transparent 46%),
     linear-gradient(
-      82deg,
-      rgba(26, 20, 18, 0.97) 0%,
-      rgba(26, 20, 18, 0.93) 24%,
-      rgba(26, 20, 18, 0.6) 40%,
-      rgba(26, 20, 18, 0.08) 58%,
-      rgba(26, 20, 18, 0) 100%
+      84deg,
+      rgba(16, 12, 11, 0.97) 0%,
+      rgba(16, 12, 11, 0.9) 22%,
+      rgba(16, 12, 11, 0.5) 40%,
+      rgba(16, 12, 11, 0.06) 56%,
+      rgba(16, 12, 11, 0) 100%
     ),
     linear-gradient(
       180deg,
-      rgba(26, 20, 18, 0.55) 0%,
-      rgba(26, 20, 18, 0) 18%,
-      rgba(26, 20, 18, 0) 62%,
-      #1a1412 100%
+      rgba(16, 12, 11, 0.7) 0%,
+      rgba(16, 12, 11, 0) 16%,
+      rgba(16, 12, 11, 0) 64%,
+      var(--nf-bg) 100%
     );
 }
 
@@ -577,12 +571,45 @@ button {
 
 .billboard-title {
   font-family: var(--font-display);
-  font-size: clamp(2.9rem, 5.8vw, 4.6rem);
+  font-size: clamp(3.3rem, 6.8vw, 5.4rem);
   line-height: 0.94;
   letter-spacing: 0.02em;
   margin: 0 0 14px;
   color: var(--nf-text);
   text-shadow: 2px 4px 16px rgba(0, 0, 0, 0.65);
+}
+
+.hero-track-switch {
+  display: inline-flex;
+  align-items: center;
+  gap: 2px;
+  padding: 3px;
+  border-radius: 999px;
+  background: rgba(255, 249, 242, 0.1);
+  border: 1px solid rgba(255, 249, 242, 0.2);
+}
+
+.hero-track-btn {
+  height: 26px;
+  padding: 0 13px;
+  border: 0;
+  border-radius: 999px;
+  background: transparent;
+  color: var(--nf-muted);
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.02em;
+  cursor: pointer;
+  transition: background-color 0.15s ease, color 0.15s ease;
+}
+
+.hero-track-btn:hover {
+  color: #fff;
+}
+
+.hero-track-btn.is-active {
+  background: var(--nf-text);
+  color: #14100e;
 }
 
 .billboard-facts {
@@ -669,6 +696,20 @@ button {
 
 .nf-btn--warm:hover {
   filter: brightness(1.08);
+}
+
+.nf-btn--ghost {
+  background: transparent;
+  border: 0;
+  color: var(--nf-muted);
+  font-weight: 600;
+  padding: 0 6px;
+  text-decoration: none;
+}
+
+.nf-btn--ghost:hover {
+  color: #fff;
+  text-decoration: underline;
 }
 
 .nf-btn--outline {
@@ -1859,14 +1900,13 @@ body.quick-mode .browse-rows {
     align-items: stretch;
     min-height: 0;
     padding: 104px 0 92px;
+    grid-template-columns: 1fr;
   }
 
   .billboard-media {
     order: 2;
-    border-radius: 0;
-    border-left: 0;
-    border-right: 0;
-    box-shadow: none;
+    -webkit-mask-image: none;
+    mask-image: none;
   }
 
   .billboard-left {
