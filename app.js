@@ -508,6 +508,7 @@
     });
 
     if (gate) gate.classList.add("is-hidden");
+    playHeroVideo();
     showToast(currentMode === "generalist" ? "Track switched: HR Generalist" : "Track switched: HR");
   }
 
@@ -964,34 +965,124 @@
   const playerEp = document.getElementById("playerEp");
   const playerTitle = document.getElementById("playerTitle");
   const playerBody = document.getElementById("playerBody");
-  const playerImg = document.getElementById("playerImg");
-  const playerFill = document.getElementById("playerFill");
-  const playerPrev = document.getElementById("playerPrev");
-  const playerNext = document.getElementById("playerNext");
+  const reelVideo = document.getElementById("reelVideo");
+  const reelChapters = document.getElementById("reelChapters");
+  const heroVideo = document.getElementById("heroVideo");
+  const heroSoundBtn = document.getElementById("heroSoundBtn");
   let reelIdx = 0;
+
+  const reduceMotion =
+    window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  let heroWantsPlay = false;
+
+  function playHeroVideo() {
+    if (!heroVideo || reduceMotion) return;
+    heroWantsPlay = true;
+    const p = heroVideo.play();
+    if (p && p.catch) p.catch(() => {});
+  }
+
+  if (heroVideo) {
+    heroVideo.addEventListener("playing", () => heroVideo.classList.add("is-playing"));
+    heroVideo.addEventListener("pause", () => heroVideo.classList.remove("is-playing"));
+    heroVideo.addEventListener("ended", () => heroVideo.classList.remove("is-playing"));
+
+    if ("IntersectionObserver" in window) {
+      new IntersectionObserver(
+        (entries) => {
+          entries.forEach((entry) => {
+            if (entry.isIntersecting && heroWantsPlay) {
+              const p = heroVideo.play();
+              if (p && p.catch) p.catch(() => {});
+            } else if (!entry.isIntersecting) {
+              heroVideo.pause();
+            }
+          });
+        },
+        { threshold: 0.2 }
+      ).observe(heroVideo);
+    }
+
+    document.addEventListener("visibilitychange", () => {
+      if (document.hidden) heroVideo.pause();
+      else if (heroWantsPlay) playHeroVideo();
+    });
+  }
+
+  function setHeroSound(on) {
+    if (!heroVideo || !heroSoundBtn) return;
+    heroVideo.muted = !on;
+    heroSoundBtn.classList.toggle("is-on", on);
+    heroSoundBtn.setAttribute("aria-pressed", String(on));
+    heroSoundBtn.setAttribute(
+      "aria-label",
+      on ? "Mute the hero video" : "Play the hero video with sound"
+    );
+    const label = heroSoundBtn.querySelector(".billboard-sound-label");
+    if (label) label.textContent = on ? "Sound off" : "Sound on";
+  }
+
+  if (heroSoundBtn && heroVideo) {
+    heroSoundBtn.addEventListener("click", () => {
+      const turnOn = heroVideo.muted;
+      setHeroSound(turnOn);
+      if (turnOn) {
+        heroVideo.currentTime = 0;
+        heroWantsPlay = true;
+        const p = heroVideo.play();
+        if (p && p.catch) p.catch(() => {});
+      }
+    });
+  }
+
+  if (reelChapters) {
+    REEL.forEach((r, i) => {
+      const chip = document.createElement("button");
+      chip.type = "button";
+      chip.className = "reel-chip";
+      const parts = r.ep.split("\u00b7");
+      chip.textContent = parts.length > 1 ? parts[1].trim() : "Chapter " + (i + 1);
+      chip.addEventListener("click", () => {
+        reelIdx = i;
+        renderPlayer();
+      });
+      reelChapters.appendChild(chip);
+    });
+  }
 
   function renderPlayer() {
     const r = REEL[reelIdx];
-    playerEp.textContent = r.ep;
-    playerTitle.textContent = r.title;
-    playerBody.textContent = r.body;
-    playerImg.src = r.img;
-    playerImg.alt = r.title;
-    playerFill.style.width = r.pct + "%";
+    if (playerEp) playerEp.textContent = r.ep;
+    if (playerTitle) playerTitle.textContent = r.title;
+    if (playerBody) playerBody.textContent = r.body;
+    if (reelChapters) {
+      Array.prototype.forEach.call(reelChapters.children, (chip, i) => {
+        chip.classList.toggle("is-active", i === reelIdx);
+      });
+    }
   }
 
   function openPlayer() {
+    if (!playerModal) return;
     reelIdx = 0;
     renderPlayer();
     playerModal.classList.add("is-open");
     playerModal.setAttribute("aria-hidden", "false");
-    closePlayerBtn.focus();
+    if (heroVideo) heroVideo.pause();
+    if (reelVideo) {
+      reelVideo.currentTime = 0;
+      const p = reelVideo.play();
+      if (p && p.catch) p.catch(() => {});
+    }
+    if (closePlayerBtn) closePlayerBtn.focus();
   }
 
   function closePlayer() {
     if (!playerModal) return;
     playerModal.classList.remove("is-open");
     playerModal.setAttribute("aria-hidden", "true");
+    if (reelVideo) reelVideo.pause();
+    if (heroWantsPlay) playHeroVideo();
   }
 
   document.querySelectorAll("[data-play-reel]").forEach((b) => {
@@ -1001,24 +1092,17 @@
     });
   });
 
-  if (playerNext) {
-    playerNext.addEventListener("click", () => {
-      reelIdx = (reelIdx + 1) % REEL.length;
-      renderPlayer();
-    });
-  }
-  if (playerPrev) {
-    playerPrev.addEventListener("click", () => {
-      reelIdx = (reelIdx - 1 + REEL.length) % REEL.length;
-      renderPlayer();
-    });
-  }
   if (closePlayerBtn) closePlayerBtn.addEventListener("click", closePlayer);
   if (playerModal) {
     playerModal.addEventListener("click", (e) => {
       if (e.target === playerModal) closePlayer();
     });
   }
+  document.addEventListener("keydown", (e) => {
+    if (e.key === "Escape" && playerModal && playerModal.classList.contains("is-open")) {
+      closePlayer();
+    }
+  });
 
   // 7. Panel Q&A Episodes (Consistent with owning cards per B20/D13)
   const QA_ANSWERS = {

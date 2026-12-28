@@ -38,7 +38,7 @@
       href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@400;500;600;700;800&display=swap"
       rel="stylesheet"
     />
-    <link rel="stylesheet" href="styles.css?v=20261209-v4" />
+    <link rel="stylesheet" href="styles.css?v=20261228-video" />
   </head>
   <body>
     <!-- SCREEN 1: PROFILE GATE ("WHO'S WATCHING?") - 3 CHOICES PER D1 -->
@@ -273,6 +273,30 @@
           <div class="billboard-vignette"></div>
         </div>
 
+        <div class="billboard-media">
+          <video
+            class="billboard-video"
+            id="heroVideo"
+            muted
+            loop
+            playsinline
+            preload="metadata"
+            poster="assets/video/ashwini-intro-poster.jpg"
+            aria-label="Ashwini Pillai introduces herself and her work"
+          >
+            <source src="assets/video/ashwini-intro.mp4" type="video/mp4" />
+          </video>
+          <button
+            class="billboard-sound"
+            id="heroSoundBtn"
+            type="button"
+            aria-pressed="false"
+            aria-label="Play the hero video with sound"
+          >
+            <span class="billboard-sound-label">Sound on</span>
+          </button>
+        </div>
+
         <!-- TOP-RIGHT HERO QUICK BUTTONS -->
         <div class="billboard-top-actions" aria-label="Hero quick links">
           <a
@@ -311,7 +335,7 @@
 
           <div class="billboard-btns">
             <button class="nf-btn nf-btn--play" type="button" data-play-reel>
-              ▶ Play 60s Reel
+              ▶ Play my video
             </button>
             <a
               class="nf-btn nf-btn--warm"
@@ -1622,7 +1646,7 @@
                 <span class="row-kicker">Profile &amp; Reel</span>
                 <h3 style="margin: 2px 0 8px">LinkedIn &amp; Video Reel</h3>
                 <p style="margin: 0 0 14px; font-size: 13px; color: var(--nf-muted)">
-                  Connect on LinkedIn or watch the 4-part story reel across my roles and research.
+                  Connect on LinkedIn, or watch my video and the four highlights underneath it.
                 </p>
                 <div style="display: flex; gap: 8px; flex-wrap: wrap">
                   <a
@@ -1750,7 +1774,7 @@
       </div>
     </div>
 
-    <!-- VIDEO REEL PLAYER MODAL -->
+    <!-- VIDEO PLAYER MODAL: her own reel, playing in the page -->
     <div
       class="modal-backdrop"
       id="playerModal"
@@ -1760,45 +1784,33 @@
       aria-hidden="true"
     >
       <div class="player-modal">
-        <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 12px">
-          <span id="playerEp" style="font-size: 13px; font-weight: 700; color: var(--nf-amber)">
-            Episode 1 of 4
-          </span>
+        <div class="player-head">
+          <span id="playerEp">Featured reel · 1 min 18 sec</span>
           <button class="nf-circle" id="closePlayerBtn" type="button" aria-label="Close player">×</button>
         </div>
 
-        <div class="player-stage">
-          <div>
-            <h2 id="playerTitle" style="font-family: var(--font-display); font-size: 2rem; margin-bottom: 10px">
-              Headline
-            </h2>
-            <p id="playerBody" style="color: var(--nf-muted); margin: 0"></p>
-          </div>
-          <img
-            id="playerImg"
-            src="assets/me/headshot.jpg"
-            alt="Reel preview"
-            style="width: 100%; height: 220px; object-fit: cover; object-position: center 20%; border-radius: 6px"
-          />
-        </div>
+        <video
+          class="reel-video"
+          id="reelVideo"
+          controls
+          playsinline
+          preload="metadata"
+          poster="assets/video/ashwini-intro-poster.jpg"
+        >
+          <source src="assets/video/ashwini-intro.mp4" type="video/mp4" />
+        </video>
 
-        <div class="player-scrubber">
-          <div class="player-scrubber-fill" id="playerFill"></div>
-        </div>
+        <div class="reel-chapters" id="reelChapters" aria-label="What the reel covers"></div>
 
-        <div style="display: flex; justify-content: space-between; gap: 10px">
-          <button class="nf-btn nf-btn--info" style="height: 38px; padding: 0 18px; font-size: 14px" id="playerPrev" type="button">
-            ‹ Prev Episode
-          </button>
-          <button class="nf-btn nf-btn--play" style="height: 38px; padding: 0 18px; font-size: 14px" id="playerNext" type="button">
-            Next Episode ›
-          </button>
+        <div class="reel-note">
+          <h3 id="playerTitle">Headline</h3>
+          <p id="playerBody"></p>
         </div>
       </div>
     </div>
 
     <div class="nf-toast" id="nfToast" role="status" aria-live="polite">Saved</div>
 
-    <script src="app.js?v=20261209-v4"></script>
+    <script src="app.js?v=20261228-video"></script>
   </body>
 </html>

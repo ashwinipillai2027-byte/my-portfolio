@@ -437,11 +437,14 @@ button {
    ========================================================= */
 .billboard {
   position: relative;
-  min-height: 620px;
-  display: flex;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1.05fr);
   align-items: center;
-  padding: 96px 4% 112px;
+  gap: 3.5%;
+  min-height: 640px;
+  padding: 104px 4% 88px;
   overflow: hidden;
+  background: #1a1412;
 }
 
 .billboard-bg {
@@ -451,25 +454,107 @@ button {
 }
 
 .billboard-img {
+  position: absolute;
+  inset: 0;
   width: 100%;
   height: 100%;
   object-fit: cover;
-  object-position: 70% 18%;
+  object-position: 50% 22%;
+  opacity: 0.14;
+  filter: blur(3px);
+  transform: scale(1.04);
+}
+
+.billboard-media {
+  position: relative;
+  grid-column: 2;
+  grid-row: 1;
+  width: 100%;
+  aspect-ratio: 848 / 464;
+  overflow: hidden;
+  border-radius: 10px;
+  border: 1px solid rgba(255, 249, 242, 0.16);
+  box-shadow: 0 26px 70px rgba(0, 0, 0, 0.62);
+  background: #120d0b;
+}
+
+.billboard-video {
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  opacity: 0;
+  transition: opacity 0.7s ease;
+}
+
+.billboard-video.is-playing {
+  opacity: 1;
+}
+
+.billboard-sound {
+  position: absolute;
+  right: 14px;
+  bottom: 14px;
+  z-index: 4;
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  height: 34px;
+  padding: 0 13px;
+  border-radius: 4px;
+  border: 1px solid rgba(255, 249, 242, 0.32);
+  background: rgba(20, 15, 13, 0.62);
+  color: #fff9f2;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  cursor: pointer;
+  backdrop-filter: blur(6px);
+  transition: background-color 0.15s ease, border-color 0.15s ease;
+}
+
+.billboard-sound:hover {
+  background: rgba(20, 15, 13, 0.85);
+  border-color: rgba(255, 249, 242, 0.6);
+}
+
+.billboard-sound.is-on {
+  border-color: var(--nf-amber);
+  color: #fcd34d;
 }
 
 .billboard-vignette {
   position: absolute;
   inset: 0;
+  z-index: 2;
   background:
-    radial-gradient(circle at 22% 35%, rgba(245, 158, 11, 0.16), transparent 48%),
-    linear-gradient(78deg, #1a1412 0%, rgba(26, 20, 18, 0.88) 44%, rgba(26, 20, 18, 0.25) 86%),
-    linear-gradient(180deg, rgba(26, 20, 18, 0.3) 0%, rgba(26, 20, 18, 0) 35%, #1a1412 99%);
+    radial-gradient(circle at 16% 32%, rgba(245, 158, 11, 0.14), transparent 46%),
+    linear-gradient(
+      82deg,
+      rgba(26, 20, 18, 0.97) 0%,
+      rgba(26, 20, 18, 0.93) 24%,
+      rgba(26, 20, 18, 0.6) 40%,
+      rgba(26, 20, 18, 0.08) 58%,
+      rgba(26, 20, 18, 0) 100%
+    ),
+    linear-gradient(
+      180deg,
+      rgba(26, 20, 18, 0.55) 0%,
+      rgba(26, 20, 18, 0) 18%,
+      rgba(26, 20, 18, 0) 62%,
+      #1a1412 100%
+    );
 }
 
 .billboard-left {
   position: relative;
-  z-index: 2;
-  max-width: 630px;
+  grid-column: 1;
+  grid-row: 1;
+  z-index: 3;
+  max-width: 600px;
 }
 
 .nf-series-lockup {
@@ -599,9 +684,10 @@ button {
 
 .billboard-rating {
   position: absolute;
-  right: 0;
-  bottom: 118px;
-  z-index: 2;
+  left: 4%;
+  right: auto;
+  bottom: 100px;
+  z-index: 3;
 }
 
 .billboard-top-actions {
@@ -1519,11 +1605,78 @@ img.about-org-pill-icon.about-org-pill-icon--dark {
 
 .player-modal {
   width: 100%;
-  max-width: 780px;
+  max-width: 880px;
   background: #140f0d;
   border: 1px solid var(--nf-border);
   border-radius: 8px;
-  padding: 24px;
+  padding: 22px 22px 26px;
+}
+
+.player-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 12px;
+}
+
+.player-head span {
+  font-size: 13px;
+  font-weight: 700;
+  color: var(--nf-amber);
+}
+
+.reel-video {
+  display: block;
+  width: 100%;
+  aspect-ratio: 848 / 464;
+  background: #000;
+  border-radius: 6px;
+}
+
+.reel-chapters {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin: 14px 0 12px;
+}
+
+.reel-chip {
+  height: 32px;
+  padding: 0 13px;
+  border-radius: 4px;
+  border: 1px solid var(--nf-border);
+  background: rgba(255, 249, 242, 0.06);
+  color: var(--nf-muted);
+  font-size: 12.5px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: background-color 0.15s ease, color 0.15s ease, border-color 0.15s ease;
+}
+
+.reel-chip:hover {
+  color: #fff;
+  border-color: rgba(255, 249, 242, 0.4);
+}
+
+.reel-chip.is-active {
+  background: var(--nf-red);
+  border-color: var(--nf-red);
+  color: #fff;
+}
+
+.reel-note h3 {
+  font-family: var(--font-display);
+  font-size: 1.55rem;
+  letter-spacing: 0.02em;
+  margin: 0 0 6px;
+}
+
+.reel-note p {
+  color: var(--nf-muted);
+  font-size: 14px;
+  line-height: 1.55;
+  margin: 0;
 }
 
 .player-stage {
@@ -1701,22 +1854,47 @@ body.quick-mode .browse-rows {
   }
 
   .billboard {
-    min-height: 520px;
-    padding: 102px 4% 90px;
+    display: flex;
     flex-direction: column;
-    align-items: flex-start;
+    align-items: stretch;
+    min-height: 0;
+    padding: 104px 0 92px;
+  }
+
+  .billboard-media {
+    order: 2;
+    border-radius: 0;
+    border-left: 0;
+    border-right: 0;
+    box-shadow: none;
+  }
+
+  .billboard-left {
+    order: 3;
+    max-width: none;
+    padding: 22px 5% 0;
   }
 
   .billboard-top-actions {
+    order: 1;
     position: relative;
     top: 0;
     right: 0;
-    margin-bottom: 16px;
+    padding: 14px 5% 14px;
+    margin-bottom: 0;
   }
 
   .billboard-img {
     object-position: center 15%;
-    opacity: 0.42;
+    opacity: 0.3;
+  }
+
+  .billboard-rating {
+    position: relative;
+    left: auto;
+    bottom: auto;
+    order: 4;
+    padding: 16px 5% 0;
   }
 
   .billboard-rating {
@@ -1742,7 +1920,7 @@ body.quick-mode .browse-rows {
   }
 
   .billboard {
-    padding: 124px 4% 72px;
+    padding: 108px 0 88px;
   }
 
   .grid-3,
