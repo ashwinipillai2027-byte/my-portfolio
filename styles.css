@@ -2037,3 +2037,32 @@ body.quick-mode .browse-rows {
   transition: transform .4s ease;
 }
 .companionship-tile:hover img { transform: scale(1.04); }
+
+/* Founder reference — Goodfellows (quoted line only, letter stays private) */
+.testimonial {
+  margin: 34px 0 0;
+  padding: 22px 26px 20px;
+  border-left: 3px solid #e50914;
+  background: rgba(255, 255, 255, 0.04);
+  border-radius: 0 8px 8px 0;
+}
+.testimonial blockquote {
+  margin: 0;
+  font-size: clamp(19px, 2.1vw, 26px);
+  line-height: 1.35;
+  font-style: italic;
+  color: var(--nf-text);
+}
+.testimonial figcaption {
+  margin-top: 14px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px 10px;
+  align-items: baseline;
+  font-size: 13px;
+}
+.testimonial-name { color: var(--nf-text); font-weight: 600; }
+.testimonial-role { color: var(--nf-muted); }
+@media (max-width: 640px) {
+  .testimonial { padding: 18px 18px 16px; }
+}
