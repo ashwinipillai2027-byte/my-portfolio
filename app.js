@@ -1052,7 +1052,6 @@
 
   function renderPlayer() {
     const r = REEL[reelIdx];
-    if (playerEp) playerEp.textContent = r.ep;
     if (playerTitle) playerTitle.textContent = r.title;
     if (playerBody) playerBody.textContent = r.body;
     if (reelChapters) {
