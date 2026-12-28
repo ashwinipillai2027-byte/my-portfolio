@@ -2006,3 +2006,32 @@ body.quick-mode .browse-rows {
     transition: none;
   }
 }
+
+/* Companionship strip — Goodfellows (preview only until client consent confirmed) */
+.companionship { margin-top: 34px; }
+.companionship-strip {
+  display: grid;
+  grid-auto-flow: column;
+  grid-auto-columns: clamp(180px, 19vw, 250px);
+  gap: 12px;
+  overflow-x: auto;
+  padding: 2px 2px 14px;
+  scroll-snap-type: x mandatory;
+  scrollbar-width: thin;
+}
+.companionship-tile {
+  margin: 0;
+  position: relative;
+  border-radius: 8px;
+  overflow: hidden;
+  background: #1b1514;
+  scroll-snap-align: start;
+}
+.companionship-tile img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 4 / 5;
+  object-fit: cover;
+  transition: transform .4s ease;
+}
+.companionship-tile:hover img { transform: scale(1.04); }
