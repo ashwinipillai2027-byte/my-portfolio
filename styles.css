@@ -2017,8 +2017,10 @@ body.quick-mode .browse-rows {
   overflow-x: auto;
   padding: 2px 2px 14px;
   scroll-snap-type: x mandatory;
-  scrollbar-width: thin;
+  scrollbar-width: none;
+  -ms-overflow-style: none;
 }
+.companionship-strip::-webkit-scrollbar { height: 0; display: none; }
 .companionship-tile {
   margin: 0;
   position: relative;
