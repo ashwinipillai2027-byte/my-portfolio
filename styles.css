@@ -1468,3 +1468,23 @@ section[id],
     padding: 18px 18px 24px;
   }
 }
+
+/* The five journey stages should all be visible at once on a wide screen:
+   the row is the lifecycle, so a clipped Retain reads as a missing stage. */
+@media (min-width: 1080px) {
+  .journey-track {
+    display: grid;
+    grid-template-columns: repeat(5, minmax(0, 1fr));
+    overflow-x: visible;
+    gap: 12px;
+  }
+
+  .journey-card {
+    flex: initial;
+    min-width: 0;
+  }
+
+  #journey .track-btn {
+    display: none;
+  }
+}
