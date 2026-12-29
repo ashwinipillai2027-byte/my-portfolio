@@ -97,3 +97,25 @@ cd my-portfolio
 python3 -m http.server 8099
 open http://127.0.0.1:8099/index.html
 ```
+
+## Case pages (29 December)
+
+`case.html?p=funnel`, `?p=retention`, `?p=org` are real pages, not modals. All three read from one file, `cases.js`, which also feeds the modal, so the long text lives in one place. The modal still opens for old `?case=` links, and each card CTA now goes to the page. Every case page ends with two "Next case" cards and a line back to `index.html#selected`.
+
+Adding a fourth case means one entry in `cases.js` and one `has_page` style link; the page picks it up with no other change.
+
+## Skills and how I work (29 December)
+
+Both sit in the record row. Skills are copied verbatim from the resume: the Business Skills and Technical Skills lines, pipe separated, nothing added and nothing inferred. How I work is her own text from the earlier build: the one line summary plus the four steps (Listen Before Prescribing, Diagnose the Root Leak, Write Light Clear Systems, Measure What Changed). These are her words, not rewritten into principles.
+
+## Company links
+
+`index.html?for=Zepto` fills "Prepared for Zepto." in the hero and sets the tab title. Any company name works; with no parameter the line stays hidden.
+
+## Print
+
+The `@media print` rules give a clean two page read: page one is the hero text, the stats and the three company cards with no photography or interface chrome; page two is the record row in a two column grid. Contact details print in place of the nav. Nothing else prints, so no dark backgrounds and no images to drain a printer.
+
+## The founder quote
+
+Verified word for word against the letter in her Drive, `Ashwini LOR.pdf`, from TGF Companionship Ventures Pvt Ltd (thegoodfellows.in), signed Shantanu Naidu, Founder, dated in the letter as covering 3 June 2024 to 25 December 2025. The sentence used is exact and now runs in full from "Ashwini brings a rare combination" to "to her work". The letter is not published; only that one sentence is quoted, with attribution.
