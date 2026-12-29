@@ -119,3 +119,40 @@ The `@media print` rules give a clean two page read: page one is the hero text, 
 ## The founder quote
 
 Verified word for word against the letter in her Drive, `Ashwini LOR.pdf`, from TGF Companionship Ventures Pvt Ltd (thegoodfellows.in), signed Shantanu Naidu, Founder, dated in the letter as covering 3 June 2024 to 25 December 2025. The sentence used is exact and now runs in full from "Ashwini brings a rare combination" to "to her work". The letter is not published; only that one sentence is quoted, with attribution.
+
+## 30 December round: her order, top to bottom
+
+Sections now: hero, about, selected work, where I have worked, the functions, education, leadership, how I work, beyond work, contact. Education and Beyond work are their own full width sections with a darker stage behind them, not boxes in a row.
+
+### Hero video
+
+Her intro video now plays where the portrait was: muted, autoplaying, looping, `playsinline`, with her portrait as the poster so there is no flash before it starts. If the file cannot play, the poster and the blurred portrait behind it carry the hero, so the picture is the fallback.
+
+- Source file: `assets/video/ashwini-intro.mp4`, 15.5 MB, 848 by 464, 78 seconds, with audio.
+- Hero loop: `assets/video/hero-loop.mp4`, 968 KB, same resolution cropped to 848 by 392 so the burned in subtitles are out of frame, audio stripped. The subtitles belong in the full video, not behind her name.
+- The My video button still opens the full 78 second version with sound and subtitles.
+- `prefers-reduced-motion` hides the loop and leaves the portrait.
+
+### The functions
+
+Replaces the five stage journey row. Eight functions, each showing what she did at Think School, Goodfellows and Younity. Where she did nothing in a function at a company, that company is left out of the panel rather than padded: talent acquisition, onboarding, performance management, employee relations and engagement, HR operations and policy, organisation design and workforce planning, learning and development, people analytics. Every line comes from her resume, her own messages, or the Goodfellows letter.
+
+The three company pages carry the same map, cut down to that company.
+
+### Education
+
+Masters' Union (PGP HROS, founding VP of the HROS Club, Bachpana), KC College (BMS HR, 9.96 CGPA, Bhoomi E-Cell, IIT Bombay NEC, contingent leader, Kala, the 75 person study), TOC-H (RES) Public School (87% and 94.4%, Best Outgoing Student, House Captain, basketball vice captain), then certifications and the letters line.
+
+The 75 person study is her KC College final year project, submitted to HSNC University in March 2025 under Dr. Khushnuma Tata, per the PDF itself. It had been sitting in the record with no home.
+
+### Held
+
+- **The 1.3 lakh figure is off the site.** It was on the Younity page, sourced to her resume. She has now said it belongs to Bachpana. Until she says which, it stays off both. Nothing else changed on that page.
+- **Bachpana** is described as a dropshipping venture run alongside coursework, with no figure and no detail, because nothing in the record says what it sold or what she did. One line from her and it can be written properly.
+- Fraternity sport, theatre, drums, shot put medal and netball photos are placeholders. Only four usable pictures exist: Bharatanatyam, the 5K, the Onam mic and the Goodfellow of the Month poster. Client and senior citizen photos stay off.
+- Extra problems: the card and case page structure takes a fourth or fifth entry, nothing invented for them.
+- The contingent leader line sits under KC College per her message, though the resume lists that role under "BMS Department, Shree L.R. Tiwari Degree College". Worth one check with her.
+
+### Print
+
+Three pages: hero and the three company cards, then the functions, then education and how I work. Companies print before functions. Letters and the Beyond work section are left out of print, and the contact line prints where the nav was.
