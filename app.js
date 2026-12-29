@@ -22,13 +22,13 @@
 
   // 2. reading order switch
   var ORDERS = {
-    hr: ["selected", "worked", "journey", "record", "beyond", "connect"],
-    generalist: ["selected", "record", "worked", "journey", "beyond", "connect"]
+    hr: ["selected", "functions", "worked", "education", "leadership", "how", "beyond", "connect"],
+    generalist: ["selected", "worked", "functions", "education", "leadership", "how", "beyond", "connect"]
   };
 
   var NOTES = {
-    hr: "HR order: selected work first, then the employee journey stage by stage.",
-    generalist: "Generalist order: selected work, then the roles and leadership on the record, before the company pages."
+    hr: "HR order: selected work first, then the functions I have run, then the companies.",
+    generalist: "Generalist order: selected work, then the company pages, then the functions behind them."
   };
 
   var rowList = document.getElementById("rowList");

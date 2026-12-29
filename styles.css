@@ -1887,3 +1887,581 @@ section[id],
     margin-bottom: 3pt !important;
   }
 }
+
+/* ============================================================
+   Functions map, education, leadership, beyond work, hero video
+   (30 December round: her order, her content)
+   ============================================================ */
+
+.hero-media video.hero-fg {
+  left: 0;
+  right: 0;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: 50% 30%;
+  background: #0d0d0d;
+}
+
+@media (max-width: 899px) {
+  .hero-media video.hero-fg {
+    object-position: 50% 22%;
+  }
+}
+
+.section-lead {
+  max-width: 78ch;
+  font-size: 13.5px;
+  color: var(--muted);
+  margin: 0 0 14px;
+}
+
+.row--wide {
+  background: #101010;
+  border-top: 1px solid #1f1f1f;
+  border-bottom: 1px solid #1f1f1f;
+  padding: 30px 0 22px;
+  margin: 14px 0;
+}
+
+/* the functions */
+
+.fn-list {
+  display: grid;
+  gap: 10px;
+}
+
+.fn {
+  background: var(--surface);
+  border: 1px solid #232323;
+  border-radius: 8px;
+  padding: 15px 17px 13px;
+}
+
+.fn-head {
+  display: flex;
+  align-items: baseline;
+  gap: 12px;
+  flex-wrap: wrap;
+  margin-bottom: 10px;
+}
+
+.fn-head h3 {
+  font-size: 14.5px;
+  font-weight: 800;
+  letter-spacing: 0.01em;
+}
+
+.fn-note {
+  font-size: 12.5px;
+  color: var(--dim);
+}
+
+.fn-grid {
+  display: grid;
+  gap: 12px;
+  grid-template-columns: 1fr;
+}
+
+@media (min-width: 780px) {
+  .fn-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+
+  .fn--2 .fn-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .fn--1 .fn-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+.fn-co-name {
+  display: block;
+  font-size: 10px;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--red);
+  font-weight: 800;
+  margin-bottom: 5px;
+}
+
+.fn-co ul {
+  margin: 0;
+  padding-left: 14px;
+}
+
+.fn-co li {
+  font-size: 12.8px;
+  line-height: 1.45;
+  color: var(--muted);
+  margin-bottom: 5px;
+}
+
+.fn-co li::marker {
+  color: #4a4a4a;
+}
+
+/* education */
+
+.edu-list {
+  display: grid;
+  gap: 12px;
+}
+
+.edu-item {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 12px;
+  background: var(--surface);
+  border: 1px solid #232323;
+  border-radius: 8px;
+  padding: 17px 18px;
+}
+
+@media (min-width: 780px) {
+  .edu-item {
+    grid-template-columns: 120px minmax(0, 1fr);
+    gap: 20px;
+    align-items: start;
+  }
+}
+
+.edu-logo {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #fff;
+  border-radius: 6px;
+  padding: 10px;
+  height: 76px;
+}
+
+.edu-logo img {
+  max-height: 54px;
+  max-width: 100%;
+  object-fit: contain;
+  display: block;
+}
+
+.edu-logo--wide img {
+  max-height: 44px;
+}
+
+.edu-top {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.edu-top h3 {
+  font-size: 15.5px;
+  font-weight: 800;
+}
+
+.edu-meta {
+  font-size: 12px;
+  color: var(--dim);
+}
+
+.edu-degree {
+  font-size: 13.5px;
+  color: #e8e8e8;
+  margin: 3px 0 9px;
+}
+
+.edu-points {
+  margin: 0;
+  padding-left: 16px;
+}
+
+.edu-points li {
+  font-size: 13px;
+  line-height: 1.5;
+  color: var(--muted);
+  margin-bottom: 6px;
+}
+
+.edu-points a {
+  color: #fff;
+  border-bottom: 1px solid #4a4a4a;
+}
+
+.edu-extra {
+  display: grid;
+  gap: 12px;
+  margin-top: 12px;
+}
+
+@media (min-width: 780px) {
+  .edu-extra {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+/* leadership */
+
+.lead-grid {
+  display: grid;
+  gap: 12px;
+}
+
+@media (min-width: 780px) {
+  .lead-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+
+.lead-item {
+  background: var(--surface);
+  border: 1px solid #232323;
+  border-radius: 8px;
+  padding: 15px 16px 17px;
+}
+
+.lead-art {
+  position: relative;
+  margin: -15px -16px 12px;
+  aspect-ratio: 16 / 10;
+  background: #101010;
+  overflow: hidden;
+  border-radius: 8px 8px 0 0;
+}
+
+.lead-art img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  display: block;
+}
+
+.lead-item h3 {
+  font-size: 14px;
+  font-weight: 800;
+  margin-bottom: 6px;
+}
+
+.lead-item p {
+  font-size: 12.8px;
+  line-height: 1.5;
+  color: var(--muted);
+}
+
+/* beyond work */
+
+.beyond-grid {
+  display: grid;
+  gap: 12px;
+  grid-template-columns: 1fr;
+}
+
+@media (min-width: 620px) {
+  .beyond-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (min-width: 1000px) {
+  .beyond-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+
+.beyond-card {
+  background: var(--surface);
+  border: 1px solid #232323;
+  border-radius: 8px;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+}
+
+.beyond-art {
+  position: relative;
+  aspect-ratio: 4 / 3;
+  background: #101010;
+}
+
+.beyond-art img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.beyond-body {
+  padding: 12px 14px 15px;
+}
+
+.beyond-body h3 {
+  font-size: 14px;
+  font-weight: 800;
+  margin-bottom: 5px;
+}
+
+.beyond-body p {
+  font-size: 12.8px;
+  line-height: 1.5;
+  color: var(--muted);
+}
+
+.block-list {
+  margin: 0;
+  padding-left: 16px;
+}
+
+.block-list li {
+  font-size: 13px;
+  line-height: 1.5;
+  color: var(--muted);
+  margin-bottom: 6px;
+}
+
+@media print {
+  #functions,
+  #education,
+  #how {
+    display: block !important;
+  }
+
+  #leadership,
+  #beyond {
+    display: none !important;
+  }
+
+  .fn,
+  .edu-item {
+    background: #fff !important;
+    border: 1px solid #ccc !important;
+    break-inside: avoid;
+    page-break-inside: avoid;
+    margin-bottom: 6pt;
+  }
+
+  .fn-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr)) !important;
+  }
+
+  .fn-co li,
+  .edu-points li,
+  .section-lead,
+  .block-list li {
+    font-size: 8.2pt !important;
+    line-height: 1.35 !important;
+    color: #222 !important;
+  }
+
+  .fn-note,
+  .edu-meta,
+  .fn-co-name {
+    color: #555 !important;
+    font-size: 7.5pt !important;
+  }
+
+  .edu-logo {
+    display: none !important;
+  }
+}
+
+/* keep the art boxes honest: the image never decides the card height */
+.beyond-art img,
+.lead-art img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+}
+
+.beyond-art img {
+  object-fit: cover;
+  object-position: 50% 25%;
+}
+
+.lead-art img {
+  object-fit: contain;
+}
+
+/* print: keep it to three pages, and read companies before functions */
+@media print {
+  #rowList {
+    display: flex !important;
+    flex-direction: column !important;
+  }
+
+  #selected {
+    order: 0;
+  }
+
+  #worked {
+    order: 1;
+  }
+
+  #functions {
+    order: 2;
+  }
+
+  #education {
+    order: 3;
+  }
+
+  #how {
+    order: 4;
+  }
+
+  .fn-note,
+  .section-lead,
+  #how .panel-line {
+    display: none !important;
+  }
+
+  .fn {
+    padding: 5pt 7pt !important;
+    margin-bottom: 4pt !important;
+  }
+
+  .fn-list {
+    gap: 4pt !important;
+  }
+
+  .fn-head {
+    margin-bottom: 3pt !important;
+  }
+
+  .fn-head h3 {
+    font-size: 9pt !important;
+  }
+
+  .fn-co li {
+    font-size: 7.4pt !important;
+    line-height: 1.28 !important;
+    margin-bottom: 1.5pt !important;
+  }
+
+  .fn-co-name {
+    font-size: 6.6pt !important;
+    margin-bottom: 1pt !important;
+  }
+
+  .edu-item {
+    padding: 6pt 8pt !important;
+  }
+
+  .edu-degree {
+    font-size: 8.4pt !important;
+    margin: 1pt 0 3pt !important;
+  }
+
+  .edu-points li,
+  .block-list li {
+    font-size: 7.6pt !important;
+    margin-bottom: 2pt !important;
+  }
+}
+
+@media print {
+  .how-list li {
+    font-size: 7.6pt !important;
+    margin-bottom: 2pt !important;
+  }
+
+  .how-list li span {
+    font-size: 7.4pt !important;
+  }
+
+  .skills-line {
+    font-size: 7.4pt !important;
+    line-height: 1.35 !important;
+    margin-bottom: 3pt !important;
+  }
+
+  .edu-extra {
+    margin-top: 5pt !important;
+    gap: 6pt !important;
+  }
+
+  .edu-points {
+    margin-top: 0 !important;
+  }
+
+  #education .row-head h2,
+  #how .row-head h2 {
+    margin-top: 6pt !important;
+  }
+}
+
+@media print {
+  .hero {
+    min-height: auto !important;
+    padding: 0 0 6pt !important;
+    display: block !important;
+  }
+
+  .hero-name {
+    font-size: 26pt !important;
+    margin: 0 0 2pt !important;
+  }
+
+  .lockup {
+    margin-bottom: 4pt !important;
+  }
+
+  .btn-row,
+  .switch-block,
+  .for-line {
+    display: none !important;
+  }
+}
+
+@media print {
+  #how .panel,
+  #education .panel {
+    break-inside: auto !important;
+    page-break-inside: auto !important;
+  }
+}
+
+@media print {
+  #education .edu-extra .panel:last-child {
+    display: none !important;
+  }
+
+  .edu-list {
+    gap: 6pt !important;
+  }
+
+  .edu-item {
+    margin-bottom: 0 !important;
+  }
+
+  .fn-co li {
+    font-size: 7.2pt !important;
+  }
+}
+
+@media print {
+  .row--wide {
+    background: #fff !important;
+    border: 0 !important;
+    margin: 0 !important;
+    padding: 0 !important;
+  }
+}
+
+/* respect a reduced motion setting: the poster portrait stands in for the loop */
+@media (prefers-reduced-motion: reduce) {
+  .hero-media video.hero-fg {
+    display: none;
+  }
+}
+
+.photo-slot img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  border-radius: 8px;
+}
