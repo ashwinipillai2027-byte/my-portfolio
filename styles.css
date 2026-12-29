@@ -1195,3 +1195,276 @@ section[id],
     transition: none;
   }
 }
+
+/* ============================================================
+   Restructure pass: hero stats, about details, selected work,
+   journey row, record panel, case modal
+   ============================================================ */
+
+.hero-role {
+  font-size: 12px;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: #cfcfcf;
+  font-weight: 700;
+  margin-bottom: 10px;
+}
+
+.hero-stats {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px 34px;
+  margin: 4px 0 22px;
+}
+
+.hero-stat b {
+  display: block;
+  font-family: var(--font-display);
+  font-size: 30px;
+  line-height: 1;
+  letter-spacing: 0.02em;
+  color: #fff;
+}
+
+.hero-stat span {
+  display: block;
+  font-size: 11.5px;
+  color: var(--muted);
+  margin-top: 3px;
+}
+
+.about-lead {
+  font-size: clamp(16px, 1.5vw, 18.5px) !important;
+  line-height: 1.7 !important;
+  color: #ececec !important;
+  max-width: 78ch;
+  margin-bottom: 14px;
+}
+
+.about-more {
+  max-width: 1200px;
+}
+
+.about-more summary {
+  cursor: pointer;
+  font-size: 13px;
+  font-weight: 700;
+  color: #fff;
+  width: fit-content;
+  padding: 8px 0;
+  list-style: none;
+}
+
+.about-more summary::-webkit-details-marker {
+  display: none;
+}
+
+.about-more summary::after {
+  content: " \203A";
+  display: inline-block;
+  transform: rotate(90deg);
+  margin-left: 6px;
+  color: var(--red);
+}
+
+.about-more[open] summary::after {
+  transform: rotate(-90deg);
+}
+
+.about-more .about-grid {
+  margin-top: 6px;
+}
+
+.also-line {
+  margin-top: 14px;
+  font-size: 13px;
+  color: var(--muted);
+}
+
+.also-line a {
+  color: #fff;
+  text-decoration: underline;
+}
+
+.card-cta {
+  background: none;
+  border: 0;
+  padding: 0;
+  font: inherit;
+  font-size: 12.5px;
+  font-weight: 700;
+  color: #fff;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  text-align: left;
+  margin-top: auto;
+}
+
+.work-card {
+  flex: 0 0 clamp(270px, 27vw, 360px);
+}
+
+.work-card .card-body p {
+  font-size: 12.8px;
+}
+
+.journey-card {
+  flex: 0 0 clamp(250px, 24vw, 320px);
+  border-top: 3px solid var(--red);
+}
+
+.journey-card .card-body {
+  gap: 10px;
+}
+
+.stage-num {
+  font-family: var(--font-display);
+  font-size: 26px;
+  color: #4a4a4a;
+  line-height: 1;
+}
+
+.journey-card h3 {
+  font-size: 18px;
+  letter-spacing: 0.01em;
+}
+
+.record-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  font-size: 13.5px;
+  line-height: 1.55;
+  color: #cfcfcf;
+}
+
+.record-list li {
+  padding-left: 14px;
+  position: relative;
+}
+
+.record-list li::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 7px;
+  width: 6px;
+  height: 6px;
+  background: var(--red);
+}
+
+.record-list b {
+  color: #fff;
+}
+
+.panel-line {
+  font-size: 13.5px;
+  line-height: 1.6;
+  color: #cfcfcf;
+  margin-bottom: 12px;
+}
+
+.panel-line a {
+  color: #fff;
+  text-decoration: underline;
+}
+
+.panel-sub {
+  margin-top: 6px;
+}
+
+.edu-strip {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  font-size: 13px;
+  line-height: 1.55;
+  color: #c6c6c6;
+}
+
+.edu-strip b {
+  color: #fff;
+}
+
+.quote-band {
+  margin-top: 16px;
+}
+
+/* case modal */
+
+.case-box {
+  max-width: 720px;
+  max-height: 88vh;
+  overflow: auto;
+}
+
+.case-body {
+  padding: 22px 26px 28px;
+}
+
+.case-body h2 {
+  font-family: var(--font-display);
+  font-size: clamp(1.7rem, 4vw, 2.3rem);
+  line-height: 1.05;
+  margin-bottom: 6px;
+}
+
+.case-meta {
+  font-size: 12px;
+  color: var(--amber);
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  margin-bottom: 18px;
+}
+
+.case-block {
+  margin-bottom: 14px;
+}
+
+.case-block p {
+  font-size: 14px;
+  line-height: 1.6;
+  color: #dedede;
+}
+
+.case-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 18px;
+}
+
+.case-links a {
+  font-size: 12.5px;
+  font-weight: 700;
+  padding: 8px 14px;
+  border: 1px solid rgba(255, 255, 255, 0.25);
+  border-radius: 4px;
+}
+
+.case-links a:hover {
+  background: rgba(255, 255, 255, 0.1);
+}
+
+@media (max-width: 760px) {
+  .hero-stats {
+    gap: 8px 22px;
+  }
+
+  .hero-stat b {
+    font-size: 24px;
+  }
+
+  .case-body {
+    padding: 18px 18px 24px;
+  }
+}

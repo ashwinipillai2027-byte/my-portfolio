@@ -1,38 +1,54 @@
-# Build notes: skeleton pass (29 December 2026)
+# Build notes: restructure pass (30 December 2026)
 
 Branch: `build/skeleton`, cut from `origin/video/hero-embed` (c091841).
 Nothing pushed, nothing merged, `main` untouched. The fine-grained GitHub token expired on 18 December, so the push is blocked until a fresh one is in the vault.
 
 ## What this is
 
-A clean skeleton of the Netflix shaped site, built to the structure Ashwini asked for on 28 December, so she can react to the shape before the photos and the fine copy land.
+The Netflix shaped portfolio, rebuilt to the section order Ashwini asked for on 30 December after studying the Portfolio Wall examples: hero, about, selected work, where she has worked, the employee journey, the record, beyond work, connect. Nothing she had written was deleted. It was regrouped.
 
 - `index.html`: landing page, both reading orders.
 - `styles.css`: one shared stylesheet. Netflix tokens kept (`#141414`, `#E50914`, `#46D369`, Bebas Neue plus Inter).
-- `app.js`: header state, the HR / Generalist switch, row arrows, the video modal. No dependencies.
-- `company-think-school.html`, `company-goodfellows.html`, `company-younity.html`: one page per employer. They are real pages, not modals.
+- `app.js`: header state, the HR / Generalist switch, row arrows, the video modal, the case-study modal. No dependencies.
+- `company-think-school.html`, `company-goodfellows.html`, `company-younity.html`: one page per employer.
 
-The picker is gone. The link opens on the landing page, and HR / Generalist is a switch inside the hero. `?view=generalist` also opens the Generalist order directly.
+The picker is gone. The link opens on the landing page, and HR / Generalist is a switch inside the hero. `?view=generalist` also opens the Generalist order directly, and `?case=funnel`, `?case=retention`, `?case=org` open a case study.
 
-## Reading orders
+## Sections, in order
 
-HR: Problems I have solved, What I have built, Leadership, On stage, How I work and what I believe, Education, Beyond work, Let's connect.
+1. **Hero**: portrait, name, role line, one line of positioning, Resume / Contact / My video, three figures (250+ profiles screened, 45 to 75+ people on the team, 75 respondent study), and the HR / Generalist switch.
+2. **About me**: the lead paragraph she wrote, with the full version behind "Read the full version".
+3. **Selected work**: three case cards (Goodfellows hiring funnel, Goodfellows interns, Think School org and policies) plus the NXT card and a one line "Also built" row for Bachpana, the site itself and the study. Each card carries Problem / What I did / Number it moved, and opens a case study modal with Situation, What I did, What changed, My role and links.
+4. **The record**: roles and wins, letters and certificates, where she studied, and the Shantanu Naidu quote.
+5. **Where I have worked**: Think School, Goodfellows India, Younity. Each card opens its company page.
+6. **The employee journey**: Attract, Hire, Onboard, Grow, Retain. Each stage carries the number it moved.
+7. **Beyond work**: Bharatanatyam, theatre, drums and cajon, shot put and the 5K, fraternity sport, and the podcast she hosted.
+8. **Let's connect**: email and phone, resume and video, LinkedIn and the study PDF.
 
-Generalist: What I have built, Leadership, Problems I have solved, On stage, How I work and what I believe, Education, Beyond work, Let's connect.
+HR order: selected work, where she has worked, the journey, the record, beyond work, connect.
+Generalist order: selected work, the record, where she has worked, the journey, beyond work, connect.
 
 The switch reorders the same rows in the DOM, so nothing is duplicated and the choice sticks in local storage.
+
+## Where this differs from the Portfolio Wall examples
+
+The Wall was studied for flow, not for content. What changed because of it:
+
+- **Hero figures.** Simran's and Vihaan's heroes open with numbers. Added three, all of them hers.
+- **"Read it all".** Every Wall example has a plain escape hatch. The header now has a red "Read it all" that goes to the resume PDF.
+- **Case studies behind the cards.** Kavya's "three projects, start to finish" and Simran's deals open into detail. The three hero cards now open a case modal instead of sitting as summaries.
+- **The record before contact.** The Wall examples put wins ("On the record", "Wins") late, then a closing contact block. The record and Let's connect now sit at the end, in that order.
+- **Stage grouping.** The HR example (Nandini Reddy) is built as career chapters. The employee journey row is the same idea in five stages, so an HR reader sees the function before the chronology.
+- **Kept, not copied:** the Wall's "available from" line. She has never given an availability date, so the hero says nothing about dates.
 
 ## Image slots
 
 Every photo slot is a dashed block with a plus and a label saying what belongs there. Replace the whole `<div class="slot">` with an `<img>` inside the same `.card-art` or `.photo-slot` wrapper. Slots, in page order:
 
-Landing, work experience cards: Think School office or team, Goodfellows office or team, Younity team or award.
-Problems I have solved: recruitment dashboard (redacted), intern journal or one on one, reporting structure sketch, study cover page.
-What I have built: Bachpana store or product, NXT interface screen. (This portfolio uses a screenshot of the site itself, `assets/site/portfolio-cover.png`.)
-Leadership: HROS Club stage or team, E-Cell podcast or networking session, Carpe Diem contingent.
-On stage: presenting on the HROS stage, hosting a panel or session. (The Onam compering card uses `assets/me/candid-3-stage.jpg`, which is her at the Onam event.)
-Beyond work: drums or cajon, theatre performance, fraternity sport. (Bharatanatyam and the 5K use the existing candids.)
-Company pages: three slots each, labelled on the page.
+- Selected work: recruitment dashboard (redacted), intern journal or one on one, reporting structure sketch, NXT interface screen.
+- Where I have worked: Think School office or team, Goodfellows office or team, Younity team or award.
+- Beyond work: theatre performance, drums or cajon, fraternity sport. Bharatanatyam and the 5K use the existing candids.
+- Company pages: three slots each, labelled on the page.
 
 Photos deliberately not used: the Goodfellows companionship photos (clients and seniors), `beyond-at-home.jpg` (family), `beyond-festival.jpg` (group, unclear who is in it). None of those should go public without her explicit yes.
 
@@ -40,14 +56,30 @@ Photos deliberately not used: the Goodfellows companionship photos (clients and 
 
 - Bachpana: the page only says it is her dropshipping venture. One line on what it sold and what she took from it would make the card.
 - Fraternity sport: which fraternity, which sport.
-- On stage, third card: a specific hosting example to replace the generic line.
+- Beyond work, third card: a specific hosting example to replace the generic line.
 - HROS Club: confirm she is happy with "I wrote and pitched a manifesto for the President's role, and I serve as Vice President".
 - Goodfellows 40%: phrased as "40% of the interns who were due to leave had extended", which is the meaning she confirmed in December. Check the phrasing reads right to her.
 - Think School: the page says she wrote the core HR policies and a performance system. Worth confirming that wording before it goes public.
+- Availability: whether she wants a line saying when she is free to start.
+
+## Where the numbers come from
+
+Every figure on the site traces to her resume, her own messages, or a letter.
+
+- 250+ profiles screened, 50+ interviews, 25 finalists in four months, 15 person team: resume, Think School bullet.
+- 45 to 75+ staff, 67% growth across 9 departments, 25 interviews a week, 15 to 30 onboarded a month, 900+ companionship hours: resume, Goodfellows bullet.
+- 40% of interns who were due to leave had extended: her own message, 8 December. Not on the resume.
+- 3 recruitment dashboards: her own message, 8 December.
+- 2 promotions in 11 months, 8+ awards, Rs 1.3 lakh: her CV and her resume.
+- 30 to 40 interns: resume, Younity bullet. The resume says "30 to 40 interns, coordinating monthly team operations". The site says 30 to 40, not "a month".
+- 9.96/10 and top five of 250+, 95.43% at ISB, 87% and 94.4% CBSE, House Captain of 200: resume.
+- 75 respondent study: the study PDF in the repo.
+
+No figure on the site is estimated or rounded up by us.
 
 ## Younity letters
 
-Three letters of recommendation and five certificates exist, covering Business Development and Research (Jul 2023), Management Trainee (Aug to Oct 2023) and HR Team Lead (Oct 2023 to Jun 2024). The page describes them and says they are shared on request. The letters are not embedded or published.
+Three letters of recommendation and five certificates exist, covering Business Development and Research (5 to 19 July 2023), Management Trainee (3 August to 24 October 2023) and HR Team Lead (25 October 2023 to 21 June 2024). The page describes them and says they are shared on request. The letters are not embedded or published.
 
 **The 2023 letter must never be published.** It addresses her as "he".
 
@@ -57,7 +89,6 @@ Three letters of recommendation and five certificates exist, covering Business D
 - The hero video is the existing 1 min 18 sec intro from the repo (`assets/video/ashwini-intro.mp4`).
 - The old planning files (`PRD.md`, `BUILD-PROMPT.md`, `case/`, `brand-fit/`) are still in the repo root and still reachable on the public repo. Worth making the repo private before this branch ever merges.
 - No em dashes anywhere in the copy.
-- Nothing on the pages is invented beyond the facts she and her earlier site already carry. Figures used: 250+ profiles, 50+ interviews, 25 finalists in four months, 15 person team, 45 to 75+ staff, 67% growth, 9 departments, 25 interviews a week, 15 to 30 onboarded a month, 900+ companionship hours, 40% intern extension, 30 to 40 interns a month, Rs 1.3 lakh, 8+ awards, 2 promotions in 11 months, 9.96/10 and top five of 250+, 95.43% at ISB, 75 respondent study.
 
 ## Preview locally
 
