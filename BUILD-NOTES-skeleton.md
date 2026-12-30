@@ -145,11 +145,18 @@ Masters' Union (PGP HROS, founding VP of the HROS Club, Bachpana), KC College (B
 
 The 75 person study is her KC College final year project, submitted to HSNC University in March 2025 under Dr. Khushnuma Tata, per the PDF itself. It had been sitting in the record with no home.
 
+### The two 1.3 lakh figures, settled 30 December
+
+She confirmed both stay, and they are different numbers. Bachpana, in the Masters' Union block of the education section, generated **Rs 1.28 lakh in revenue**. Younity keeps the resume line: **over Rs 1.3 lakh in direct sales through lead generation and conversion**, written on the Younity job card and on the Younity page, and in the Younity stat row. Neither figure appears anywhere else, and the site never adds them together.
+
+### Photos placed 30 December
+
+Four of the 39 pictures from her Telegram batches: drums (`beyond-drums.jpg`), the two shot put golds with the HSNC certificate (`beyond-shotput-medals.jpg`), the Meta Fraternity team (`beyond-fraternity-football.jpg`), and the Think School wall sign (`think-school-sign.jpg`), used on the job card and on the Think School page. Everything with a client, a senior citizen or a family member stays off.
+
 ### Held
 
-- **The 1.3 lakh figure is off the site.** It was on the Younity page, sourced to her resume. She has now said it belongs to Bachpana. Until she says which, it stays off both. Nothing else changed on that page.
-- **Bachpana** is described as a dropshipping venture run alongside coursework, with no figure and no detail, because nothing in the record says what it sold or what she did. One line from her and it can be written properly.
-- Fraternity sport, theatre, drums, shot put medal and netball photos are placeholders. Only four usable pictures exist: Bharatanatyam, the 5K, the Onam mic and the Goodfellow of the Month poster. Client and senior citizen photos stay off.
+- **Bachpana** is described as a dropshipping venture run alongside coursework. Nothing in the record says what it sold or what she did day to day. One line from her and it can be written properly.
+- Theatre and netball photos are still placeholders, along with the three Selected work slots, the Goodfellows and Younity cards, and the Goodfellows and Younity page photos. Nothing she sent shows theatre, netball or either company's office.
 - Extra problems: the card and case page structure takes a fourth or fifth entry, nothing invented for them.
 - The contingent leader line sits under KC College per her message, though the resume lists that role under "BMS Department, Shree L.R. Tiwari Degree College". Worth one check with her.
 
