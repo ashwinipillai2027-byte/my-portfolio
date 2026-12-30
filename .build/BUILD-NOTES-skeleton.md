@@ -170,9 +170,8 @@ These files were removed from `assets/` and are not referenced by any page. They
 history and a copy is held outside the repo. Her standing rule: no client, senior or family faces on
 anything that could go public.
 
-- `goodfellows-01.jpg` to `goodfellows-07.jpg` - Ashwini with elderly companionship clients at
-  Goodfellows. Were left over from a companionship strip that was dropped. Never put these on a
-  deployable page.
+- `goodfellows-01.jpg` to `goodfellows-07.jpg` - restored on 30 December once she confirmed the
+  companions are fine to appear. They are on the Goodfellows page only.
 - `beyond-at-home.jpg`, `beyond-festival.jpg` - family and home photos.
 - `candid-3-stage.jpg` - unused stage shot, superseded by `beyond-theatre.jpg`.
 
@@ -273,20 +272,18 @@ Goodfellow of the Month item, NXT, and the interview-free highlights strips.
   contingent and Best Department of the Year currently sit under KC College. Carpe Diem is Shree
   L.R. Tiwari's fest, so they may belong to the first year. Left where they are until she answers.
 
-## Goodfellows photo slots, held 30 December
+## Goodfellows photos, cleared and placed 30 December
 
-She wants her photos with the senior companions on the Goodfellows page. Only a screenshot of her
-gallery grid has arrived, not the files, so there is nothing to place. The two placeholder slots stay
-exactly where they are, because she intends to fill them.
+She confirmed the senior companions are fine to appear on the page, so the hold is off and the seven
+companionship photos are back: `goodfellows-01.jpg` to `goodfellows-07.jpg`, restored from `0902f7d^`
+(the commit before they were taken out) and placed in the Photos section of the Goodfellows page,
+four across on a desktop and two on a phone, with the Goodfellow of the Month poster as the eighth.
 
-Blocked on one answer: the people in those photos are identifiable clients of the organisation, and
-she held them back from the site earlier for that reason. No client photo goes up until main confirms
-whether the clients are fine with being on a public page, or whether only the ones where nobody is
-identifiable are used.
+Her gallery screenshot showed two more pictures that are not in that set: a group photo of about
+seven people, her in the front in red, under a green and yellow floral backdrop, and a group selfie
+at a dining table with a senior companion in yellow holding a snowman decoration. Neither is in the
+repo. Asked for the originals.
 
-## Interviews per week, resolved 30 December
-
-7 to 15 a week is her average; the higher figures were peak weeks, and both are true. The Goodfellows
-page carries one sentence in the talent acquisition piece: "Ran 7 to 15 interviews a week on average,
-and up to 40 to 50 in peak hiring weeks." Keep both halves. Never split it into a single headline
-number, and never move it into a stat tile.
+The rule that still stands: no client, senior or family face goes on any page without her say so.
+These are cleared for the Goodfellows page only. Do not reuse them anywhere else, and do not add the
+Goodfellows photos that are still held back for any other reason.

@@ -2667,3 +2667,18 @@ section[id],
   border: 1px solid #262626;
   border-radius: 8px;
 }
+
+/* the Goodfellows companionship photos are portrait; keep them whole */
+.photo-grid--portrait {
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+}
+
+.photo-grid--portrait .photo-slot {
+  aspect-ratio: 4 / 5;
+}
+
+@media (max-width: 760px) {
+  .photo-grid--portrait {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
