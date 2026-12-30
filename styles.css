@@ -2119,6 +2119,12 @@ section[id],
   background: #101010;
 }
 
+@media (max-width: 619px) {
+  .edu-photos--three {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+
 /* leadership */
 
 .lead-grid {
