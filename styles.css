@@ -2653,3 +2653,17 @@ section[id],
 .closing-line p:last-child {
   color: var(--muted);
 }
+
+/* an institution with no logo file: initials in the same box */
+.edu-logo--text {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: var(--font-display);
+  font-size: 20px;
+  letter-spacing: 0.08em;
+  color: #d8d8d8;
+  background: #191919;
+  border: 1px solid #262626;
+  border-radius: 8px;
+}

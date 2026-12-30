@@ -258,3 +258,17 @@ Kept, although her copy does not repeat them, because they are her own resume or
 the 75 person study, the TOC-H school row, the certifications, the Masters' Union manifesto and
 HROS stage lines, Bachpana in the Masters' Union row, the podcast line under KC College, the
 Goodfellow of the Month item, NXT, and the interview-free highlights strips.
+
+## Holds resolved and changed, 30 December (second round)
+
+- Bachpana revenue is Rs 1.28 lakh and it is back on the page, for the dropshipping venture in
+  children's and adult toys. The figure only: no month, no period, no cost or profit implied.
+- Younity direct sales is 1.3 lakh for the whole tenure. One cumulative number. Do not add the
+  13,000, the weekly 15,000 or the average order value anywhere, not even as alternates in comments.
+- Education is two institutions. Shree L.R. Tiwari Degree College, Mumbai, 2022 to 2023, first year
+  of the BMS. KC College HSNC University, Mumbai, 2023 to 2025, the degree, 9.96 CGPA and top five
+  of 250+. There is no logo file for Tiwari, so the row uses an SLRT monogram in the logo box.
+- Still held: no interviews-per-week figure anywhere until she settles 7 to 15 against 25.
+- Pending her answer: the Class Representative and Assistant Contingent Leader role, the 40-member
+  contingent and Best Department of the Year currently sit under KC College. Carpe Diem is Shree
+  L.R. Tiwari's fest, so they may belong to the first year. Left where they are until she answers.
