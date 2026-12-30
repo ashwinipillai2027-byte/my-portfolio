@@ -3066,45 +3066,43 @@ html.hero-contain .hero-sound {
   margin: 0 0 14px;
 }
 
-/* the row is built from the bucket's own count, so every bucket fills the width */
+/* the row is built from the bucket's own count, so every bucket fills the width:
+   one band per bucket, tiles sized by the photograph's own shape, a single fixed
+   height so the band never crops a face or a pose into a slice */
 .beyond-grid {
-  display: grid;
+  display: flex;
   gap: 14px;
   align-items: stretch;
+  height: 420px;
 }
 
-.beyond-grid[data-count="2"] { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-.beyond-grid[data-count="3"] { grid-template-columns: repeat(3, minmax(0, 1fr)); }
-.beyond-grid[data-count="4"] { grid-template-columns: repeat(4, minmax(0, 1fr)); }
-.beyond-grid[data-count="5"] { grid-template-columns: repeat(5, minmax(0, 1fr)); }
-
-.beyond-grid[data-count="1"] { grid-template-columns: minmax(0, 1fr); }
-
 .beyond-grid .beyond-shot {
+  flex: var(--a, 1) 1 0;
+  min-width: 0;
   margin: 0;
-  width: 100%;
-  aspect-ratio: 4 / 5;
+  height: 100%;
+  aspect-ratio: auto;
 }
 
 .beyond-grid .beyond-shot-open,
 .beyond-grid .beyond-shot img {
   height: 100%;
+  width: 100%;
 }
 
 .beyond-grid .beyond-shot img {
   object-fit: cover;
-  object-position: 50% 38%;
 }
 
-/* a bucket with one picture: a full width still, held whole rather than cropped to a slice */
+/* a bucket with one picture: the still is held at its own shape, centred in the band */
+.beyond-grid[data-count="1"] {
+  height: 520px;
+  justify-content: center;
+}
+
 .beyond-grid[data-count="1"] .beyond-shot {
-  aspect-ratio: auto;
-  height: clamp(300px, 33vw, 460px);
-}
-
-.beyond-grid[data-count="1"] .beyond-shot img {
-  object-fit: contain;
-  background: #0d0d0d;
+  flex: 0 0 auto;
+  width: calc(520px * var(--a, 0.75));
 }
 
 @media (max-width: 899px) {
@@ -3113,17 +3111,28 @@ html.hero-contain .hero-sound {
   }
 
   .beyond-grid {
-    gap: 10px;
+    gap: 8px;
+    height: 200px;
   }
 
-  .beyond-grid[data-count="3"],
-  .beyond-grid[data-count="4"],
-  .beyond-grid[data-count="5"] {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
+  .beyond-grid[data-count="1"] {
+    height: 380px;
   }
 
   .beyond-grid[data-count="1"] .beyond-shot {
-    height: clamp(260px, 62vw, 380px);
+    width: calc(380px * var(--a, 0.75));
+  }
+
+  .beyond-grid[data-count="4"],
+  .beyond-grid[data-count="5"] {
+    flex-wrap: wrap;
+    height: auto;
+  }
+
+  .beyond-grid[data-count="4"] .beyond-shot,
+  .beyond-grid[data-count="5"] .beyond-shot {
+    flex: 1 1 42%;
+    height: 150px;
   }
 }
 
