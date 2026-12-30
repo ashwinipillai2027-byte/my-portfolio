@@ -35,10 +35,10 @@
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
-      href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@400;500;600;700;800&display=swap"
+      href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=DM+Sans:wght@400;500;600;700&display=swap"
       rel="stylesheet"
     />
-    <link rel="stylesheet" href="styles.css?v=20261230-align" />
+    <link rel="stylesheet" href="styles.css?v=20261230-craft" />
   </head>
   <body>
     <!-- SCREEN 1: PROFILE GATE ("WHO'S WATCHING?") - 3 CHOICES PER D1 -->
@@ -198,14 +198,11 @@
     <section class="quick-cv" aria-label="60-second executive resume">
       <div style="display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 12px">
         <div>
-          <span style="color: var(--nf-amber); font-weight: 800; font-size: 12px; letter-spacing: 0.14em">
-            60-SECOND QUICK CV
-          </span>
-          <h1 style="font-size: 2.6rem; margin: 4px 0 0; font-family: var(--font-display)">
+          <h1 style="font-size: 2.6rem; margin: 0; font-family: var(--font-display)">
             ASHWINI SHREEDHARAN PILLAI
           </h1>
-          <p style="margin: 4px 0 0; color: var(--nf-muted)">
-            HRBP · People &amp; Culture · People Analytics · Organisation Design (Gurugram &amp; Mumbai, India)
+          <p style="margin: 4px 0 0; color: var(--nf-amber); font-weight: 600; font-size: 13px">
+            60-Second Quick CV · HRBP · People &amp; Culture · People Analytics · Organisation Design (Gurugram &amp; Mumbai, India)
           </p>
         </div>
         <button class="nf-btn nf-btn--warm" id="backToNetflixBtn" type="button">
@@ -215,7 +212,7 @@
 
       <div class="cv-grid">
         <div class="cv-box">
-          <h3 style="margin-top: 0">Numbers I can back</h3>
+          <h2 style="margin-top: 0; font-size: 1.15rem">Numbers I can back</h2>
           <ul style="margin: 0; padding-left: 18px; color: var(--nf-muted); display: grid; gap: 8px">
             <li><strong style="color: #fff">40%</strong> of interns due to leave after their 6-month internship chose to extend (Goodfellows engagement initiative, next year's dashboard)</li>
             <li><strong style="color: #fff">45 to 75+</strong> staff scaled across <strong style="color: #fff">9</strong> departments (Goodfellows, <strong style="color: #fff">67%</strong> growth)</li>
@@ -226,7 +223,7 @@
         </div>
 
         <div class="cv-box">
-          <h3 style="margin-top: 0">Roles &amp; Contact</h3>
+          <h2 style="margin-top: 0; font-size: 1.15rem">Roles &amp; Contact</h2>
           <ul style="margin: 0 0 18px; padding-left: 18px; color: var(--nf-muted); display: grid; gap: 10px; font-size: 14.5px; line-height: 1.5">
             <li><strong style="color: #fff">Think School:</strong> Talent Acquisition Intern (Jan to Apr 2026)</li>
             <li><strong style="color: #fff">Goodfellows India:</strong> HR Executive (Apr to Dec 2025)</li>
@@ -292,12 +289,12 @@
         </div>
 
         <div class="billboard-left">
-          <div class="nf-series-lockup">
-            <span class="nf-series-n">A</span>
-            <span>PEOPLE &amp; CULTURE PORTFOLIO</span>
-          </div>
-
           <h1 class="billboard-title">THE PEOPLE BUILDER</h1>
+
+          <p class="nf-series-lockup">
+            <span class="nf-series-n">A</span>
+            <span>People &amp; Culture Portfolio</span>
+          </p>
 
           <div class="billboard-facts">
             <span class="fact-pill fact-pill--green" id="heroModeBadge">Track: HR</span>
@@ -341,8 +338,8 @@
         <section class="nf-row" id="rowAboutMe" data-row-tab="home hr analytics culture">
           <div class="row-header">
             <div>
-              <span class="row-kicker">In My Words</span>
               <h2 class="row-title">About Me</h2>
+              <span class="row-lead">In My Words</span>
             </div>
             <span class="row-sub">People, systems, and evidence-based decision-making</span>
           </div>
@@ -387,8 +384,8 @@
         <section class="nf-row" id="rowWorkExp" data-row-tab="home hr analytics">
           <div class="row-header">
             <div>
-              <span class="row-kicker">Roles · Latest First</span>
               <h2 class="row-title">Work Experience</h2>
+              <span class="row-lead">Roles, latest first</span>
             </div>
             <span class="row-sub">Each card opens only that organisation's role, work, numbers, and proof</span>
           </div>
@@ -554,8 +551,8 @@
           <section class="nf-row" id="rowTop5" data-row-tab="home hr analytics">
             <div class="row-header">
               <div>
-                <span class="row-kicker">HR Releases</span>
                 <h2 class="row-title">Top 5 HR Releases</h2>
+                <span class="row-lead">HR Releases</span>
               </div>
               <span class="row-sub">Select any release to open its owning case card</span>
             </div>
@@ -651,8 +648,8 @@
           <section class="nf-row" id="rowAnalytics" data-row-tab="home analytics">
             <div class="row-header">
               <div>
-                <span class="row-kicker">HR Releases · People Analytics</span>
                 <h2 class="row-title">People Analytics &amp; Research</h2>
+                <span class="row-lead">HR Releases · People Analytics</span>
               </div>
               <span class="row-sub">3 recruitment dashboards, intern engagement tracking, and regression research</span>
             </div>
@@ -683,7 +680,7 @@
                     <div class="card-left-btns">
                       <button class="nf-circle nf-circle--play" type="button" data-open-modal="goodfellows-funnel" aria-label="Open funnel details">▶</button>
                       <button class="nf-circle" type="button" data-list-toggle="goodfellows-funnel" aria-label="Add to shortlist">+</button>
-                      <button class="nf-circle" type="button" data-like-toggle="goodfellows-funnel" aria-label="Like">👍</button>
+                      <button class="nf-circle" type="button" data-like-toggle="goodfellows-funnel" aria-label="Like"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 10v12"/><path d="M15 5.88 14 10h5.83a2 2 0 0 1 1.92 2.56l-2.33 8A2 2 0 0 1 17.5 22H4a2 2 0 0 1-2-2v-8a2 2 0 0 1 2-2h2.76a2 2 0 0 0 1.79-1.11L12 2a3.13 3.13 0 0 1 3 3.88Z"/></svg></button>
                     </div>
                     <span class="hover-tags">3 Dashboards</span>
                   </div>
@@ -716,7 +713,7 @@
                     <div class="card-left-btns">
                       <button class="nf-circle nf-circle--play" type="button" data-open-modal="goodfellows-retention" aria-label="Open engagement initiative">▶</button>
                       <button class="nf-circle" type="button" data-list-toggle="goodfellows-retention" aria-label="Add to shortlist">+</button>
-                      <button class="nf-circle" type="button" data-like-toggle="goodfellows-retention" aria-label="Like">👍</button>
+                      <button class="nf-circle" type="button" data-like-toggle="goodfellows-retention" aria-label="Like"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 10v12"/><path d="M15 5.88 14 10h5.83a2 2 0 0 1 1.92 2.56l-2.33 8A2 2 0 0 1 17.5 22H4a2 2 0 0 1-2-2v-8a2 2 0 0 1 2-2h2.76a2 2 0 0 0 1.79-1.11L12 2a3.13 3.13 0 0 1 3 3.88Z"/></svg></button>
                     </div>
                     <span class="hover-tags">40% Extended</span>
                   </div>
@@ -756,7 +753,7 @@
                     <div class="card-left-btns">
                       <button class="nf-circle nf-circle--play" type="button" data-open-modal="motivation-study" aria-label="Open study details">▶</button>
                       <button class="nf-circle" type="button" data-list-toggle="motivation-study" aria-label="Add to shortlist">+</button>
-                      <button class="nf-circle" type="button" data-like-toggle="motivation-study" aria-label="Like">👍</button>
+                      <button class="nf-circle" type="button" data-like-toggle="motivation-study" aria-label="Like"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 10v12"/><path d="M15 5.88 14 10h5.83a2 2 0 0 1 1.92 2.56l-2.33 8A2 2 0 0 1 17.5 22H4a2 2 0 0 1-2-2v-8a2 2 0 0 1 2-2h2.76a2 2 0 0 0 1.79-1.11L12 2a3.13 3.13 0 0 1 3 3.88Z"/></svg></button>
                     </div>
                     <span class="hover-tags">N = 75 Study</span>
                   </div>
@@ -769,8 +766,8 @@
           <section class="nf-row" id="rowOrgStructuring" data-row-tab="home hr">
             <div class="row-header">
               <div>
-                <span class="row-kicker">Org Structuring &amp; Building · Org Design · HR Onboarding · People Systems</span>
                 <h2 class="row-title">Org Design, HRBP &amp; Onboarding</h2>
+                <span class="row-lead">Org Structuring &amp; Building · Org Design · HR Onboarding · People Systems</span>
               </div>
               <span class="row-sub">Reporting structures, merged Goodfellows systems, and cohort onboarding</span>
             </div>
@@ -875,8 +872,8 @@
           <section class="nf-row" id="rowEducation" data-row-tab="home hr">
             <div class="row-header">
               <div>
-                <span class="row-kicker">Academic Track &amp; Certifications</span>
                 <h2 class="row-title">Education</h2>
+                <span class="row-lead">Academic Track &amp; Certifications</span>
               </div>
               <span class="row-sub">Each institution opens only its own credentials, roles, and scores</span>
             </div>
@@ -967,8 +964,8 @@
           <section class="nf-row" id="rowProblems" data-row-tab="home hr analytics">
             <div class="row-header">
               <div>
-                <span class="row-kicker">Diagnostics · Pointers</span>
                 <h2 class="row-title">Problems Solved</h2>
+                <span class="row-lead">Diagnostics · Pointers</span>
               </div>
               <span class="row-sub">One-line problem pointers; click any card to open the full case</span>
             </div>
@@ -1024,8 +1021,8 @@
           <section class="nf-row" id="rowInitiatives" data-row-tab="home hr">
             <div class="row-header">
               <div>
-                <span class="row-kicker">Ownership · Pointers</span>
                 <h2 class="row-title">Initiatives</h2>
+                <span class="row-lead">Ownership · Pointers</span>
               </div>
               <span class="row-sub">Programmes started across employee relations, handbooks, and campus leadership</span>
             </div>
@@ -1081,8 +1078,8 @@
           <section class="nf-row" id="rowProjects" data-row-tab="home hr analytics">
             <div class="row-header">
               <div>
-                <span class="row-kicker">Deliverables Index</span>
                 <h2 class="row-title">Projects</h2>
+                <span class="row-lead">Deliverables Index</span>
               </div>
               <span class="row-sub">Direct index into core HR deliverables across research, analytics, and org design</span>
             </div>
@@ -1138,8 +1135,8 @@
           <section class="nf-row" id="rowHowIWork" data-row-tab="home hr">
             <div class="row-header">
               <div>
-                <span class="row-kicker">Operating Approach</span>
                 <h2 class="row-title">How I Work</h2>
+                <span class="row-lead">Operating Approach</span>
               </div>
               <span class="row-sub">Listen first, isolate the real root leak, ship lightweight systems, track outcomes</span>
             </div>
@@ -1191,8 +1188,8 @@
           <section class="nf-row" id="rowThingsBuilt" data-row-tab="home beyond">
             <div class="row-header">
               <div>
-                <span class="row-kicker">Side Builds</span>
                 <h2 class="row-title">Things I've Built</h2>
+                <span class="row-lead">Side Builds</span>
               </div>
               <span class="row-sub">NXT, LocalLens India, Piece by Piece, and HROS for Better</span>
             </div>
@@ -1306,8 +1303,8 @@
           <section class="nf-row" id="culture-row" data-row-tab="home culture hr">
             <div class="row-header">
               <div>
-                <span class="row-kicker">Values &amp; Handbook Notes</span>
                 <h2 class="row-title">How I Think About Culture (In My Own Words)</h2>
+                <span class="row-lead">Values &amp; Handbook Notes</span>
               </div>
               <span class="row-sub">Five principles written from my own work, built to pair with teams like Duolingo</span>
             </div>
@@ -1457,20 +1454,11 @@
                 </div>
               </div>
 
-              <div
-                style="
-                  margin-top: 16px;
-                  padding: 16px;
-                  background: #1a1412;
-                  border: 1px solid var(--nf-border);
-                  border-radius: 6px;
-                "
-                aria-live="polite"
-              >
-                <div style="font-size: 11px; color: var(--nf-amber); font-weight: 800; letter-spacing: 0.1em; margin-bottom: 6px">
-                  NOW PLAYING ANSWER
+              <div class="qa-answer-panel" aria-live="polite">
+                <div style="font-size: 12px; color: var(--nf-amber); font-weight: 700; margin-bottom: 6px">
+                  Now playing answer
                 </div>
-                <p id="qaActiveAns" style="margin: 0; color: #fff9f2; font-size: 14px">
+                <p id="qaActiveAns" class="qa-answer-text">
                   The work found me before the title did. At Think School I helped set up core HR
                   systems and reporting lines for a 15-member startup. At Goodfellows I built 3
                   recruitment dashboards and authored the employee handbook, KPI frameworks, and SOPs
@@ -1484,8 +1472,8 @@
           <section class="nf-row" id="rowBeyondWork" data-row-tab="home beyond">
             <div class="row-header">
               <div>
-                <span class="row-kicker">Life Outside Work</span>
                 <h2 class="row-title">Beyond Work · Speaking, Sports &amp; Kala</h2>
+                <span class="row-lead">Life Outside Work</span>
               </div>
               <span class="row-sub">Public speaking, Wesness 5K &amp; athletics, and Kala (dance and acting)</span>
             </div>
@@ -1566,16 +1554,15 @@
           <section class="nf-row" id="rowConnect" data-row-tab="home hr culture beyond">
             <div class="row-header">
               <div>
-                <span class="row-kicker">Direct Contact</span>
                 <h2 class="row-title">Let's Connect</h2>
+                <span class="row-lead">Direct Contact</span>
               </div>
               <span class="row-sub">Email, phone, HR Resume (Dec 8), and LinkedIn</span>
             </div>
 
             <div class="grid-3">
               <div class="cv-box">
-                <span class="row-kicker">Direct Reach</span>
-                <h3 style="margin: 2px 0 8px">Email &amp; Phone</h3>
+                <h3 style="margin: 0 0 8px">Direct Reach · Email &amp; Phone</h3>
                 <p style="margin: 0 0 6px; font-size: 13.5px; color: var(--nf-text)">
                   ashwini.pillai2027@mastersunion.org
                 </p>
@@ -1593,8 +1580,7 @@
               </div>
 
               <div class="cv-box">
-                <span class="row-kicker">Resume</span>
-                <h3 style="margin: 2px 0 8px">HR Resume &amp; Quick Scan</h3>
+                <h3 style="margin: 0 0 8px">Resume · HR Resume &amp; Quick Scan</h3>
                 <p style="margin: 0; font-size: 13px; color: var(--nf-muted)">
                   Updated HR Resume (Dec 8, hosted on this site) or one-page 60-Second CV view.
                 </p>
@@ -1615,8 +1601,7 @@
               </div>
 
               <div class="cv-box">
-                <span class="row-kicker">Profile &amp; Reel</span>
-                <h3 style="margin: 2px 0 8px">LinkedIn &amp; Video Reel</h3>
+                <h3 style="margin: 0 0 8px">Profile &amp; Reel · LinkedIn &amp; Video Reel</h3>
                 <p style="margin: 0; font-size: 13px; color: var(--nf-muted)">
                   Connect on LinkedIn or watch the 4-part story reel across my roles and research.
                 </p>
@@ -1683,7 +1668,7 @@
           <button class="nf-modal-close" id="closeInfoBtn" type="button" aria-label="Close">×</button>
           <img
             id="mImg"
-            src=""
+            src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7"
             alt=""
             style="display: none; position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; opacity: 0.35"
           />
@@ -1795,6 +1780,6 @@
 
     <div class="nf-toast" id="nfToast" role="status" aria-live="polite">Saved</div>
 
-    <script src="app.js?v=20261230-align"></script>
+    <script src="app.js?v=20261230-craft"></script>
   </body>
 </html>

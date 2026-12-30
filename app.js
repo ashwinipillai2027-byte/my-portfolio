@@ -871,6 +871,7 @@
       mImg.alt = s.title;
       mImg.style.display = "block";
     } else if (mImg) {
+      mImg.src = "data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7";
       mImg.style.display = "none";
     }
 
