@@ -3118,3 +3118,18 @@ html.motion .beyond-shot:hover img {
     transition: none !important;
   }
 }
+
+/* the philosophy panel carries its own measure, so the two columns end together */
+#how .panel--prose p {
+  font-size: 14px;
+  line-height: 1.72;
+  margin-bottom: 14px;
+}
+
+@media (max-width: 1024px) {
+  #how .panel--prose p {
+    font-size: 13.5px;
+    line-height: 1.62;
+    margin-bottom: 10px;
+  }
+}
