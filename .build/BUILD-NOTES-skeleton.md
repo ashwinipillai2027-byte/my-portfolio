@@ -212,3 +212,49 @@ her paragraph.
 
 Below 900px the four columns dissolve into a two-up ragged flow, so a tablet does not end up with
 four thin strips of photos.
+
+## Copy pass, 30 December: her own copy and her evidence rule
+
+Every section's copy is now hers, taken from the five messages she sent on 30 December. Her
+sentences are used verbatim. Do not tighten, smooth or add to them, and do not write new copy in
+her voice. If a line needs to change, it comes from her.
+
+The rule that governs every claim on the site, in her words: only claims she can defend as direct
+ownership go on the page. Not shared ownership, not supporting contribution, not exposure, not
+intended outcomes. Where the evidence supports only "contributed to" or "was exposed to", the claim
+comes off the page rather than being softened. Never present an intended outcome as an achieved
+result.
+
+Cut for lack of ownership-level evidence:
+
+- The Shantanu Naidu testimonial. No source anywhere. Removed from the landing page and the
+  Goodfellows page.
+- The 25 interviews a week figure. Sources conflict across 7 to 15, 20 to 30, 40 to 50 and 25, so
+  no interview-per-week figure appears anywhere.
+- The 40% intern extension figure. Her copy describes the change qualitatively instead.
+- The Rs 1.28 lakh Bachpana revenue. Two figures are in play (about 1 lakh in one month, 1.28 lakh)
+  so no revenue figure appears; Bachpana is described as a venture she ran, in children's and adult
+  toys.
+- LinkedIn hiring ads and employer branding. Not in her evidence document.
+- MoUs and agreements of service. Not in her evidence document.
+- Turnover tracking systems. Not in her evidence document.
+- "Headed employee relations for the intern group". Not in her evidence document.
+- The Secretary of Outreach, IIT Bombay National Entrepreneurship Challenge line. The IIT role was
+  never confirmed.
+- The exact Younity sub-role dates (5 to 19 July 2023, 3 August to 24 October 2023, 25 October 2023
+  to 21 June 2024). Not confirmed. The three roles and the July 2023 to June 2024 span stay.
+- The Founder's Office title at Think School. Her copy says Talent Acquisition Intern.
+- The skills lists in the philosophy section. Her recommendation: a recruiter should understand what
+  you did, why it mattered and what changed without reading a long list of skills.
+
+Changed to match her evidence: Goodfellows is two stints (HR Intern June 2024 to March 2025, HR
+Executive April 2025 to December 2025). The Burnout Inventory is described as work she contributed
+to, never as a designed instrument and never with measured outcomes. Think School organisational
+work is "supported". The three selected-work pieces on the landing page and in the case modals are
+hers: evaluating beyond qualifications, recognising burnout, and bringing structure to an ad-hoc
+hiring process.
+
+Kept, although her copy does not repeat them, because they are her own resume or confirmed record:
+the 75 person study, the TOC-H school row, the certifications, the Masters' Union manifesto and
+HROS stage lines, Bachpana in the Masters' Union row, the podcast line under KC College, the
+Goodfellow of the Month item, NXT, and the interview-free highlights strips.

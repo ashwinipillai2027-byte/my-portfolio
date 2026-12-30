@@ -2584,3 +2584,72 @@ section[id],
   display: block;
   border-radius: 8px;
 }
+
+/* 30 December copy pass: her prose blocks, philosophy panels, closing line */
+
+.about-body p {
+  max-width: 82ch;
+}
+
+.about-body p + p {
+  margin-top: 12px;
+}
+
+#how .panel p {
+  font-size: 13.5px;
+  line-height: 1.62;
+  color: var(--muted);
+  margin-bottom: 10px;
+}
+
+#how .panel p:last-child {
+  margin-bottom: 0;
+}
+
+#how .panel .block-list {
+  margin: 4px 0 12px;
+}
+
+.connect-forward {
+  background: var(--surface);
+  border: 1px solid #232323;
+  border-radius: 10px;
+  padding: 20px 22px;
+  margin-bottom: 14px;
+}
+
+.connect-forward h3 {
+  font-size: 12px;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--amber);
+  margin-bottom: 12px;
+}
+
+.connect-forward p {
+  font-size: 13.5px;
+  line-height: 1.62;
+  color: var(--muted);
+  margin-bottom: 10px;
+  max-width: 88ch;
+}
+
+.connect-forward p:last-child {
+  margin-bottom: 0;
+}
+
+.closing-line {
+  margin-top: 22px;
+  max-width: 78ch;
+}
+
+.closing-line p {
+  font-size: 15px;
+  line-height: 1.6;
+  color: #ececec;
+  margin-bottom: 8px;
+}
+
+.closing-line p:last-child {
+  color: var(--muted);
+}

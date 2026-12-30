@@ -1,54 +1,56 @@
-/* Case study content, shared by the landing page modal and the case pages. */
+/* Case study content, shared by the landing page modal and the case pages.
+   Copy is hers (30 December), verbatim. Only direct-ownership claims; no interview-per-week
+   figure, no extension percentage, no revenue figure. */
 window.CASES = {
-    funnel: {
-      org: "Goodfellows India, 2025",
-      title: "Hiring with no stage visibility",
-      meta: "People analytics, talent acquisition",
+    assessment: {
+      org: "Goodfellows India",
+      title: "Evaluating beyond qualifications",
+      meta: "Talent acquisition, assessment",
       situation:
-        "Hiring at Goodfellows generated information at every step, but nobody could say where candidates were being lost or why. Interview notes lived in different places, and decisions rested on memory.",
+        "The objective was to better evaluate qualities such as empathy, honesty and interpersonal suitability, which were particularly important given the nature of the organisation's work.",
       did:
-        "Mapped the hiring funnel from application to offer, tracked conversion by stage, and weighted every rejection reason. Built three recruitment dashboards, the first in my second week, and kept them current through 25 interviews a week while the team grew.",
+        "I worked with the Psychology department to research and develop behavioural and soft-skill assessment approaches for recruitment.",
       result:
-        "Hiring decisions moved from memory to a stage view leadership could read. Over the same period the team grew 67% across nine departments, from 45 to 75+ people, with 15 to 30 people onboarded a month.",
+        "Following the intervention, reporting managers observed improvements in the quality of Goodfellows, while the previously increasing trend of early-stage candidate drop-offs stabilised. Business relevance: better alignment between role requirements, candidate attributes and selection decisions.",
       role:
-        "HR Executive at Goodfellows India, owner of the funnel tracking and the dashboards, working with the Head of HR and the hiring managers.",
+        "HR Intern, then HR Executive at Goodfellows India, working with the Psychology department.",
       links: [
         { label: "Goodfellows page", href: "company-goodfellows.html" },
         { label: "Goodfellows website", href: "https://www.thegoodfellows.in/" }
       ]
     },
-    retention: {
-      org: "Goodfellows India, 2025",
-      title: "Interns leaving at six months",
-      meta: "Employee relations, retention",
+    wellbeing: {
+      org: "Goodfellows India",
+      title: "Recognising burnout as an organisational concern",
+      meta: "Employee wellbeing, retention",
       situation:
-        "Every internship had a fixed six month end. Most interns left when it ran out, and the reasons were assumed rather than known.",
+        "Recurring reports of exhaustion and burnout during exit interviews prompted us to look more closely at employee wellbeing.",
       did:
-        "With the Head of HR, started an intern reflection journal so people could write their journey down, and ran regular one on ones to find the real pain points. Headed employee relations for the intern group and fixed what came back.",
+        "I contributed to initiatives including the Goodfellows Burnout Inventory, designed to help identify and address burnout risks. Alongside this, we introduced practices to encourage employee development, goal-setting and accountability.",
       result:
-        "In the next year's dashboard, 40% of the interns who were due to leave had extended. That is what the 40% tenure figure on my resume means.",
+        "We subsequently observed positive qualitative changes, including fewer recurring reports of exhaustion during monthly check-ins and more employees choosing to extend their internships or continue with the organisation. Business relevance: supporting employee sustainability, workforce continuity and retention.",
       role:
-        "HR Executive at Goodfellows India, working alongside the Head of HR, with employee relations for the intern group.",
+        "HR Intern, then HR Executive at Goodfellows India, contributing to employee wellbeing initiatives.",
       links: [
         { label: "Goodfellows page", href: "company-goodfellows.html" },
         { label: "The 75 person study", href: "Ashwini_Pillai_75_Respondent_Study.pdf" }
       ]
     },
-    org: {
-      org: "Think School, 2026",
-      title: "Fifteen people, no structure",
-      meta: "Organisation design, hiring",
+    scorecards: {
+      org: "Think School",
+      title: "Bringing structure to an ad-hoc hiring process",
+      meta: "Talent acquisition, hiring process",
       situation:
-        "In a fast moving fifteen person startup, roles evolved weekly across product, marketing, and operations. Ownership blurred, and hiring was ad hoc.",
+        "When I joined, hiring was largely driven by immediate requirements, with limited standardisation in how role expectations were documented and candidates evaluated.",
       did:
-        "Designed reporting structures and competency frameworks with the founders, built the core HR systems a fifteen person startup did not have, and rebuilt hiring around skill based tests with structured reviews. Also worked with the founders on workforce planning and team design.",
+        "I independently engaged with department heads and relevant stakeholders to understand the competencies required across different roles. I translated these discussions into role-specific skill scorecards, creating a more structured reference for candidate evaluation.",
       result:
-        "250+ profiles screened across six or more business functions, 50+ interviews, and 25 finalists shortlisted in four months. Reporting lines the team could point to, and a hiring process that could be repeated.",
+        "This made it easier to respond to vacancies as they arose, improved consistency in shortlisting and reduced the time taken to move candidates from the available talent pool towards the final round with the CMO.",
       role:
-        "Founder's Office and Talent Acquisition Intern at Think School, working directly with the founders.",
+        "Talent Acquisition Intern at Think School, reporting into product leadership and the CMO.",
       links: [
         { label: "Think School page", href: "company-think-school.html" },
         { label: "Think School website", href: "https://thethinkschool.com/" }
       ]
     }
-  };;
+  };

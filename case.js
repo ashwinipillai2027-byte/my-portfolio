@@ -2,7 +2,7 @@
 (function () {
   var CASES = window.CASES || {};
   var params = new URLSearchParams(window.location.search);
-  var key = params.get("p") || "funnel";
+  var key = params.get("p") || "assessment";
   var data = CASES[key];
   if (!data) {
     key = Object.keys(CASES)[0];
@@ -33,7 +33,7 @@
   });
 
   // Point the "next case" list at the two other cases, in a fixed rotation.
-  var order = ["funnel", "retention", "org"];
+  var order = ["assessment", "wellbeing", "scorecards"];
   var others = order.filter(function (k) {
     return k !== key && CASES[k];
   });
