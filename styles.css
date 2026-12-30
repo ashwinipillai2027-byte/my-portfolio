@@ -2279,65 +2279,6 @@ section[id],
   }
 }
 
-/* hover: the photo lifts, its neighbours give it room, the tilt follows the cursor.
-   app.js writes the pointer position into --px, --py, --rx and --ry. */
-@media (hover: hover) and (pointer: fine) and (prefers-reduced-motion: no-preference) {
-  .beyond-flow:hover .beyond-shot {
-    filter: brightness(0.86);
-  }
-
-  .beyond-shot:hover,
-  .beyond-shot:focus-within {
-    z-index: 4;
-    filter: brightness(1.02);
-    transform: translate3d(var(--px, 0px), calc(var(--py, 0px) - 10px), 0) scale(1.035)
-      rotateX(var(--rx, 0deg)) rotateY(var(--ry, 0deg));
-  }
-
-  .beyond-shot:hover + .beyond-shot,
-  .beyond-shot:focus-within + .beyond-shot {
-    transform: translate3d(0, 12px, 0);
-  }
-
-  .beyond-shot:has(+ .beyond-shot:hover),
-  .beyond-shot:has(+ .beyond-shot:focus-within) {
-    transform: translate3d(0, -8px, 0);
-  }
-}
-
-/* no cursor on a phone, so the spread breathes instead: slow enough to read as weight */
-@media (hover: none) and (prefers-reduced-motion: no-preference) {
-  .beyond-shot {
-    animation: beyond-drift 24s ease-in-out infinite alternate;
-    animation-delay: calc(var(--i, 0) * -2.7s);
-  }
-}
-
-@keyframes beyond-drift {
-  from {
-    transform: translate3d(0, 0, 0);
-  }
-  to {
-    transform: translate3d(0, -6px, 0);
-  }
-}
-
-/* reduced motion: the same spread, nothing moves */
-@media (prefers-reduced-motion: reduce) {
-  .beyond-shot,
-  .beyond-shot:hover,
-  .beyond-shot:focus-within,
-  .beyond-shot:hover + .beyond-shot,
-  .beyond-shot:focus-within + .beyond-shot,
-  .beyond-shot:has(+ .beyond-shot:hover),
-  .beyond-shot:has(+ .beyond-shot:focus-within) {
-    animation: none !important;
-    transition: none !important;
-    transform: none !important;
-    filter: none !important;
-  }
-}
-
 /* one photo, larger */
 .shot-box {
   position: relative;
@@ -3097,4 +3038,83 @@ html.hero-contain .hero-sound {
 .phil-credential .panel-line {
   color: var(--amber);
   letter-spacing: 0.04em;
+}
+
+/* beyond work, bucketed: headings, no captions, every photo at its own shape */
+.beyond-groups {
+  display: flex;
+  flex-direction: column;
+  gap: 26px;
+  margin-top: 24px;
+}
+
+.beyond-group {
+  border-top: 1px solid #232323;
+  padding-top: 16px;
+}
+
+.beyond-label {
+  font-family: var(--font-display);
+  font-size: 15px;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: #fff;
+  margin: 0 0 14px;
+}
+
+.beyond-grid {
+  columns: 3 220px;
+  column-gap: 14px;
+}
+
+.beyond-grid .beyond-shot {
+  break-inside: avoid;
+  margin: 0 0 14px;
+  width: 100%;
+}
+
+@media (max-width: 899px) {
+  .beyond-groups {
+    gap: 20px;
+  }
+
+  .beyond-grid {
+    columns: 2 130px;
+    column-gap: 10px;
+  }
+
+  .beyond-grid .beyond-shot {
+    margin-bottom: 10px;
+  }
+}
+
+/* the same hover language as the cards: lift, and the picture comes forward inside its frame */
+html.motion .beyond-shot {
+  transition: transform var(--dur-3) var(--ease);
+}
+
+html.motion .beyond-shot:hover {
+  transform: translateY(-5px);
+}
+
+html.motion .beyond-shot-open {
+  overflow: hidden;
+}
+
+html.motion .beyond-shot img {
+  transition: transform var(--dur-5) var(--ease);
+}
+
+html.motion .beyond-shot:hover img {
+  transform: scale(1.04);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html.motion .beyond-shot,
+  html.motion .beyond-shot:hover,
+  html.motion .beyond-shot img,
+  html.motion .beyond-shot:hover img {
+    transform: none !important;
+    transition: none !important;
+  }
 }

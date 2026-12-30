@@ -807,63 +807,105 @@
             part of who I am as the work I do.
           </p>
 
-          <!-- The spread. Four columns of different widths, each starting at its own height,
-               so nothing lines up into rows. --cg is a column's share of the width, --co how far
-               it starts below the top, --wm and --om the same two on a phone. No cropping. -->
-          <div class="beyond-flow">
-          <div class="beyond-col" style="--cg: 25; --co: 0px">
-            <figure class="beyond-shot" style="--wm: 56%; --om: 0px">
-              <button class="beyond-shot-open" type="button" aria-haspopup="dialog">
-                <img src="assets/me/beyond-podium.jpg" alt="Ashwini on the podium at the HSNC University athletics meet with her medal" />
-              </button>
-            </figure>
-            <figure class="beyond-shot" style="--wm: 40%; --om: 22px">
-              <button class="beyond-shot-open" type="button" aria-haspopup="dialog">
-                <img src="assets/me/beyond-shotput-medals.jpg" alt="Ashwini holding two gold medals and her HSNC University athletics certificate" />
-              </button>
-            </figure>
-          </div>
-          <div class="beyond-col" style="--cg: 21; --co: 64px">
-            <figure class="beyond-shot" style="--wm: 56%; --om: 0px">
-              <button class="beyond-shot-open" type="button" aria-haspopup="dialog">
-                <img src="assets/me/candid-1-running.jpg" alt="Ashwini at the Wesness 5K finish with her medal" />
-              </button>
-            </figure>
-            <figure class="beyond-shot" style="--wm: 40%; --om: 18px">
-              <button class="beyond-shot-open" type="button" aria-haspopup="dialog">
-                <img src="assets/me/beyond-drums.jpg" alt="Ashwini at the drum kit in the music room" />
-              </button>
-            </figure>
-          </div>
-          <div class="beyond-col" style="--cg: 28; --co: 20px">
-            <figure class="beyond-shot" style="--wm: 56%; --om: 0px">
-              <button class="beyond-shot-open" type="button" aria-haspopup="dialog">
-                <img src="assets/me/candid-2-bharatanatyam.jpg" alt="Ashwini performing Bharatanatyam" />
-              </button>
-            </figure>
-            <figure class="beyond-shot" style="--wm: 40%; --om: 24px">
-              <button class="beyond-shot-open" type="button" aria-haspopup="dialog">
-                <img src="assets/me/beyond-fraternity-football.jpg" alt="The Meta Fraternity team with the fraternity banner on the turf" />
-              </button>
-            </figure>
-          </div>
-          <div class="beyond-col" style="--cg: 19; --co: 96px">
-            <figure class="beyond-shot" style="--wm: 40%; --om: 8px">
-              <button class="beyond-shot-open" type="button" aria-haspopup="dialog">
-                <img src="assets/me/beyond-theatre.jpg" alt="Ashwini on stage at Carpe Diem, the inter-departmental fest, in January 2023" />
-              </button>
-            </figure>
-            <figure class="beyond-shot" style="--wm: 56%; --om: 0px">
-              <button class="beyond-shot-open" type="button" aria-haspopup="dialog">
-                <img src="assets/me/beyond-onam-mic.jpg" alt="Ashwini compering the Onam celebration on stage with a microphone" />
-              </button>
-            </figure>
-            <figure class="beyond-shot" style="--wm: 62%; --om: 0px">
-              <button class="beyond-shot-open" type="button" aria-haspopup="dialog">
-                <img src="assets/me/beyond-mu-classroom.jpg" alt="Ashwini presenting to the cohort in a Masters' Union classroom" />
-              </button>
-            </figure>
-          </div>
+          <!-- Her 30 December reversal: the pictures are grouped into buckets and every one of
+               them is in, with no caption per photo. The buckets are hers (drama, music, public
+               speaking, sport) plus dance, which the pictures justify. Art has no photograph in
+               the set she sent, so there is no empty bucket for it. -->
+          <div class="beyond-groups">
+            <section class="beyond-group">
+              <h3 class="beyond-label">Drama</h3>
+              <div class="beyond-grid">
+                <figure class="beyond-shot">
+                  <button class="beyond-shot-open" type="button" aria-haspopup="dialog">
+                    <img src="assets/me/beyond-theatre.jpg" alt="Ashwini on stage at Carpe Diem, the inter-departmental fest, in January 2023" />
+                  </button>
+                </figure>
+                <figure class="beyond-shot">
+                  <button class="beyond-shot-open" type="button" aria-haspopup="dialog">
+                    <img src="assets/me/beyond-carpediem-stage.jpg" alt="A dance performance on stage at Carpe Diem in January 2023" />
+                  </button>
+                </figure>
+                <figure class="beyond-shot">
+                  <button class="beyond-shot-open" type="button" aria-haspopup="dialog">
+                    <img src="assets/me/beyond-stage-group.jpg" alt="The cast of a stage performance at a college cultural evening" />
+                  </button>
+                </figure>
+              </div>
+            </section>
+
+            <section class="beyond-group">
+              <h3 class="beyond-label">Dance</h3>
+              <div class="beyond-grid">
+                <figure class="beyond-shot">
+                  <button class="beyond-shot-open" type="button" aria-haspopup="dialog">
+                    <img src="assets/me/candid-2-bharatanatyam.jpg" alt="Ashwini performing Bharatanatyam" />
+                  </button>
+                </figure>
+              </div>
+            </section>
+
+            <section class="beyond-group">
+              <h3 class="beyond-label">Music</h3>
+              <div class="beyond-grid">
+                <figure class="beyond-shot">
+                  <button class="beyond-shot-open" type="button" aria-haspopup="dialog">
+                    <img src="assets/me/beyond-drums.jpg" alt="Ashwini at the drum kit in the music room" />
+                  </button>
+                </figure>
+                <figure class="beyond-shot">
+                  <button class="beyond-shot-open" type="button" aria-haspopup="dialog">
+                    <img src="assets/me/beyond-music-session.jpg" alt="Ashwini at a music session with a guitar and a cajón" />
+                  </button>
+                </figure>
+              </div>
+            </section>
+
+            <section class="beyond-group">
+              <h3 class="beyond-label">Public speaking</h3>
+              <div class="beyond-grid">
+                <figure class="beyond-shot">
+                  <button class="beyond-shot-open" type="button" aria-haspopup="dialog">
+                    <img src="assets/me/beyond-onam-mic.jpg" alt="Ashwini compering the Onam celebration on stage with a microphone" />
+                  </button>
+                </figure>
+                <figure class="beyond-shot">
+                  <button class="beyond-shot-open" type="button" aria-haspopup="dialog">
+                    <img src="assets/me/beyond-mu-classroom.jpg" alt="Ashwini presenting to the cohort in a Masters' Union classroom" />
+                  </button>
+                </figure>
+              </div>
+            </section>
+
+            <section class="beyond-group">
+              <h3 class="beyond-label">Sport</h3>
+              <div class="beyond-grid">
+                <figure class="beyond-shot">
+                  <button class="beyond-shot-open" type="button" aria-haspopup="dialog">
+                    <img src="assets/me/beyond-podium.jpg" alt="Ashwini on the podium at the HSNC University athletics meet with her medal" />
+                  </button>
+                </figure>
+                <figure class="beyond-shot">
+                  <button class="beyond-shot-open" type="button" aria-haspopup="dialog">
+                    <img src="assets/me/beyond-shotput-medals.jpg" alt="Ashwini holding two gold medals and her HSNC University athletics certificate" />
+                  </button>
+                </figure>
+                <figure class="beyond-shot">
+                  <button class="beyond-shot-open" type="button" aria-haspopup="dialog">
+                    <img src="assets/me/candid-1-running.jpg" alt="Ashwini at the Wesness 5K finish with her medal" />
+                  </button>
+                </figure>
+                <figure class="beyond-shot">
+                  <button class="beyond-shot-open" type="button" aria-haspopup="dialog">
+                    <img src="assets/me/beyond-5k-bib.jpg" alt="Ashwini at the end of a 5K run, race bib in view, holding her medal" />
+                  </button>
+                </figure>
+                <figure class="beyond-shot">
+                  <button class="beyond-shot-open" type="button" aria-haspopup="dialog">
+                    <img src="assets/me/beyond-fraternity-football.jpg" alt="The Meta Fraternity team with the fraternity banner on the turf" />
+                  </button>
+                </figure>
+              </div>
+            </section>
           </div>
 
           <!-- Netball and basketball has no photo yet, so nothing on the page carries it.
