@@ -41,7 +41,7 @@ window.CASES = {
       situation:
         "In a fast moving fifteen person startup, roles evolved weekly across product, marketing, and operations. Ownership blurred, and hiring was ad hoc.",
       did:
-        "Designed reporting structures and competency frameworks with the founders, wrote the core HR policies and a performance system, and rebuilt hiring around skill based tests with structured reviews. Also worked with the founders on workforce planning and team design.",
+        "Designed reporting structures and competency frameworks with the founders, built the core HR systems a fifteen person startup did not have, and rebuilt hiring around skill based tests with structured reviews. Also worked with the founders on workforce planning and team design.",
       result:
         "250+ profiles screened across six or more business functions, 50+ interviews, and 25 finalists shortlisted in four months. Reporting lines the team could point to, and a hiring process that could be repeated.",
       role:
