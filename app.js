@@ -283,8 +283,10 @@
 
   // 6. hero: sound control, and the smaller file for small screens
   (function () {
-    if (/[?&]hero=contain/.test(window.location.search)) {
-      document.documentElement.classList.add("hero-contain");
+    // the contained frame is the default she chose; the full-bleed billboard stays
+    // reachable at ?hero=bleed until she decides otherwise
+    if (/[?&]hero=bleed/.test(window.location.search)) {
+      document.documentElement.classList.remove("hero-contain");
     }
     var video = document.getElementById("heroVideo");
     var button = document.getElementById("heroSound");
