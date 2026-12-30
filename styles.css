@@ -204,6 +204,22 @@ section[id],
   object-position: bottom center;
 }
 
+/* The still portrait. Hidden normally, because the video carries the hero.
+   Shown when the video is switched off, so reduced motion never removes a face. */
+.hero-still {
+  display: none;
+  position: absolute;
+  -webkit-mask-image: linear-gradient(90deg, transparent 0%, #000 9%, #000 100%);
+  mask-image: linear-gradient(90deg, transparent 0%, #000 9%, #000 100%);
+  right: clamp(0px, 5vw, 90px);
+  bottom: 0;
+  height: 100%;
+  width: auto;
+  max-width: none;
+  object-fit: contain;
+  object-position: bottom center;
+}
+
 .hero-scrim {
   position: absolute;
   inset: 0;
@@ -1141,7 +1157,8 @@ section[id],
     padding-top: 120px;
   }
 
-  .hero-fg {
+  .hero-fg,
+  .hero-still {
     display: none;
   }
 
@@ -2596,6 +2613,10 @@ section[id],
 @media (prefers-reduced-motion: reduce) {
   .hero-media video.hero-fg {
     display: none;
+  }
+
+  .hero-media .hero-still {
+    display: block;
   }
 }
 
