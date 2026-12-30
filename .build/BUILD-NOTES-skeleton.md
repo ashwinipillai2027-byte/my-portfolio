@@ -283,3 +283,10 @@ Blocked on one answer: the people in those photos are identifiable clients of th
 she held them back from the site earlier for that reason. No client photo goes up until main confirms
 whether the clients are fine with being on a public page, or whether only the ones where nobody is
 identifiable are used.
+
+## Interviews per week, resolved 30 December
+
+7 to 15 a week is her average; the higher figures were peak weeks, and both are true. The Goodfellows
+page carries one sentence in the talent acquisition piece: "Ran 7 to 15 interviews a week on average,
+and up to 40 to 50 in peak hiring weeks." Keep both halves. Never split it into a single headline
+number, and never move it into a stat tile.
