@@ -272,3 +272,14 @@ Goodfellow of the Month item, NXT, and the interview-free highlights strips.
 - Pending her answer: the Class Representative and Assistant Contingent Leader role, the 40-member
   contingent and Best Department of the Year currently sit under KC College. Carpe Diem is Shree
   L.R. Tiwari's fest, so they may belong to the first year. Left where they are until she answers.
+
+## Goodfellows photo slots, held 30 December
+
+She wants her photos with the senior companions on the Goodfellows page. Only a screenshot of her
+gallery grid has arrived, not the files, so there is nothing to place. The two placeholder slots stay
+exactly where they are, because she intends to fill them.
+
+Blocked on one answer: the people in those photos are identifiable clients of the organisation, and
+she held them back from the site earlier for that reason. No client photo goes up until main confirms
+whether the clients are fine with being on a public page, or whether only the ones where nobody is
+identifiable are used.
