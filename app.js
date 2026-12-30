@@ -28,8 +28,8 @@
   };
 
   var NOTES = {
-    hr: "HR order: selected work, then the companies, then the functions behind them.",
-    generalist: "Generalist order: selected work, then the functions I have run, then the companies."
+    hr: "HR order: selected work, then the companies, then the stages behind them.",
+    generalist: "Generalist order: selected work, then the five stages I have run, then the companies."
   };
 
   var rowList = document.getElementById("rowList");

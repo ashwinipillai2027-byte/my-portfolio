@@ -2004,6 +2004,28 @@ section[id],
   color: #4a4a4a;
 }
 
+.stage-list {
+  margin: 0;
+  padding-left: 16px;
+  display: grid;
+  gap: 6px;
+}
+
+.stage-list li {
+  font-size: 13px;
+  line-height: 1.5;
+  color: var(--muted);
+}
+
+.stage-list li b {
+  color: var(--text);
+  font-weight: 700;
+}
+
+.stage-list li::marker {
+  color: #4a4a4a;
+}
+
 /* education */
 
 .edu-list {
@@ -2681,4 +2703,130 @@ section[id],
   .photo-grid--portrait {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
+}
+
+/* ================= motion pass, 30 December ================= */
+/* One curve, one duration scale, used by everything below. */
+
+:root {
+  --ease: cubic-bezier(0.2, 0.8, 0.2, 1);
+  --dur-1: 0.24s;
+  --dur-2: 0.4s;
+  --dur-3: 0.6s;
+  --dur-4: 0.9s;
+  --dur-5: 1.4s;
+}
+
+/* 1. hero entrance: claim, subhead, buttons, numbers last */
+html.motion .hero-inner > .lockup,
+html.motion .hero-inner > .hero-name,
+html.motion .hero-inner > .hero-role,
+html.motion .hero-inner > .hero-line,
+html.motion .hero-inner > .btn-row,
+html.motion .hero-inner > .hero-stats,
+html.motion .hero-inner > .switch-block {
+  opacity: 0;
+  animation: rise var(--dur-4) var(--ease) both;
+}
+html.motion .hero-inner > .lockup { animation-delay: 0.05s; }
+html.motion .hero-inner > .hero-name { animation-delay: 0.12s; animation-duration: 1s; }
+html.motion .hero-inner > .hero-role { animation-delay: 0.34s; }
+html.motion .hero-inner > .hero-line { animation-delay: 0.5s; }
+html.motion .hero-inner > .btn-row { animation-delay: 0.66s; }
+html.motion .hero-inner > .hero-stats { animation-delay: 1s; }
+html.motion .hero-inner > .switch-block { animation-delay: 1.4s; }
+
+@keyframes rise {
+  from { opacity: 0; transform: translateY(14px); }
+  to { opacity: 1; transform: none; }
+}
+
+/* 5. section heads arrive once */
+html.motion .row-head {
+  opacity: 0;
+  transform: translateY(12px);
+  transition: opacity var(--dur-4) var(--ease), transform var(--dur-4) var(--ease);
+}
+html.motion .row-head.in-view {
+  opacity: 1;
+  transform: none;
+}
+
+/* 3. row cards lift and settle, 0.4s up, 0.6s to settle */
+html.motion .card {
+  transition: transform var(--dur-3) var(--ease), background var(--dur-2) var(--ease),
+    border-color var(--dur-2) var(--ease);
+}
+html.motion .card:hover {
+  transform: translateY(-5px);
+  transition-duration: var(--dur-2);
+}
+
+/* 4. card art drifts in over 1.4s */
+html.motion .card-art img {
+  transition: transform var(--dur-5) var(--ease);
+}
+html.motion .card:hover .card-art img {
+  transform: scale(1.04);
+}
+
+/* 6. one cursor ring, on Selected work only */
+.ring-cursor {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 34px;
+  height: 34px;
+  margin: -17px 0 0 -17px;
+  border: 1px solid rgba(255, 255, 255, 0.45);
+  border-radius: 50%;
+  pointer-events: none;
+  z-index: 60;
+  opacity: 0;
+  transition: opacity 0.3s var(--ease);
+  mix-blend-mode: difference;
+}
+.ring-cursor.on { opacity: 1; }
+
+/* 7. circle clip into a company page */
+.page-wipe {
+  position: fixed;
+  inset: 0;
+  z-index: 200;
+  pointer-events: none;
+  background: #141414;
+  clip-path: circle(0px at var(--wx, 50%) var(--wy, 50%));
+}
+.page-wipe.go {
+  transition: clip-path var(--dur-3) var(--ease);
+  clip-path: circle(150% at var(--wx, 50%) var(--wy, 50%));
+}
+
+/* 8. modals open with weight */
+html.motion .modal.is-open {
+  animation: fade-in var(--dur-2) var(--ease) both;
+}
+html.motion .modal.is-open .modal-box {
+  animation: modal-in 0.45s var(--ease) both;
+}
+@keyframes fade-in { from { opacity: 0; } to { opacity: 1; } }
+@keyframes modal-in { from { opacity: 0; transform: scale(0.98); } to { opacity: 1; transform: none; } }
+
+/* 11. reduced motion collapses every one of the above */
+@media (prefers-reduced-motion: reduce) {
+  html.motion .hero-inner > *,
+  html.motion .row-head {
+    opacity: 1 !important;
+    transform: none !important;
+    animation: none !important;
+    transition: none !important;
+  }
+  html.motion .card,
+  html.motion .card-art img { transition: none !important; }
+  html.motion .card:hover { transform: none !important; }
+  html.motion .card:hover .card-art img { transform: none !important; }
+  .ring-cursor { display: none !important; }
+  .page-wipe { display: none !important; }
+  html.motion .modal.is-open,
+  html.motion .modal.is-open .modal-box { animation: none !important; }
 }
