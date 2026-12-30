@@ -143,17 +143,20 @@ button {
 .gate-avatar-badge {
   position: absolute;
   bottom: 8px;
-  left: 8px;
-  right: 8px;
-  padding: 4px 8px;
+  left: 6px;
+  right: 6px;
+  padding: 4px 5px;
   border-radius: 4px;
-  background: rgba(26, 20, 18, 0.86);
+  background: rgba(26, 20, 18, 0.88);
   border: 1px solid rgba(245, 158, 11, 0.35);
   color: var(--nf-text);
-  font-size: 11px;
+  font-size: 10px;
   font-weight: 700;
-  letter-spacing: 0.04em;
+  letter-spacing: 0.03em;
   text-align: center;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
 }
 
 .gate-profile-btn:hover .gate-avatar {
@@ -793,7 +796,7 @@ button {
   height: 224px;
   display: flex;
   align-items: stretch;
-  padding-left: 72px;
+  padding-left: 56px;
   cursor: pointer;
   transition: transform 0.22s ease;
 }
@@ -807,7 +810,7 @@ button {
   position: absolute;
   left: -4px;
   bottom: 0;
-  width: 96px;
+  width: 82px;
   height: 224px;
   z-index: 1;
   pointer-events: none;
@@ -818,13 +821,39 @@ button {
   z-index: 2;
   width: 100%;
   border-radius: 6px;
-  padding: 14px;
+  padding: 12px 13px;
   display: flex;
   flex-direction: column;
   justify-content: space-between;
   border: 1px solid var(--nf-border);
   box-shadow: -8px 4px 20px rgba(0, 0, 0, 0.55);
   overflow: hidden;
+}
+
+.top5-poster .card-top-row {
+  gap: 6px;
+  align-items: center;
+}
+
+.top5-poster .live-tag {
+  font-size: 8.5px;
+  letter-spacing: 0.03em;
+  padding: 2px 5px;
+  white-space: nowrap;
+}
+
+.top5-poster .card-poster-name {
+  font-size: 1.2rem;
+  line-height: 1.06;
+  min-height: 40px;
+  display: flex;
+  align-items: flex-end;
+}
+
+.top5-poster .pointer-cta {
+  margin-top: 8px;
+  font-size: 11px;
+  white-space: nowrap;
 }
 
 /* Warm Poster Cards with Custom SVG Artwork & Animated Hover Bars */
@@ -929,6 +958,7 @@ button {
   display: flex;
   justify-content: space-between;
   align-items: center;
+  gap: 8px;
 }
 
 .corner-badge {
@@ -946,6 +976,16 @@ button {
   padding: 2px 6px;
   border-radius: 3px;
   letter-spacing: 0.05em;
+  white-space: nowrap;
+}
+
+.live-tag--split {
+  font-size: 9px;
+  line-height: 1.25;
+  padding: 3px 6px;
+  text-align: right;
+  white-space: normal;
+  flex-shrink: 1;
 }
 
 .card-badge-group {
@@ -1060,20 +1100,22 @@ img.about-org-pill-icon.about-org-pill-icon--dark {
   display: flex;
   flex-wrap: wrap;
   gap: 6px;
-  margin-top: 10px;
+  margin-top: auto;
+  padding-top: 12px;
 }
 
 .card-ref-link {
   display: inline-flex;
   align-items: center;
   gap: 4px;
-  padding: 3px 9px;
+  padding: 3px 8px;
   border-radius: 4px;
   background: rgba(26, 20, 18, 0.85);
   border: 1px solid rgba(245, 158, 11, 0.35);
   color: var(--nf-amber);
-  font-size: 11px;
+  font-size: 10.5px;
   font-weight: 700;
+  white-space: nowrap;
   text-decoration: none;
   transition: background-color 0.15s ease, border-color 0.15s ease, color 0.15s ease;
 }
@@ -1201,11 +1243,78 @@ img.about-org-pill-icon.about-org-pill-icon--dark {
   display: block;
 }
 
+.org-logo-badge--mono {
+  width: 38px;
+  height: 38px;
+  border-radius: 7px;
+  background: rgba(21, 33, 48, 0.96);
+  border-color: rgba(96, 165, 250, 0.55);
+  color: #fff9f2;
+  font-family: var(--font-display);
+  font-size: 15px;
+  letter-spacing: 0.06em;
+}
+
 .edu-card-head {
   display: flex;
-  align-items: flex-start;
+  align-items: center;
   justify-content: space-between;
-  gap: 10px;
+  gap: 8px;
+  min-height: 46px;
+  margin-bottom: 10px;
+}
+
+.edu-card {
+  justify-content: flex-start;
+}
+
+.edu-card-body {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+}
+
+.edu-date {
+  font-family: var(--font-display);
+  font-size: 1.18rem;
+  line-height: 1.08;
+  letter-spacing: 0.03em;
+  color: var(--nf-amber);
+}
+
+.edu-card h3 {
+  margin: 0 0 8px;
+  font-size: 1.05rem;
+  line-height: 1.28;
+  min-height: 44px;
+}
+
+.edu-card .pointer-cta {
+  margin-top: 12px;
+}
+
+.pointer-card {
+  cursor: pointer;
+  border-left: 3px solid rgba(245, 158, 11, 0.55);
+  justify-content: flex-start;
+}
+
+.pointer-card > div:first-child {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+}
+
+.pointer-card h3 {
+  margin: 6px 0 8px;
+  font-size: 1.05rem;
+  line-height: 1.28;
+  min-height: 44px;
+}
+
+.pointer-card .pointer-cta {
+  margin-top: auto;
+  padding-top: 10px;
 }
 
 .card-poster-title {
@@ -1255,9 +1364,15 @@ img.about-org-pill-icon.about-org-pill-icon--dark {
   padding: 12px 14px 14px;
   display: flex;
   flex-direction: column;
-  gap: 8px;
+  gap: 10px;
   flex: 1;
   justify-content: space-between;
+}
+
+.card-meta > div:first-child {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
 }
 
 .card-actions {
@@ -1265,6 +1380,7 @@ img.about-org-pill-icon.about-org-pill-icon--dark {
   align-items: center;
   justify-content: space-between;
   gap: 8px;
+  min-height: 30px;
 }
 
 .card-left-btns {
@@ -1324,9 +1440,19 @@ img.about-org-pill-icon.about-org-pill-icon--dark {
   padding: 18px;
   display: flex;
   flex-direction: column;
-  justify-content: space-between;
-  gap: 12px;
+  justify-content: flex-start;
+  gap: 10px;
   transition: transform 0.2s ease, border-color 0.2s ease;
+}
+
+#culture-row .culture-card h3 {
+  min-height: 46px;
+  line-height: 1.28;
+}
+
+#rowHowIWork .culture-card h3 {
+  min-height: 28px;
+  line-height: 1.28;
 }
 
 .culture-card:hover {
@@ -1490,13 +1616,15 @@ img.about-org-pill-icon.about-org-pill-icon--dark {
   grid-template-columns: 1.5fr 0.85fr;
   gap: 28px;
   padding: 20px 32px 28px;
+  align-items: start;
 }
 
 .nf-modal-credits {
   font-size: 13px;
   color: var(--nf-text);
   display: grid;
-  gap: 10px;
+  align-content: start;
+  gap: 14px;
 }
 
 .nf-modal-credits span {
@@ -1581,10 +1709,21 @@ body.quick-mode .browse-rows {
   border: 1px solid var(--nf-border);
   border-radius: 6px;
   padding: 20px;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+}
+
+.cv-card-actions {
+  margin-top: auto;
+  padding-top: 12px;
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
 }
 
 .nf-footer {
-  padding: 36px 4% 52px;
+  padding: 36px 4% 84px;
   border-top: 1px solid var(--nf-border);
   color: var(--nf-dim);
   font-size: 13px;
@@ -1592,7 +1731,7 @@ body.quick-mode .browse-rows {
 
 .footer-links {
   display: grid;
-  grid-template-columns: repeat(4, minmax(0, 1fr));
+  grid-template-columns: repeat(3, minmax(0, 1fr));
   gap: 12px 24px;
   margin: 20px 0 24px;
 }
@@ -1685,6 +1824,14 @@ body.quick-mode .browse-rows {
 }
 
 @media (max-width: 900px) {
+  .edu-card h3,
+  .pointer-card h3,
+  #culture-row .culture-card h3,
+  #rowHowIWork .culture-card h3,
+  .top5-poster .card-poster-name {
+    min-height: 0;
+  }
+
   .nf-nav-tabs {
     display: none;
   }
@@ -1737,12 +1884,72 @@ body.quick-mode .browse-rows {
 }
 
 @media (max-width: 580px) {
+  .nf-header {
+    padding: 8px 10px;
+    min-height: 50px;
+    gap: 6px;
+  }
+
+  .nf-wordmark {
+    font-size: 19px;
+  }
+
   .nf-nav-right {
-    flex-wrap: wrap;
+    flex-wrap: nowrap;
+    gap: 4px;
+  }
+
+  .nav-pill-btn {
+    height: 26px;
+    padding: 0 5px;
+    font-size: 9.5px;
+  }
+
+  .nf-search-wrap {
+    padding: 2px 3px;
+  }
+
+  .nf-icon-btn {
+    padding: 2px;
+  }
+
+  .mini-avatar {
+    width: 24px;
+    height: 24px;
+  }
+
+  .nf-profile-pill > span:last-child {
+    display: none;
   }
 
   .billboard {
-    padding: 124px 4% 72px;
+    padding: 80px 4% 72px;
+  }
+
+  .billboard-top-actions {
+    width: 100%;
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 8px;
+  }
+
+  .hero-top-btn {
+    justify-content: center;
+    padding: 0 8px;
+    font-size: 12px;
+  }
+
+  .billboard-btns {
+    width: 100%;
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 8px;
+  }
+
+  .billboard-btns .nf-btn {
+    width: 100%;
+    padding: 0 10px;
+    font-size: 13.5px;
   }
 
   .grid-3,
@@ -1751,18 +1958,22 @@ body.quick-mode .browse-rows {
     grid-template-columns: 1fr;
   }
 
+  .footer-links {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 10px 16px;
+  }
+
+  .footer-links > :last-child:nth-child(odd) {
+    grid-column: 1 / -1;
+  }
+
   .gate-avatar {
     width: 96px;
     height: 96px;
   }
 
-  .nav-pill-btn {
-    padding: 0 9px;
-    font-size: 11px;
-  }
-
   .nf-search-wrap.is-open .nf-search-input {
-    width: 110px;
+    width: 95px;
   }
 
   .nf-modal-hero,

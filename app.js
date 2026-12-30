@@ -848,7 +848,7 @@
     if (!s || !infoModal) return;
     activeModalId = id;
     mTitle.textContent = s.title;
-    mMeta.textContent = `${s.year} · ${s.badge}`;
+    mMeta.textContent = s.badge && s.badge.includes(s.year) ? s.badge : `${s.year} · ${s.badge}`;
 
     if (mProblemWrap && mProblem) {
       mProblem.textContent = s.problem || "";
@@ -876,15 +876,18 @@
 
     if (s.url && mLink) {
       mLink.href = s.url;
-      mLink.textContent = s.url.endsWith(".pdf") ? "Read Full Study PDF ↗" : "Open Website ↗";
+      mLink.textContent = s.url.endsWith(".pdf") ? "Read Full Study PDF (92p) ↗" : "Open Website ↗";
       mLink.style.display = "inline-flex";
     } else if (mLink) {
       mLink.style.display = "none";
     }
 
     if (mExtraLinks) {
-      if (Array.isArray(s.links) && s.links.length) {
-        mExtraLinks.innerHTML = s.links
+      const secondaryLinks = Array.isArray(s.links)
+        ? s.links.filter((lnk) => lnk.href !== s.url)
+        : [];
+      if (secondaryLinks.length) {
+        mExtraLinks.innerHTML = secondaryLinks
           .map(
             (lnk) =>
               `<a class="card-ref-link" href="${lnk.href}" target="_blank" rel="noopener noreferrer">${lnk.label}</a>`

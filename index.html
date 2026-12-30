@@ -38,7 +38,7 @@
       href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@400;500;600;700;800&display=swap"
       rel="stylesheet"
     />
-    <link rel="stylesheet" href="styles.css?v=20261209-v4" />
+    <link rel="stylesheet" href="styles.css?v=20261230-align" />
   </head>
   <body>
     <!-- SCREEN 1: PROFILE GATE ("WHO'S WATCHING?") - 3 CHOICES PER D1 -->
@@ -227,13 +227,13 @@
 
         <div class="cv-box">
           <h3 style="margin-top: 0">Roles &amp; Contact</h3>
-          <ul style="margin: 0 0 18px; padding-left: 18px; color: var(--nf-muted); display: grid; gap: 6px">
-            <li><strong style="color: #fff">Think School (Jan to Apr 2026):</strong> Talent Acquisition Intern</li>
-            <li><strong style="color: #fff">Goodfellows India (Apr to Dec 2025):</strong> HR Executive</li>
-            <li><strong style="color: #fff">Goodfellows India (Jun 2024 to Mar 2025):</strong> HR Intern</li>
-            <li><strong style="color: #fff">Younity.in (Jul 2023 to Jun 2024):</strong> HR Team Lead</li>
+          <ul style="margin: 0 0 18px; padding-left: 18px; color: var(--nf-muted); display: grid; gap: 10px; font-size: 14.5px; line-height: 1.5">
+            <li><strong style="color: #fff">Think School:</strong> Talent Acquisition Intern (Jan to Apr 2026)</li>
+            <li><strong style="color: #fff">Goodfellows India:</strong> HR Executive (Apr to Dec 2025)</li>
+            <li><strong style="color: #fff">Goodfellows India:</strong> HR Intern (Jun 2024 to Mar 2025)</li>
+            <li><strong style="color: #fff">Younity.in:</strong> HR Team Lead (Jul 2023 to Jun 2024)</li>
           </ul>
-          <div style="display: flex; gap: 10px; flex-wrap: wrap">
+          <div class="cv-card-actions">
             <a class="nf-btn nf-btn--play" style="height: 38px; padding: 0 16px; font-size: 14px" href="mailto:ashwini.pillai2027@mastersunion.org">
               Email Ashwini
             </a>
@@ -450,7 +450,7 @@
                 </svg>
                 <div class="card-top-row">
                   <span class="org-logo-badge org-logo-badge--wide"><img src="assets/logos/goodfellows-wordmark.png" alt="Goodfellows India logo" /></span>
-                  <span class="live-tag">EXEC: APR–DEC 2025 · INTERN: JUN 2024–MAR 2025</span>
+                  <span class="live-tag live-tag--split">EXEC: APR–DEC 2025<br />INTERN: JUN 2024–MAR 2025</span>
                 </div>
                 <div class="card-poster-title">
                   <div class="card-poster-kicker">Mumbai · HR Executive &amp; HR Intern</div>
@@ -565,14 +565,14 @@
                   <text x="4" y="195" font-family="Bebas Neue, sans-serif" font-size="220" fill="#1a1412" stroke="#786359" stroke-width="4">1</text>
                 </svg>
                 <div class="top5-poster art-goodfellows">
-                  <div style="display: flex; justify-content: space-between; align-items: center; width: 100%">
-                    <span class="live-tag">PEOPLE ANALYTICS</span>
+                  <div class="card-top-row">
+                    <span class="live-tag">ANALYTICS</span>
                     <span class="org-logo-badge org-logo-badge--sm"><img src="assets/logos/goodfellows.png" alt="Goodfellows logo" /></span>
                   </div>
                   <div>
                     <div class="card-poster-kicker">Goodfellows</div>
                     <div class="card-poster-name">HIRING FUNNEL</div>
-                    <div class="pointer-cta" style="margin-top: 6px">Open Funnel Case →</div>
+                    <div class="pointer-cta">Open Funnel Case →</div>
                   </div>
                 </div>
               </article>
@@ -582,14 +582,14 @@
                   <text x="4" y="195" font-family="Bebas Neue, sans-serif" font-size="220" fill="#1a1412" stroke="#786359" stroke-width="4">2</text>
                 </svg>
                 <div class="top5-poster art-goodfellows">
-                  <div style="display: flex; justify-content: space-between; align-items: center; width: 100%">
-                    <span class="live-tag">EMPLOYEE RELATIONS</span>
+                  <div class="card-top-row">
+                    <span class="live-tag">RELATIONS</span>
                     <span class="org-logo-badge org-logo-badge--sm"><img src="assets/logos/goodfellows.png" alt="Goodfellows logo" /></span>
                   </div>
                   <div>
                     <div class="card-poster-kicker">Goodfellows</div>
                     <div class="card-poster-name">ENGAGEMENT INITIATIVE</div>
-                    <div class="pointer-cta" style="margin-top: 6px">Open Retention Case →</div>
+                    <div class="pointer-cta">Open Retention →</div>
                   </div>
                 </div>
               </article>
@@ -599,14 +599,14 @@
                   <text x="4" y="195" font-family="Bebas Neue, sans-serif" font-size="220" fill="#1a1412" stroke="#786359" stroke-width="4">3</text>
                 </svg>
                 <div class="top5-poster art-thinkschool">
-                  <div style="display: flex; justify-content: space-between; align-items: center; width: 100%">
+                  <div class="card-top-row">
                     <span class="live-tag">ORG DESIGN</span>
                     <span class="org-logo-badge org-logo-badge--sm"><img src="assets/logos/think-school.jpg" alt="Think School logo" /></span>
                   </div>
                   <div>
                     <div class="card-poster-kicker">Think School</div>
                     <div class="card-poster-name">REPORTING &amp; HR SYSTEMS</div>
-                    <div class="pointer-cta" style="margin-top: 6px">Open Org Design →</div>
+                    <div class="pointer-cta">Open Org Design →</div>
                   </div>
                 </div>
               </article>
@@ -616,14 +616,14 @@
                   <text x="4" y="195" font-family="Bebas Neue, sans-serif" font-size="220" fill="#1a1412" stroke="#786359" stroke-width="4">4</text>
                 </svg>
                 <div class="top5-poster art-kc">
-                  <div style="display: flex; justify-content: space-between; align-items: center; width: 100%">
+                  <div class="card-top-row">
                     <span class="live-tag">RESEARCH</span>
                     <span class="org-logo-badge org-logo-badge--sm"><img src="assets/logos/kc-college.svg" alt="KC College crest" /></span>
                   </div>
                   <div>
                     <div class="card-poster-kicker">KC College</div>
                     <div class="card-poster-name">STARTUP STUDY</div>
-                    <div class="pointer-cta" style="margin-top: 6px">Open Research Study →</div>
+                    <div class="pointer-cta">Open Study Case →</div>
                   </div>
                 </div>
               </article>
@@ -633,14 +633,14 @@
                   <text x="4" y="195" font-family="Bebas Neue, sans-serif" font-size="220" fill="#1a1412" stroke="#786359" stroke-width="4">5</text>
                 </svg>
                 <div class="top5-poster art-goodfellows">
-                  <div style="display: flex; justify-content: space-between; align-items: center; width: 100%">
+                  <div class="card-top-row">
                     <span class="live-tag">SYSTEMS</span>
                     <span class="org-logo-badge org-logo-badge--sm"><img src="assets/logos/goodfellows.png" alt="Goodfellows logo" /></span>
                   </div>
                   <div>
                     <div class="card-poster-kicker">Goodfellows</div>
                     <div class="card-poster-name">HANDBOOK, KPI &amp; SOPS</div>
-                    <div class="pointer-cta" style="margin-top: 6px">Open Systems Card →</div>
+                    <div class="pointer-cta">Open Systems →</div>
                   </div>
                 </div>
               </article>
@@ -864,6 +864,7 @@
                   </p>
                   <div class="card-actions">
                     <span class="pointer-cta">View Younity Role →</span>
+                    <span class="hover-tags">30 to 40 Interns</span>
                   </div>
                 </div>
               </article>
@@ -881,15 +882,13 @@
             </div>
 
             <div class="grid-5">
-              <article class="culture-card art-mu" data-open-modal="edu-mu" style="cursor: pointer">
-                <div>
+              <article class="culture-card edu-card art-mu" data-open-modal="edu-mu" style="cursor: pointer">
+                <div class="edu-card-body">
                   <div class="edu-card-head">
-                    <div>
-                      <div class="culture-num">2026 TO PRESENT</div>
-                      <h3 style="margin: 6px 0">Masters' Union</h3>
-                    </div>
+                    <div class="edu-date">2026 TO PRESENT</div>
                     <span class="org-logo-badge org-logo-badge--wide-dark-sm"><img src="assets/logos/masters-union-logo.png" alt="Masters' Union official logo" /></span>
                   </div>
+                  <h3>Masters' Union</h3>
                   <p style="margin: 0; font-size: 13px; color: var(--nf-muted)">
                     PGP in HR and Organisation Strategy (Gurugram). Founding Vice President, HROS Club.
                   </p>
@@ -900,15 +899,13 @@
                 <span class="pointer-cta">Open Details →</span>
               </article>
 
-              <article class="culture-card art-isb" data-open-modal="edu-isb" style="cursor: pointer">
-                <div>
+              <article class="culture-card edu-card art-isb" data-open-modal="edu-isb" style="cursor: pointer">
+                <div class="edu-card-body">
                   <div class="edu-card-head">
-                    <div>
-                      <div class="culture-num">APR 2026 · 95.43%</div>
-                      <h3 style="margin: 6px 0">ISB Online</h3>
-                    </div>
+                    <div class="edu-date">APR 2026<br />95.43%</div>
                     <span class="org-logo-badge org-logo-badge--wide-sm"><img src="assets/logos/isb-logo.png" alt="ISB Online official logo" /></span>
                   </div>
+                  <h3>ISB Online</h3>
                   <p style="margin: 0; font-size: 13px; color: var(--nf-muted)">
                     Applied Business Analytics programme (Score: 95.43%). Statistical analysis, regression, and decision models.
                   </p>
@@ -916,15 +913,13 @@
                 <span class="pointer-cta">Open Details →</span>
               </article>
 
-              <article class="culture-card art-kc" data-open-modal="edu-kc" style="cursor: pointer">
-                <div>
+              <article class="culture-card edu-card art-kc" data-open-modal="edu-kc" style="cursor: pointer">
+                <div class="edu-card-body">
                   <div class="edu-card-head">
-                    <div>
-                      <div class="culture-num">2022 TO 2025 · 9.96/10</div>
-                      <h3 style="margin: 6px 0">KC College, HSNC University</h3>
-                    </div>
-                    <span class="org-logo-badge org-logo-badge--lg"><img src="assets/logos/kc-college.svg" alt="KC College official logo" /></span>
+                    <div class="edu-date">2022 TO 2025<br />9.96/10</div>
+                    <span class="org-logo-badge org-logo-badge--sm"><img src="assets/logos/kc-college.svg" alt="KC College official logo" /></span>
                   </div>
+                  <h3>KC College, HSNC University</h3>
                   <p style="margin: 0; font-size: 13px; color: var(--nf-muted)">
                     BMS (Human Resources), Top 5 of 250+. Head of Networking at E-Cell, annual podcast co-host, Secretary of Outreach at IIT (NEC), Assistant Contingent Leader, and KC gold medals in shot put &amp; discus.
                   </p>
@@ -935,15 +930,13 @@
                 <span class="pointer-cta">Open Details →</span>
               </article>
 
-              <article class="culture-card art-toch" data-open-modal="edu-toch" style="cursor: pointer">
-                <div>
+              <article class="culture-card edu-card art-toch" data-open-modal="edu-toch" style="cursor: pointer">
+                <div class="edu-card-body">
                   <div class="edu-card-head">
-                    <div>
-                      <div class="culture-num">2020 TO 2022</div>
-                      <h3 style="margin: 6px 0">TOC-H (RES) Public School</h3>
-                    </div>
-                    <span class="org-logo-badge org-logo-badge--lg"><img src="assets/logos/toc-h.jpg" alt="TocH Residential Public School Punalur logo" /></span>
+                    <div class="edu-date">2020 TO 2022</div>
+                    <span class="org-logo-badge org-logo-badge--sm"><img src="assets/logos/toc-h.jpg" alt="TocH Residential Public School Punalur logo" /></span>
                   </div>
+                  <h3>TOC-H (RES) Public School</h3>
                   <p style="margin: 0; font-size: 13px; color: var(--nf-muted)">
                     CBSE XII (Science): 87% · CBSE X: 94.4% · Best Outgoing Student &amp; House Captain (200-member house).
                   </p>
@@ -954,10 +947,13 @@
                 <span class="pointer-cta">Open Details →</span>
               </article>
 
-              <article class="culture-card art-jhu" data-open-modal="edu-jhu" style="cursor: pointer">
-                <div>
-                  <div class="culture-num">AUG 2024 · CERTIFICATION</div>
-                  <h3 style="margin: 6px 0">Johns Hopkins University</h3>
+              <article class="culture-card edu-card art-jhu" data-open-modal="edu-jhu" style="cursor: pointer">
+                <div class="edu-card-body">
+                  <div class="edu-card-head">
+                    <div class="edu-date">AUG 2024<br />CERTIFICATION</div>
+                    <span class="org-logo-badge org-logo-badge--mono" aria-hidden="true">JHU</span>
+                  </div>
+                  <h3>Johns Hopkins University</h3>
                   <p style="margin: 0; font-size: 13px; color: var(--nf-muted)">
                     Psychological First Aid &amp; RAPID Model training for empathetic listening and crisis support in workplace settings.
                   </p>
@@ -1583,10 +1579,10 @@
                 <p style="margin: 0 0 6px; font-size: 13.5px; color: var(--nf-text)">
                   ashwini.pillai2027@mastersunion.org
                 </p>
-                <p style="margin: 0 0 14px; font-size: 13px; color: var(--nf-muted)">
+                <p style="margin: 0; font-size: 13px; color: var(--nf-muted)">
                   +91 8848433804 · Gurugram / Mumbai
                 </p>
-                <div style="display: flex; gap: 8px; flex-wrap: wrap">
+                <div class="cv-card-actions">
                   <a class="nf-btn nf-btn--play" style="height: 34px; padding: 0 14px; font-size: 12.5px" href="mailto:ashwini.pillai2027@mastersunion.org">
                     Email Ashwini
                   </a>
@@ -1599,10 +1595,10 @@
               <div class="cv-box">
                 <span class="row-kicker">Resume</span>
                 <h3 style="margin: 2px 0 8px">HR Resume &amp; Quick Scan</h3>
-                <p style="margin: 0 0 14px; font-size: 13px; color: var(--nf-muted)">
+                <p style="margin: 0; font-size: 13px; color: var(--nf-muted)">
                   Updated HR Resume (Dec 8, hosted on this site) or one-page 60-Second CV view.
                 </p>
-                <div style="display: flex; gap: 8px; flex-wrap: wrap">
+                <div class="cv-card-actions">
                   <a
                     class="nf-btn nf-btn--warm"
                     style="height: 34px; padding: 0 14px; font-size: 12.5px"
@@ -1621,10 +1617,10 @@
               <div class="cv-box">
                 <span class="row-kicker">Profile &amp; Reel</span>
                 <h3 style="margin: 2px 0 8px">LinkedIn &amp; Video Reel</h3>
-                <p style="margin: 0 0 14px; font-size: 13px; color: var(--nf-muted)">
+                <p style="margin: 0; font-size: 13px; color: var(--nf-muted)">
                   Connect on LinkedIn or watch the 4-part story reel across my roles and research.
                 </p>
-                <div style="display: flex; gap: 8px; flex-wrap: wrap">
+                <div class="cv-card-actions">
                   <a
                     class="nf-btn nf-btn--info"
                     style="height: 34px; padding: 0 14px; font-size: 12.5px"
@@ -1799,6 +1795,6 @@
 
     <div class="nf-toast" id="nfToast" role="status" aria-live="polite">Saved</div>
 
-    <script src="app.js?v=20261209-v4"></script>
+    <script src="app.js?v=20261230-align"></script>
   </body>
 </html>
