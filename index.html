@@ -48,24 +48,41 @@
     <section class="hero" id="top">
       <div class="hero-media">
         <img class="hero-bg" src="assets/me/headshot.jpg" alt="" aria-hidden="true" />
-        <video
-          class="hero-fg"
-          id="heroVideo"
-          autoplay
-          muted
-          loop
-          playsinline
-          preload="metadata"
-          poster="assets/me/headshot.jpg"
-          aria-label="Ashwini Pillai, my video, playing muted"
-        >
-          <source src="assets/video/hero-loop.mp4" type="video/mp4" />
-        </video>
-        <img
-          class="hero-still"
-          src="assets/me/headshot.jpg"
-          alt="Ashwini Pillai"
-        />
+        <div class="hero-frame">
+          <video
+            class="hero-fg"
+            id="heroVideo"
+            autoplay
+            muted
+            loop
+            playsinline
+            preload="metadata"
+            poster="assets/video/ashwini-intro-poster.jpg"
+            aria-label="Ashwini Pillai, my video, playing muted"
+          >
+            <source src="assets/video/hero-loop.mp4" type="video/mp4" />
+          </video>
+          <img
+            class="hero-still"
+            src="assets/me/headshot.jpg"
+            alt="Ashwini Pillai"
+          />
+          <button
+            class="hero-sound"
+            id="heroSound"
+            type="button"
+            aria-pressed="false"
+            aria-label="Turn sound on"
+          >
+            <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+              <path class="hs-body" d="M4 9.2h3.1L11.4 6v12L7.1 14.8H4z" fill="currentColor" />
+              <path class="hs-wave" d="M14.6 8.9a4.6 4.6 0 0 1 0 6.2" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" />
+              <path class="hs-wave" d="M17.3 6.4a8 8 0 0 1 0 11.2" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" />
+              <path class="hs-slash" d="M14.4 9.4l4.4 5.2M18.8 9.4l-4.4 5.2" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" />
+            </svg>
+            <span class="hs-label">Sound off</span>
+          </button>
+        </div>
         <div class="hero-scrim"></div>
       </div>
 
@@ -287,12 +304,8 @@
 
           <div class="track">
             <a class="card job" href="company-think-school.html">
-              <div class="card-art">
-                <img
-                  src="assets/me/think-school-sign.jpg"
-                  alt="Ashwini beside the Think School wall sign"
-                  style="object-position: 50% 22%"
-                />
+              <div class="card-art card-art--logo card-art--think-school">
+                <img src="assets/logos/think-school-mark.png" alt="Think School" />
                 <span class="card-tag">Jan to Apr 2026</span>
               </div>
               <div class="card-body">
@@ -315,11 +328,8 @@
             </a>
 
             <a class="card job" href="company-goodfellows.html">
-              <div class="card-art">
-                <img
-                  src="assets/me/goodfellows-sign-card.jpg"
-                  alt="Ashwini in front of the Goodfellows sign wall"
-                />
+              <div class="card-art card-art--logo card-art--goodfellows">
+                <img src="assets/logos/goodfellows-wordmark.png" alt="Goodfellows India" />
                 <span class="card-tag">Jun 2024 to Dec 2025</span>
               </div>
               <div class="card-body">
@@ -341,8 +351,11 @@
             </a>
 
             <a class="card job" href="company-younity.html">
+              <div class="card-art card-art--logo card-art--younity">
+                <img src="assets/logos/younity.png" alt="Younity" />
+                <span class="card-tag">Jul 2023 to Jun 2024</span>
+              </div>
               <div class="card-body">
-                <span class="card-meta-line">Jul 2023 to Jun 2024</span>
                 <div class="job-top">
                   <span class="job-logo"
                     ><img src="assets/logos/younity-official.jpg" alt="Younity"

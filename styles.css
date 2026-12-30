@@ -2851,3 +2851,224 @@ html.motion .modal.is-open .modal-box {
   html.motion .modal.is-open,
   html.motion .modal.is-open .modal-box { animation: none !important; }
 }
+
+/* ============================================================
+   30 December, later round: hero sound control, the contained
+   hero variant, and the company marks on the worked cards
+   ============================================================ */
+
+.hero-frame {
+  position: absolute;
+  inset: 0;
+}
+
+.hero-sound {
+  position: absolute;
+  z-index: 4;
+  right: clamp(14px, 3vw, 26px);
+  bottom: clamp(14px, 3vw, 24px);
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+  min-height: 44px;
+  padding: 0 15px 0 12px;
+  border-radius: 999px;
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  background: rgba(10, 10, 10, 0.72);
+  color: #fff;
+  font: inherit;
+  font-size: 12.5px;
+  letter-spacing: 0.02em;
+  cursor: pointer;
+  -webkit-backdrop-filter: blur(10px);
+  backdrop-filter: blur(10px);
+  transition: background 0.2s var(--ease, ease), border-color 0.2s var(--ease, ease);
+}
+
+.hero-sound:hover {
+  background: rgba(22, 22, 22, 0.92);
+  border-color: rgba(255, 255, 255, 0.55);
+}
+
+.hero-sound:focus-visible {
+  outline: 2px solid var(--red);
+  outline-offset: 3px;
+}
+
+.hero-sound svg {
+  width: 19px;
+  height: 19px;
+  display: block;
+  flex: none;
+}
+
+.hero-sound .hs-wave,
+.hero-sound .hs-slash {
+  transition: opacity 0.2s var(--ease, ease);
+}
+
+.hero-sound .hs-wave {
+  opacity: 0;
+}
+
+.hero-sound .hs-slash {
+  opacity: 1;
+}
+
+.hero-sound.is-on {
+  border-color: rgba(255, 255, 255, 0.55);
+}
+
+.hero-sound.is-on .hs-wave {
+  opacity: 1;
+}
+
+.hero-sound.is-on .hs-slash {
+  opacity: 0;
+}
+
+/* the marks on the worked cards */
+.card-art--logo {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.card-art--logo img {
+  width: auto;
+  height: auto;
+  max-width: none;
+  object-fit: contain;
+}
+
+.card-art--think-school {
+  background: radial-gradient(130% 130% at 50% 42%, #1d1d1d 0%, #0b0b0b 72%);
+}
+
+.card-art--think-school img {
+  height: 44%;
+}
+
+.card-art--goodfellows {
+  background: radial-gradient(130% 130% at 50% 45%, #2c1010 0%, #120707 72%);
+}
+
+.card-art--goodfellows img {
+  width: 58%;
+}
+
+.card-art--younity {
+  background: radial-gradient(130% 130% at 50% 45%, #12222f 0%, #070c12 72%);
+}
+
+.card-art--younity img {
+  height: 52%;
+  border-radius: 16%;
+}
+
+/* contained hero: the footage sits in a frame at its own width */
+html.hero-contain .hero-frame {
+  inset: auto;
+  top: 50%;
+  left: auto;
+  right: clamp(20px, 5vw, 90px);
+  transform: translateY(-50%);
+  width: min(848px, 47vw);
+  aspect-ratio: 848 / 464;
+  border-radius: 12px;
+  overflow: hidden;
+  background: #000;
+  box-shadow: 0 34px 90px rgba(0, 0, 0, 0.62);
+  z-index: 3;
+}
+
+html.hero-contain .hero-frame video.hero-fg,
+html.hero-contain .hero-frame .hero-still {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  -webkit-mask-image: none;
+  mask-image: none;
+}
+
+html.hero-contain .hero-scrim {
+  background: linear-gradient(
+    90deg,
+    #141414 0%,
+    rgba(20, 20, 20, 0.95) 34%,
+    rgba(20, 20, 20, 0.7) 56%,
+    rgba(20, 20, 20, 0.2) 100%
+  );
+}
+
+html.hero-contain .hero-inner {
+  max-width: min(620px, 46vw);
+}
+
+html.hero-contain .hero-name {
+  font-size: clamp(2.5rem, 4.4vw, 3.9rem);
+}
+
+html.hero-contain .hero-sound {
+  right: 12px;
+  bottom: 12px;
+}
+
+@media (max-width: 899px) {
+  html.hero-contain .hero {
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    min-height: auto;
+    padding: 74px 0 30px;
+  }
+
+  html.hero-contain .hero-media {
+    position: relative;
+    inset: auto;
+    height: auto;
+    order: -1;
+  }
+
+  html.hero-contain .hero-bg,
+  html.hero-contain .hero-scrim {
+    display: none;
+  }
+
+  html.hero-contain .hero-frame {
+    position: relative;
+    inset: auto;
+    top: auto;
+    right: auto;
+    transform: none;
+    width: 100%;
+    aspect-ratio: 848 / 464;
+    border-radius: 0;
+    box-shadow: none;
+  }
+
+  html.hero-contain .hero-frame video.hero-fg {
+    display: block;
+  }
+
+  html.hero-contain .hero-inner {
+    max-width: none;
+    padding-top: 26px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .hero-sound {
+    display: none !important;
+  }
+
+  html.hero-contain .hero-frame video.hero-fg {
+    display: none !important;
+  }
+
+  html.hero-contain .hero-frame .hero-still {
+    display: block;
+  }
+}

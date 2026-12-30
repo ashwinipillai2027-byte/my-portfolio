@@ -323,4 +323,68 @@
       closeShotModal();
     }
   });
+
+  // 6. hero: sound control, and the smaller file for small screens
+  (function () {
+    if (/[?&]hero=contain/.test(window.location.search)) {
+      document.documentElement.classList.add("hero-contain");
+    }
+    var video = document.getElementById("heroVideo");
+    var button = document.getElementById("heroSound");
+    if (!video) return;
+
+    var small =
+      window.matchMedia("(max-width: 899px)").matches ||
+      (navigator.connection && navigator.connection.saveData);
+    var wanted = small ? "assets/video/hero-loop-mobile.mp4" : "assets/video/hero-loop.mp4";
+    var current = video.currentSrc || "";
+    if (current.indexOf(wanted.split("/").pop()) === -1) {
+      video.src = wanted;
+      video.load();
+      var started = video.play();
+      if (started && started.catch) started.catch(function () {});
+    }
+
+    if (!button) return;
+    var label = button.querySelector(".hs-label");
+
+    function paint() {
+      var on = !video.muted;
+      button.classList.toggle("is-on", on);
+      button.setAttribute("aria-pressed", on ? "true" : "false");
+      button.setAttribute("aria-label", on ? "Turn sound off" : "Turn sound on");
+      if (label) label.textContent = on ? "Sound on" : "Sound off";
+    }
+
+    button.addEventListener("click", function () {
+      var turnOn = video.muted;
+      video.muted = !turnOn;
+      try {
+        sessionStorage.setItem("heroSound", turnOn ? "on" : "off");
+      } catch (e) {}
+      if (turnOn) {
+        var p = video.play();
+        if (p && p.catch) p.catch(function () {});
+      }
+      paint();
+    });
+
+    var pref = null;
+    try {
+      pref = sessionStorage.getItem("heroSound");
+    } catch (e) {}
+    if (pref === "on") {
+      video.muted = false;
+      var again = video.play();
+      if (again && again.catch) {
+        again.catch(function () {
+          video.muted = true;
+          paint();
+        });
+      }
+    }
+
+    video.addEventListener("volumechange", paint);
+    paint();
+  })();
 })();
