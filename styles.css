@@ -3072,3 +3072,29 @@ html.hero-contain .hero-sound {
     display: block;
   }
 }
+
+/* the ISB line moved out of the analytical panel and under both columns */
+.phil-credential {
+  margin-top: 14px;
+  background: var(--surface);
+  border: 1px solid #232323;
+  border-radius: 10px;
+  padding: 20px 22px;
+}
+
+.phil-credential p {
+  font-size: 13.5px;
+  line-height: 1.62;
+  color: var(--muted);
+  max-width: 108ch;
+  margin-bottom: 10px;
+}
+
+.phil-credential p:last-child {
+  margin-bottom: 0;
+}
+
+.phil-credential .panel-line {
+  color: var(--amber);
+  letter-spacing: 0.04em;
+}
