@@ -1,8 +1,7 @@
 (function () {
   const RM = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
 
-  // 1. Single-Home Card Data (ZERO cross-card repetition, ZERO unconfirmed stats)
-  // Only Work Experience (work-*) and Education (edu-*) carry their own isolated `episodes` sub-items.
+  // 1. Single-Home Card Data (Only Work Experience and Education keep own sub-items)
   const TITLES = {
     "work-think-school": {
       title: "Think School · Talent Acquisition Intern",
@@ -27,14 +26,12 @@
           title: "Talent Acquisition Pipeline",
           dur: "Jan to Apr 2026",
           desc: "Screened 250+ profiles across 6+ business functions, conducted 50+ interviews, and shortlisted 25 finalists in 4 months via structured skill-based tests.",
-          color: "#f59e0b",
         },
         {
           num: "2",
           title: "Workforce Planning & Core HR Systems",
           dur: "Jan to Apr 2026",
           desc: "Partnered with founders on workforce planning and foundational HR workflows for the 15-member startup.",
-          color: "#ea580c",
         },
       ],
     },
@@ -61,14 +58,12 @@
           title: "Goodfellows India · HR Executive",
           dur: "Apr to Dec 2025",
           desc: "Supported 67% workforce growth across 9 departments (45 to 75+ staff), conducted 25 interviews weekly, managed HR records, and onboarded 15 to 30 staff monthly.",
-          color: "#e50914",
         },
         {
           num: "2",
           title: "Goodfellows India · HR Intern",
           dur: "Jun 2024 to Mar 2025",
           desc: "Redesigned onboarding journeys and buddy programmes, delivered 900+ companionship hours over 18 months, and became the first part-time intern to receive Goodfellow of the Month.",
-          color: "#f59e0b",
         },
       ],
     },
@@ -95,19 +90,17 @@
           title: "HR Team Lead · Cohort Operations",
           dur: "Jul 2023 to Jun 2024",
           desc: "Managed hiring, onboarding, coaching, and performance reviews for 30 to 40 interns; generated Rs 1.3 lakh+ in direct sales and earned 8+ awards.",
-          color: "#14b8a6",
         },
         {
           num: "2",
           title: "Progression · 2 Promotions in 11 Months",
           dur: "2023 to 2024",
           desc: "Progressed from Business Development Intern to HR Team Lead through consistent people and revenue execution.",
-          color: "#f59e0b",
         },
       ],
     },
 
-    // EDUCATION MODALS (5 ISOLATED INSTITUTIONS - OWN SUB-ITEMS ONLY PER A3/C14/D7)
+    // EDUCATION MODALS
     "edu-mu": {
       title: "Masters' Union · PGP HR & Organisation Strategy",
       badge: "Gurugram · 2026 to Present",
@@ -130,14 +123,12 @@
           title: "PGP in HR and Organisation Strategy",
           dur: "2026 to Present",
           desc: "Focus areas across strategic HR partnering, organisation design, and people analytics.",
-          color: "#e50914",
         },
         {
           num: "2",
           title: "Founding Vice President · HROS Club",
           dur: "2026 to Present",
           desc: "Built the HROS for Better interactive campaign for student-led HR community initiatives.",
-          color: "#f59e0b",
         },
       ],
     },
@@ -161,7 +152,6 @@
           title: "Applied Business Analytics Certification",
           dur: "Apr 2026 · 95.43%",
           desc: "Completed executive analytics coursework with a 95.43% score.",
-          color: "#38bdf8",
         },
       ],
     },
@@ -177,9 +167,7 @@
       tags: ["BMS HR (9.96/10)", "Head of Networking at E-Cell", "Podcast Co-Host", "Athletics Gold"],
       lenses: ["all", "hrbp", "org"],
       url: "https://kccollege.edu.in/",
-      links: [
-        { label: "kccollege.edu.in ↗", href: "https://kccollege.edu.in/" },
-      ],
+      links: [{ label: "kccollege.edu.in ↗", href: "https://kccollege.edu.in/" }],
       episodesHeading: "KC College · Academic & Campus Roles",
       episodes: [
         {
@@ -187,21 +175,18 @@
           title: "BMS (Human Resources) · Top 5 of 250+",
           dur: "2022 to 2025 · 9.96/10",
           desc: "Consistent Top 5 rank across 250+ students throughout undergraduate studies.",
-          color: "#3b82f6",
         },
         {
           num: "2",
           title: "Head of Networking at E-Cell & Podcast Co-Host",
           dur: "KC College",
           desc: "Led a 5-member networking team across speaker sessions and alumni outreach; co-curated and hosted the annual podcast series; Secretary of Outreach at IIT (NEC).",
-          color: "#f59e0b",
         },
         {
           num: "3",
           title: "Class Rep, Assistant Contingent Leader & Athletics Gold",
           dur: "BMS Dept",
           desc: "Represented class and co-led engagement for a 40-member BMS contingent; won KC College gold medals in shot put and discus.",
-          color: "#46d369",
         },
       ],
     },
@@ -217,9 +202,7 @@
       tags: ["Best Outgoing Student", "House Captain (200 Members)", "CBSE"],
       lenses: ["all"],
       url: "https://tochpunalur.com/",
-      links: [
-        { label: "tochpunalur.com ↗", href: "https://tochpunalur.com/" },
-      ],
+      links: [{ label: "tochpunalur.com ↗", href: "https://tochpunalur.com/" }],
       episodesHeading: "TOC-H · School Record",
       episodes: [
         {
@@ -227,52 +210,43 @@
           title: "Academics & Best Outgoing Student",
           dur: "2020 to 2022",
           desc: "CBSE XII (Science): 87% · CBSE X: 94.4% · Recognised as Best Outgoing Student.",
-          color: "#ef4444",
-        },
-        {
-          num: "2",
-          title: "House Captain · 200-Member House",
-          dur: "School Leadership",
-          desc: "Directed event plans and team representation across a 200-member school house.",
-          color: "#f59e0b",
         },
       ],
     },
 
     "edu-jhu": {
-      title: "Johns Hopkins University · Psychological First Aid",
+      title: "Johns Hopkins University · Psychological First Aid & RAPID",
       badge: "Certification · Aug 2024",
       year: "Aug 2024",
       org: "Johns Hopkins University",
       problem: "",
-      did: "Completed Psychological First Aid training focused on the RAPID model (Rapport, Assessment, Prioritization, Intervention, Disposition) for empathetic listening and workplace support.",
-      moved: "Applied active-listening principles directly to employee check-ins and people support.",
+      did: "Completed formal Psychological First Aid & RAPID Model training focused on active reflective listening, stabilization, and empathetic workplace support.",
+      moved: "Applied structured active-listening practices across employee relations check-ins and one-on-ones.",
       tags: ["Psychological First Aid", "RAPID Model", "Employee Support"],
       lenses: ["all", "hrbp"],
       url: "",
       links: [],
-      episodesHeading: "Johns Hopkins · Certification",
+      episodesHeading: "Certification Scope",
       episodes: [
         {
           num: "1",
-          title: "Psychological First Aid & RAPID Model",
+          title: "RAPID Model & Reflective Listening",
           dur: "Aug 2024",
-          desc: "Trained in structured compassionate listening and support triage.",
-          color: "#60a5fa",
+          desc: "Rapport, Assessment, Prioritisation, Intervention, and Disposition framework training.",
         },
       ],
     },
 
-    // PEOPLE ANALYTICS CARDS (NO DUPLICATED WORK STATS, NO SHARED EPISODES PER A4/C23/D5)
+    // PEOPLE ANALYTICS MODALS
     "goodfellows-funnel": {
       title: "Recruitment Funnel Intelligence (3 Dashboards)",
       badge: "Goodfellows · People Analytics",
-      year: "2025",
+      year: "2024 to 2025",
       org: "Goodfellows India",
-      problem: "Hiring generated interview notes at every step, but nobody could see which stages leaked candidates or which rejection reasons recurred.",
-      did: "Built 3 recruitment dashboards across her tenure (the first in her second week after joining, a mid-tenure iteration, and a final build at the end of 2025) to track application-to-offer stages and weight rejection reasons.",
-      moved: "Gave teams live pipeline visibility so bottlenecked stages could be fixed directly.",
-      tags: ["People Analytics", "3 Recruitment Dashboards", "Funnel Diagnostics"],
+      problem: "Interviews produced candidate notes at every stage, but leadership lacked visibility into stage drop-off ratios and rejection drivers.",
+      did: "Built 3 recruitment dashboards (first built in the 2nd week after joining, a mid-tenure update, and one at the end of 2025) to track funnel conversions and weight candidate rejection reasons.",
+      moved: "Replaced fragmented interview tracking with structured stage-conversion reporting.",
+      tags: ["Recruitment Analytics", "3 Dashboards", "Pipeline Diagnostics"],
       lenses: ["all", "analytics", "hrbp"],
       url: "",
       links: [],
@@ -281,12 +255,12 @@
     "goodfellows-retention": {
       title: "Engagement Initiative · Intern Journal & One-on-Ones",
       badge: "Goodfellows · Employee Relations",
-      year: "2025",
+      year: "2024 to 2025",
       org: "Goodfellows India",
-      problem: "Interns routinely exited when their fixed 6-month stints ended without structured space to voice concerns or feel connected.",
-      did: "Headed employee relations and co-ran a Goodfellows engagement initiative alongside the Head of HR combining a reflection journal for interns with regular one-on-ones.",
+      problem: "Intern cohorts were routinely churning at the end of fixed 6-month stints.",
+      did: "Headed employee relations and co-ran an engagement initiative with the Head of HR pairing regular one-on-ones with a structured reflection journal for interns.",
       moved: "Next year's dashboard showed 40% of interns due to leave after their 6-month internship chose to extend.",
-      tags: ["Employee Relations", "Engagement Initiative", "40% Intern Extension"],
+      tags: ["Employee Relations", "Engagement Initiative", "One-on-Ones"],
       lenses: ["all", "hrbp", "analytics"],
       url: "",
       links: [],
@@ -294,213 +268,192 @@
 
     "motivation-study": {
       title: "What Motivates Young Startup Talent",
-      badge: "KC College Research · 75 Respondents",
+      badge: "Primary Quantitative Research · KC College",
       year: "2025",
-      org: "KC College, HSNC University",
-      problem: "What keeps 18 to 35-year-old professionals engaged inside Mumbai startups?",
-      did: "Ran a 75-respondent mixed-method study in Mumbai startups combining Likert surveys, Pearson correlation (R = 0.5135 intrinsic vs R = 0.2891 extrinsic), multiple regression (R² = 26.37% intrinsic variance vs R² = 8.36% extrinsic, p < 0.00001; regression Ŷ = 0.51468 X₁ + 0.11808 X₂ + 1.18617), and coded open-ended responses (Recognition & Appreciation 51%, Career Growth 47%, Work-Life Balance 41%).",
-      moved: "Intrinsic motivation showed the stronger statistical association with engagement in this sample (association, not causality).",
-      tags: ["Research Design", "Regression Analysis", "N = 75 Study"],
-      lenses: ["all", "analytics"],
+      org: "KC College (Primary Research Study)",
+      problem: "Early startups often rely on guesswork around pay vs autonomy when trying to engage young professionals.",
+      did: "Designed and ran a 75-respondent study (aged 18 to 35 in Mumbai startups) using Likert surveys, Pearson correlation, multiple regression, and qualitative theme coding.",
+      moved: "Intrinsic motivation correlated strongly at R = 0.5135 (R² = 26.37%, p < 0.00001) vs extrinsic R = 0.2891 (R² = 8.36%); top qualitative themes were Recognition (51%), Career Growth (47%), and Work-Life Balance (41%).",
+      tags: ["People Analytics", "Linear Regression", "75 Respondents"],
+      lenses: ["all", "analytics", "hrbp"],
       url: "Ashwini_Pillai_75_Respondent_Study.pdf",
       links: [
         { label: "Read Full 92-Page Study PDF ↗", href: "Ashwini_Pillai_75_Respondent_Study.pdf" },
       ],
     },
 
-    // ORG DESIGN & SYSTEMS CARDS (MERGED & DEDUPLICATED PER B4/C9/D6)
+    // ORG DESIGN MODALS
     "think-school-org": {
       title: "Reporting Lines & Core HR Systems",
-      badge: "Think School · Org Design",
-      year: "2026",
+      badge: "Think School · Org Design & Systems",
+      year: "Jan to Apr 2026",
       org: "Think School",
-      problem: "In a fast-moving 15-member startup, roles evolved quickly and reporting lines needed clear structure.",
-      did: "Designed reporting lines across business teams, set up core HR operating policies and competency frameworks, and built structured skill-based review scorecards with founders.",
-      moved: "Established repeatable team design and people processes for the 15-person organisation.",
-      tags: ["Organisation Design", "Reporting Structures", "Core HR Systems"],
+      problem: "A fast-moving 15-member startup operated without formal reporting clarity or written competency and performance rubrics.",
+      did: "Worked alongside founders on team design, reporting lines, competency frameworks, skill-based candidate tests, and foundational HR workflows.",
+      moved: "Established clear reporting structures and repeatable HR systems across a 15-person team.",
+      tags: ["Org Design", "Reporting Lines", "Core HR Systems"],
       lenses: ["all", "org", "hrbp"],
       url: "",
       links: [],
     },
 
     "goodfellows-handbook": {
-      title: "Employee Handbook, KPI Frameworks, SOPs & Dashboards",
+      title: "Handbook, KPI Frameworks, SOPs & MIS Systems",
       badge: "Goodfellows · People Systems",
-      year: "2025",
+      year: "2024 to 2025",
       org: "Goodfellows India",
-      problem: "Multiple growing departments needed written people policies, standard operating procedures, fair review criteria, and workforce trackers.",
-      did: "Authored Goodfellows' staff handbook from scratch, set up HR policies, SOPs, KPI frameworks, performance review systems, team design frameworks, and HR MIS dashboards.",
-      moved: "Standardised people documentation, performance reviews, and workforce tracking across teams.",
-      tags: ["Staff Handbook", "KPI Frameworks", "HR Policies & SOPs", "MIS Dashboards"],
-      lenses: ["all", "org", "hrbp", "analytics"],
+      problem: "Consistent onboarding, performance expectations, and HR processes needed documented handbooks, SOPs, and structured tracking across teams.",
+      did: "Authored the staff handbook, HR policies, SOPs, KPI frameworks, review systems, HR MIS dashboards, and team design frameworks to standardise people operations.",
+      moved: "Delivered a unified people documentation and KPI review framework across departments.",
+      tags: ["Staff Handbook", "KPI Frameworks", "SOPs", "HR MIS Dashboards"],
+      lenses: ["all", "org", "hrbp"],
       url: "",
       links: [],
     },
 
-    // THINGS I'VE BUILT (SIDE BUILDS - NO HR NUMBERS PER D11)
+    // SIDE BUILDS
     "piece-by-piece": {
-      title: "Piece by Piece",
-      badge: "Things I've Built · Side Build",
+      title: "Piece by Piece · Collaborative Mystery Game",
+      badge: "Side Build · Live Game",
       year: "2026",
-      org: "Side Experiment",
-      problem: "Can a digital product make people put their phones down and actually talk to each other?",
-      did: "Designed a collaborative mystery game where face-to-face listening and conversation move the story forward.",
-      moved: "Shipped live online.",
-      tags: ["Product UX", "Gamification", "Collaboration"],
-      lenses: ["all", "org"],
+      org: "Live Interactive Build",
+      problem: "Built an asymmetric collaborative story experience where communication between players drives discovery.",
+      did: "Designed game mechanics, dialogue flow, and live interactive state.",
+      moved: "Shipped playable game live on AI Studio.",
+      tags: ["Game Design", "UX", "Interactive"],
+      lenses: ["all"],
       url: "https://piece-by-piece.ai.studio/",
       links: [{ label: "Play Piece by Piece ↗", href: "https://piece-by-piece.ai.studio/" }],
     },
 
     "nxt-ai": {
-      title: "NXT Interface",
-      badge: "Things I've Built · Side Build",
+      title: "NXT · Executive Intelligence Interface",
+      badge: "Side Build · Work in Progress",
       year: "2026",
-      org: "Side Experiment",
-      problem: "Testing how users can review signals and context in one calm interface.",
-      did: "Designed and shipped a live intelligence interface prototype.",
-      moved: "Live prototype actively evolving.",
-      tags: ["Product", "Interface Design", "Prototype"],
-      lenses: ["all", "analytics"],
+      org: "Product Experiment",
+      problem: "Exploring an executive workflow interface for sharper operational clarity.",
+      did: "Designed and shipped live interface iterations while continuing active improvements.",
+      moved: "Live web build evolving continuously at nxt-ai.me.",
+      tags: ["Product Build", "Work in Progress"],
+      lenses: ["all"],
       url: "https://nxt-ai.me/",
       links: [{ label: "Open nxt-ai.me ↗", href: "https://nxt-ai.me/" }],
     },
 
     "local-lens": {
-      title: "LocalLens India",
-      badge: "Things I've Built · Side Build",
+      title: "LocalLens India · Travel & Discovery Planner",
+      badge: "Side Build · Shipped",
       year: "2026",
-      org: "Side Experiment",
-      problem: "Generic travel guides miss local neighbourhoods and over-index on tourist traps.",
-      did: "Built a local-first trip planner featuring neighbourhood recommendations and custom routes.",
-      moved: "Shipped live online.",
-      tags: ["UX", "Travel Product", "No-Code"],
-      lenses: ["all", "org"],
+      org: "Web Product",
+      problem: "Built a cleaner local-first travel discovery interface spotlighting custom routes and lesser-known places.",
+      did: "Designed curated city flows and responsive itinerary cards.",
+      moved: "Shipped live web app at local-lens-india-me.lovable.app.",
+      tags: ["Product Design", "Travel", "Web App"],
+      lenses: ["all"],
       url: "https://local-lens-india-me.lovable.app/",
       links: [{ label: "Open LocalLens India ↗", href: "https://local-lens-india-me.lovable.app/" }],
     },
 
     "hros-better": {
-      title: "HROS for Better",
-      badge: "Things I've Built · Story Campaign",
+      title: "HROS for Better · Interactive Club Campaign",
+      badge: "Masters' Union · HROS Club",
       year: "2026",
       org: "Masters' Union HROS Club",
-      problem: "Standard campus campaign documents rarely get read end-to-end.",
-      did: "Built the HROS Club campaign as a scannable interactive web story.",
-      moved: "Published live alongside work as Founding Vice President, HROS Club.",
-      tags: ["Storytelling", "Leadership", "HR Community"],
+      problem: "Translating student-led HR & Organisation Strategy club initiatives into an interactive digital showcase.",
+      did: "Co-created and shipped the HROS for Better story campaign as Founding Vice President.",
+      moved: "Live interactive showcase at hros4better.lovable.app.",
+      tags: ["Community", "Founding VP", "Interactive Story"],
       lenses: ["all", "hrbp"],
       url: "https://hros4better.lovable.app/",
       links: [{ label: "Open HROS for Better ↗", href: "https://hros4better.lovable.app/" }],
     },
 
-    // BEYOND WORK (PURE LIFE OUTSIDE WORK - NO WORK/CAMPUS DUPLICATION PER B11-B13/D12)
-    "beyond-running": {
-      title: "Sports & Athletics · Wesness 5K & State Medals",
-      badge: "Beyond Work · Sports",
-      year: "Athletics",
-      org: "Sports & Endurance",
+    // BEYOND WORK
+    "beyond-stage": {
+      title: "Public Speaking & Live Hosting",
+      badge: "Beyond Work · Stage",
+      year: "Ongoing",
+      org: "Stage & Events",
       problem: "",
-      did: "Finished the Wesness 5K run; won school-level district and state medals in shot put and discus; represented Kollam district in Kerala State Sub-Junior Netball; served as school basketball team Vice Captain; and won KC College gold medals in shot put and discus.",
-      moved: "",
-      tags: ["Wesness 5K", "Shot Put & Discus", "State Netball", "Team Captain"],
+      did: "Live event hosting, panel moderation, and structured public speaking on campus and stage events.",
+      moved: "Comfortable leading rooms clearly without scripts.",
+      tags: ["Public Speaking", "Hosting", "Moderation"],
       lenses: ["all"],
+      img: "assets/me/candid-3-stage.jpg",
       url: "",
       links: [],
+    },
+
+    "beyond-running": {
+      title: "Wesness 5K & Athletics",
+      badge: "Beyond Work · Sports",
+      year: "School & College",
+      org: "Sports & Endurance",
+      problem: "",
+      did: "Completed the Wesness 5K run alongside years of competitive athletics: school district and state shot put & discus medals, Kerala State Sub-Junior Netball championship, school basketball Vice Captain, and KC College gold medals in shot put and discus.",
+      moved: "Consistent endurance training and team sport discipline.",
+      tags: ["Wesness 5K", "Shot Put & Discus Gold", "Netball & Basketball"],
+      lenses: ["all"],
       img: "assets/me/candid-1-running.jpg",
+      url: "",
+      links: [],
     },
 
     "beyond-dance": {
-      title: "Kala · Dance & Acting",
-      badge: "Beyond Work · Performing Arts",
-      year: "Performing Arts",
+      title: "Kala · Classical Dance & Stage Craft",
+      badge: "Beyond Work · Arts",
+      year: "Ongoing",
       org: "Bharatanatyam & Theatre",
       problem: "",
-      did: "Trained and performed Bharatanatyam on stage alongside acting and earning school and college cultural awards.",
-      moved: "",
+      did: "Dedicated years to Bharatanatyam classical dance training, live stage choreography, acting, and cultural showcases.",
+      moved: "Sustained artistic discipline across classical dance and theatre.",
       tags: ["Bharatanatyam", "Acting", "Cultural Awards"],
       lenses: ["all"],
-      url: "",
-      links: [],
       img: "assets/me/candid-2-bharatanatyam.jpg",
-    },
-
-    "beyond-stage": {
-      title: "Public Speaking & Hosting",
-      badge: "Beyond Work · Stage",
-      year: "Speaking",
-      org: "Stage & Events",
-      problem: "",
-      did: "Spoke at live events and moderated conversations on stage (undergraduate E-Cell and IIT outreach roles live on the KC College card).",
-      moved: "",
-      tags: ["Public Speaking", "Stage Hosting"],
-      lenses: ["all"],
       url: "",
       links: [],
-      img: "assets/me/candid-3-stage.jpg",
     },
   };
 
-  // 2. Track Switching ("HR" vs "HR Generalist") + Preserved 4 Filter Chips
+  // 2. Profile Gate, Track Ordering & Hub Tab Switching
   const gate = document.getElementById("profileGate");
   const heroModeBadge = document.getElementById("heroModeBadge");
-  const heroSynopsis = document.getElementById("heroSynopsis");
   const heroFocusPill = document.getElementById("heroFocusPill");
+  const heroSynopsis = document.getElementById("heroSynopsis");
   const navAvatar = document.getElementById("navAvatar");
-  const catalogRows = document.getElementById("catalogRows");
 
-  const ROW_ORDERS = {
-    hr: [
-      "rowTop5",
-      "rowAnalytics",
-      "rowOrgStructuring",
-      "rowEducation",
-      "rowProblems",
-      "rowInitiatives",
-      "rowProjects",
-      "rowHowIWork",
-      "rowThingsBuilt",
-      "culture-row",
-      "rowQA",
-      "rowBeyondWork",
-      "rowConnect",
-    ],
-    generalist: [
-      "rowOrgStructuring",
-      "rowProjects",
-      "rowThingsBuilt",
-      "rowTop5",
-      "rowAnalytics",
-      "rowEducation",
-      "rowProblems",
-      "rowInitiatives",
-      "rowHowIWork",
-      "culture-row",
-      "rowQA",
-      "rowBeyondWork",
-      "rowConnect",
-    ],
-  };
+  const hubTabs = document.querySelectorAll("[data-hub-tab]");
+  const hubPanels = document.querySelectorAll(".hub-panel");
+
+  function setHubTab(name) {
+    hubTabs.forEach((btn) => {
+      const active = btn.getAttribute("data-hub-tab") === name;
+      btn.classList.toggle("is-active", active);
+      btn.setAttribute("aria-selected", String(active));
+    });
+    hubPanels.forEach((panel) => {
+      panel.classList.toggle("is-active", panel.id === "hub-" + name);
+    });
+  }
+
+  hubTabs.forEach((btn) => {
+    btn.addEventListener("click", () => setHubTab(btn.getAttribute("data-hub-tab")));
+  });
 
   let currentMode = "hr";
   let currentLens = "all";
 
   function selectMode(mode) {
     currentMode = mode === "generalist" ? "generalist" : "hr";
-    const order = ROW_ORDERS[currentMode];
 
-    if (catalogRows) {
-      order.forEach((id) => {
-        const el = document.getElementById(id);
-        if (el) catalogRows.appendChild(el);
-      });
-    }
+    // HR Generalist opens Org Design & Systems first; HR opens Top 5 Releases
+    setHubTab(currentMode === "generalist" ? "org" : "releases");
 
     if (heroModeBadge) {
       heroModeBadge.textContent = currentMode === "generalist" ? "Track: HR Generalist" : "Track: HR";
     }
     if (navAvatar) {
-      navAvatar.className = "mini-avatar " + (currentMode === "generalist" ? "gate-avatar--amber" : "gate-avatar--red");
+      navAvatar.className = "mini-avatar " + (currentMode === "generalist" ? "mini-avatar--gen" : "mini-avatar--hr");
     }
 
     document.querySelectorAll(".mode-chip[data-select-mode]").forEach((btn) => {
@@ -508,14 +461,13 @@
     });
 
     if (gate) gate.classList.add("is-hidden");
-    showToast(currentMode === "generalist" ? "Track switched: HR Generalist" : "Track switched: HR");
+    showToast(currentMode === "generalist" ? "Track: HR Generalist" : "Track: HR");
   }
 
   document.querySelectorAll("[data-select-mode]").forEach((btn) => {
     btn.addEventListener("click", () => selectMode(btn.getAttribute("data-select-mode")));
   });
 
-  // One-line lens descriptions with ZERO restated numbers (per B17)
   const LENS_STYLES = {
     all: {
       pill: "All Experience",
@@ -545,14 +497,17 @@
     if (heroSynopsis) heroSynopsis.textContent = cfg.synopsis;
     if (heroFocusPill) heroFocusPill.textContent = cfg.pill;
 
+    if (currentLens === "analytics") setHubTab("analytics");
+    else if (currentLens === "org") setHubTab("org");
+
     document.querySelectorAll("[data-lens-chip]").forEach((chip) => {
       chip.classList.toggle("is-active", chip.getAttribute("data-lens-chip") === currentLens);
     });
 
-    document.querySelectorAll(".nf-card[data-show]").forEach((card) => {
+    document.querySelectorAll(".card[data-show]").forEach((card) => {
       const s = TITLES[card.getAttribute("data-show")];
       if (!s) return;
-      card.style.opacity = currentLens === "all" || s.lenses.includes(currentLens) ? "1" : "0.42";
+      card.style.opacity = currentLens === "all" || s.lenses.includes(currentLens) ? "1" : "0.4";
     });
   }
 
@@ -560,7 +515,7 @@
     chip.addEventListener("click", () => applyLensFilter(chip.getAttribute("data-lens-chip")));
   });
 
-  // 3. Header Scroll + Tabs + Home Wordmark Return + Search + Jump-to Dropdown
+  // 3. Header Scroll + Tabs + Home Wordmark Return + Search + Jump Menu
   const header = document.getElementById("nfHeader");
   window.addEventListener(
     "scroll",
@@ -581,6 +536,9 @@
     document.body.classList.remove("quick-mode");
     navTabs.forEach((t) => t.classList.toggle("is-active", t.getAttribute("data-nav-tab") === target));
 
+    if (target === "analytics") setHubTab("analytics");
+    else if (target === "hr" && currentMode === "generalist") setHubTab("org");
+
     rows.forEach((row) => {
       const tabs = (row.getAttribute("data-row-tab") || "").split(" ");
       if (target === "home") {
@@ -598,11 +556,11 @@
     tab.addEventListener("click", () => {
       const target = tab.getAttribute("data-nav-tab");
       setNavTab(target);
-      window.scrollTo({ top: target === "home" ? 0 : 460, behavior: RM ? "auto" : "smooth" });
+      window.scrollTo({ top: target === "home" ? 0 : 420, behavior: RM ? "auto" : "smooth" });
     });
   });
 
-  // Clicking "ASHWINI" in top-left acts like a "Back to Portfolio View" / Home button
+  // Top-left "ASHWINI" acts as "Back to Portfolio View" / Home reset button
   const wordmark = document.querySelector(".nf-wordmark");
   if (wordmark) {
     wordmark.addEventListener("click", (e) => {
@@ -622,9 +580,9 @@
     });
   }
 
-  // Search box
   if (searchToggleBtn && searchWrap && searchInput) {
-    searchToggleBtn.addEventListener("click", () => {
+    searchToggleBtn.addEventListener("click", (e) => {
+      e.stopPropagation();
       const open = searchWrap.classList.toggle("is-open");
       if (open) searchInput.focus();
       else {
@@ -632,23 +590,30 @@
         filterBySearch("");
       }
     });
-    searchInput.addEventListener("input", () => filterBySearch(searchInput.value.trim().toLowerCase()));
+    searchInput.addEventListener("input", () => filterBySearch(searchInput.value));
   }
 
   function filterBySearch(q) {
-    document.querySelectorAll(".nf-card[data-show]").forEach((card) => {
-      const s = TITLES[card.getAttribute("data-show")];
-      if (!s) return;
-      const hay = `${s.title} ${s.org} ${s.badge} ${s.tags.join(" ")} ${s.did}`.toLowerCase();
-      card.classList.toggle("is-filtered-out", Boolean(q) && !hay.includes(q));
+    const query = q.trim().toLowerCase();
+    document.querySelectorAll(".card[data-show]").forEach((card) => {
+      if (!query) {
+        card.classList.remove("is-filtered-out");
+        return;
+      }
+      const key = card.getAttribute("data-show");
+      const s = TITLES[key];
+      const hay = s
+        ? `${s.title} ${s.badge} ${s.org} ${s.did} ${s.tags.join(" ")}`.toLowerCase()
+        : card.textContent.toLowerCase();
+      card.classList.toggle("is-filtered-out", !hay.includes(query));
     });
   }
 
-  // Dropdowns ("Jump to" + Profile options)
   const notifBtn = document.getElementById("notifBtn");
   const notifMenu = document.getElementById("notifMenu");
   const profileMenuBtn = document.getElementById("profileMenuBtn");
   const profileMenu = document.getElementById("profileMenu");
+  const switchProfileBtn = document.getElementById("switchProfileBtn");
 
   if (notifBtn && notifMenu) {
     notifBtn.addEventListener("click", (e) => {
@@ -664,39 +629,48 @@
       profileMenu.classList.toggle("is-open");
     });
   }
+  if (switchProfileBtn && gate) {
+    switchProfileBtn.addEventListener("click", () => {
+      profileMenu.classList.remove("is-open");
+      document.body.classList.remove("quick-mode");
+      gate.classList.remove("is-hidden");
+    });
+  }
+
+  document.querySelectorAll("[data-jump-target]").forEach((btn) => {
+    btn.addEventListener("click", () => {
+      const targetId = btn.getAttribute("data-jump-target");
+      if (notifMenu) notifMenu.classList.remove("is-open");
+      setNavTab("home");
+      const el = document.getElementById(targetId);
+      if (el) el.scrollIntoView({ behavior: RM ? "auto" : "smooth", block: "start" });
+    });
+  });
+
   document.addEventListener("click", () => {
     if (notifMenu) notifMenu.classList.remove("is-open");
     if (profileMenu) profileMenu.classList.remove("is-open");
   });
 
-  document.querySelectorAll("[data-jump-target]").forEach((btn) => {
-    btn.addEventListener("click", () => {
-      const targetId = btn.getAttribute("data-jump-target");
-      setNavTab("home");
-      if (notifMenu) notifMenu.classList.remove("is-open");
-      const targetEl = document.getElementById(targetId);
-      if (targetEl) targetEl.scrollIntoView({ behavior: RM ? "auto" : "smooth", block: "start" });
-    });
-  });
-
-  const switchProfileBtn = document.getElementById("switchProfileBtn");
-  if (switchProfileBtn && gate) {
-    switchProfileBtn.addEventListener("click", () => gate.classList.remove("is-hidden"));
-  }
-
-  // Quick 60-Second CV Mode
-  function setQuickMode(on) {
-    document.body.classList.toggle("quick-mode", on);
+  // Quick 60-Second CV toggle
+  function openQuickCv() {
     if (gate) gate.classList.add("is-hidden");
-    window.scrollTo({ top: 0, behavior: RM ? "auto" : "smooth" });
+    if (profileMenu) profileMenu.classList.remove("is-open");
+    document.body.classList.add("quick-mode");
+    window.scrollTo({ top: 0, behavior: "auto" });
   }
-  document.querySelectorAll("[data-quick-cv]").forEach((b) => {
-    b.addEventListener("click", () => setQuickMode(true));
-  });
-  const backToNetflixBtn = document.getElementById("backToNetflixBtn");
-  if (backToNetflixBtn) backToNetflixBtn.addEventListener("click", () => setQuickMode(false));
 
-  // 4. My List & Reactions
+  document.querySelectorAll("[data-quick-cv]").forEach((b) => b.addEventListener("click", openQuickCv));
+
+  const backBtn = document.getElementById("backToNetflixBtn");
+  if (backBtn) {
+    backBtn.addEventListener("click", () => {
+      document.body.classList.remove("quick-mode");
+      window.scrollTo({ top: 0, behavior: "auto" });
+    });
+  }
+
+  // 4. My Shortlist & Reactions
   const shortlist = new Set();
   const liked = new Set();
   const myListTrack = document.getElementById("myListTrack");
@@ -708,7 +682,7 @@
     toastEl.textContent = msg;
     toastEl.classList.add("is-shown");
     clearTimeout(toastTimer);
-    toastTimer = setTimeout(() => toastEl.classList.remove("is-shown"), 2000);
+    toastTimer = setTimeout(() => toastEl.classList.remove("is-shown"), 2200);
   }
 
   function renderMyList() {
@@ -718,24 +692,17 @@
       const s = TITLES[id];
       if (!s) return;
       const el = document.createElement("article");
-      el.className = "nf-card";
-      el.setAttribute("data-show", id);
+      el.className = "card";
+      el.setAttribute("data-open-modal", id);
       el.innerHTML = `
-        <div class="card-thumb art-mu">
-          <div class="card-top-row"><span class="live-tag">${s.org}</span></div>
-          <div class="card-poster-title">
-            <div class="card-poster-kicker">${s.badge}</div>
-            <div class="card-poster-name">${s.title}</div>
-          </div>
+        <div class="card-body">
+          <span class="card-subtitle">${s.org}</span>
+          <h3 class="card-title">${s.title}</h3>
+          <p class="card-copy">${s.did}</p>
         </div>
-        <div class="card-meta">
-          <div class="card-actions">
-            <div class="card-left-btns">
-              <button class="nf-circle nf-circle--play" type="button" data-open-modal="${id}" aria-label="Open details">▶</button>
-              <button class="nf-circle is-on" type="button" data-list-toggle="${id}" aria-label="Remove from My List">✓</button>
-            </div>
-            <button class="nf-circle" type="button" data-open-modal="${id}" aria-label="More Info">⌄</button>
-          </div>
+        <div class="card-foot">
+          <span class="card-foot-cta">Open details →</span>
+          <button class="icon-circle is-on" type="button" data-list-toggle="${id}" aria-label="Remove from My List">✓</button>
         </div>
       `;
       myListTrack.appendChild(el);
@@ -765,7 +732,7 @@
         showToast("Removed from My List");
       } else {
         shortlist.add(id);
-        showToast("Added to My List: " + (s ? s.title : "Item"));
+        showToast("Saved: " + (s ? s.title : "Item"));
       }
       renderMyList();
       return;
@@ -795,7 +762,7 @@
     }
   });
 
-  // 5. Isolated "More Info" Modal (Only Work & Education show own sub-items; empty fields hidden)
+  // 5. Isolated Modal
   const infoModal = document.getElementById("infoModal");
   const closeInfoBtn = document.getElementById("closeInfoBtn");
   const mTitle = document.getElementById("mTitle");
@@ -831,13 +798,12 @@
     seasonEpisodes.innerHTML = s.episodes
       .map(
         (ep) => `
-      <div class="episode-row">
-        <div class="ep-num">${ep.num}</div>
-        <div class="ep-thumb" style="background:linear-gradient(135deg, ${ep.color}55, #1a1412)">EP ${ep.num}</div>
-        <div>
-          <div class="ep-meta"><span>${ep.title}</span><span style="color:var(--nf-muted);font-weight:500">${ep.dur}</span></div>
-          <p class="ep-desc">${ep.desc}</p>
+      <div class="episode-item">
+        <div style="display:flex;justify-content:space-between;gap:12px;font-weight:600;font-size:13.5px;margin-bottom:4px">
+          <span>${ep.num}. ${ep.title}</span>
+          <span style="color:var(--text-muted);font-weight:500">${ep.dur}</span>
         </div>
+        <p style="margin:0;font-size:13px;color:var(--text-secondary)">${ep.desc}</p>
       </div>`
       )
       .join("");
@@ -891,7 +857,7 @@
         mExtraLinks.innerHTML = secondaryLinks
           .map(
             (lnk) =>
-              `<a class="card-ref-link" href="${lnk.href}" target="_blank" rel="noopener noreferrer">${lnk.label}</a>`
+              `<a class="inline-link" href="${lnk.href}" target="_blank" rel="noopener noreferrer">${lnk.label}</a>`
           )
           .join("");
         mExtraLinks.style.display = "flex";
@@ -903,6 +869,7 @@
 
     if (mListBtn) mListBtn.textContent = shortlist.has(id) ? "✓" : "+";
     renderOwnedEpisodes(s);
+
     infoModal.classList.add("is-open");
     infoModal.setAttribute("aria-hidden", "false");
     closeInfoBtn.focus();
@@ -915,12 +882,18 @@
   }
 
   if (mListBtn) {
-    mListBtn.addEventListener("click", () => {
+    mListBtn.addEventListener("click", (e) => {
+      e.stopPropagation();
       if (!activeModalId) return;
-      if (shortlist.has(activeModalId)) shortlist.delete(activeModalId);
-      else shortlist.add(activeModalId);
-      mListBtn.textContent = shortlist.has(activeModalId) ? "✓" : "+";
+      if (shortlist.has(activeModalId)) {
+        shortlist.delete(activeModalId);
+        showToast("Removed from My List");
+      } else {
+        shortlist.add(activeModalId);
+        showToast("Added to My List");
+      }
       renderMyList();
+      mListBtn.textContent = shortlist.has(activeModalId) ? "✓" : "+";
     });
   }
 
@@ -931,33 +904,33 @@
     });
   }
 
-  // 6. Reel Player ("Play 60s Reel" & "My video" - exact confirmed figures per B20/D13)
+  // 6. Reel Player
   const REEL = [
     {
-      ep: "Episode 1 of 4 · Think School",
-      title: "Talent Pipeline & Core HR Systems",
-      body: "Screened 250+ profiles across 6+ business functions, conducted 50+ interviews, and shortlisted 25 finalists in 4 months while setting up core HR systems and reporting lines for a 15-member startup.",
+      ep: "Episode 1 of 4 · About Me & Think School",
+      title: "0-to-1 Hiring & Systems at Think School",
+      body: "250+ profiles screened across 6+ business functions, 50+ interviews, and 25 finalists shortlisted in 4 months via skill-based tests, alongside building core HR systems and reporting lines for a 15-member startup.",
       img: "assets/me/headshot.jpg",
       pct: 25,
     },
     {
       ep: "Episode 2 of 4 · Goodfellows India",
-      title: "45 to 75+ Staff & 40% Intern Extensions",
-      body: "Supported 67% workforce growth across 9 departments, built 3 recruitment dashboards, co-ran an intern journal and one-on-ones engagement initiative where 40% of interns due to leave after their 6-month stint chose to extend, and won Goodfellow of the Month.",
+      title: "45 to 75+ Staff & Engagement Initiative",
+      body: "HR Executive (Apr to Dec 2025): supported 67% growth across 9 departments, 25 weekly interviews, 15 to 30 monthly onboardings, staff handbooks, KPIs, and SOPs. Next year's dashboard showed 40% of interns due to leave after their 6-month stint chose to extend.",
       img: "assets/me/candid-3-stage.jpg",
       pct: 50,
     },
     {
       ep: "Episode 3 of 4 · Analytics & Research",
-      title: "75-Person Study & 95.43% ISB Analytics",
-      body: "Mixed-method study of 75 young startup professionals in Mumbai showing intrinsic motivation had the stronger association with engagement (R = 0.5135 vs R = 0.2891), alongside a 95.43% score in ISB Applied Business Analytics.",
-      img: "assets/me/candid-2-bharatanatyam.jpg",
+      title: "ISB Analytics & 75-Respondent Study",
+      body: "3 recruitment dashboards built at Goodfellows (2nd week after joining, mid-tenure, and end of 2025), ISB Applied Business Analytics (95.43%), and KC College 75-respondent research (R = 0.5135 intrinsic vs R = 0.2891 extrinsic).",
+      img: "assets/me/headshot.jpg",
       pct: 75,
     },
     {
       ep: "Episode 4 of 4 · Beyond Work",
-      title: "Public Speaking, Sports & Kala",
-      body: "Wesness 5K finisher, school district/state shot put and discus medals, Kerala State Sub-Junior Netball, KC College athletics gold, live stage hosting, and Bharatanatyam.",
+      title: "Stage, Athletics & Kala",
+      body: "Founding VP of the Masters' Union HROS Club alongside Wesness 5K finishing, school/college athletics gold, live stage hosting, and Bharatanatyam.",
       img: "assets/me/candid-1-running.jpg",
       pct: 100,
     },
@@ -1024,7 +997,7 @@
     });
   }
 
-  // 7. Panel Q&A Episodes (Consistent with owning cards per B20/D13)
+  // 7. Panel Q&A
   const QA_ANSWERS = {
     ep1: "The work found me before the title did. At Think School I helped set up core HR systems and reporting lines for a 15-member startup. At Goodfellows I built 3 recruitment dashboards and authored the employee handbook, KPI frameworks, and SOPs myself. Masters' Union is me matching the degree to the work I already do.",
     ep2: "At Goodfellows, hiring produced interview notes at every step, but nobody knew where good candidates dropped out. I built 3 recruitment dashboards to map stage conversions and weight rejection reasons, and co-ran an intern reflection journal and one-on-ones initiative with the Head of HR where 40% of interns due to leave after their 6-month stint chose to extend.",
