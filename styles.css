@@ -3121,9 +3121,9 @@ html.motion .beyond-shot:hover img {
 
 /* the philosophy panel carries its own measure, so the two columns end together */
 #how .panel--prose p {
-  font-size: 14px;
-  line-height: 1.72;
-  margin-bottom: 14px;
+  font-size: 14.5px;
+  line-height: 1.8;
+  margin-bottom: 16px;
 }
 
 @media (max-width: 1024px) {
