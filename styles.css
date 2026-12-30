@@ -3062,15 +3062,45 @@ html.hero-contain .hero-sound {
   margin: 0 0 14px;
 }
 
+/* the row is built from the bucket's own count, so every bucket fills the width */
 .beyond-grid {
-  columns: 3 220px;
-  column-gap: 14px;
+  display: grid;
+  gap: 14px;
+  align-items: stretch;
 }
 
+.beyond-grid[data-count="2"] { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.beyond-grid[data-count="3"] { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+.beyond-grid[data-count="4"] { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+.beyond-grid[data-count="5"] { grid-template-columns: repeat(5, minmax(0, 1fr)); }
+
+.beyond-grid[data-count="1"] { grid-template-columns: minmax(0, 1fr); }
+
 .beyond-grid .beyond-shot {
-  break-inside: avoid;
-  margin: 0 0 14px;
+  margin: 0;
   width: 100%;
+  aspect-ratio: 4 / 5;
+}
+
+.beyond-grid .beyond-shot-open,
+.beyond-grid .beyond-shot img {
+  height: 100%;
+}
+
+.beyond-grid .beyond-shot img {
+  object-fit: cover;
+  object-position: 50% 38%;
+}
+
+/* a bucket with one picture: a full width still, held whole rather than cropped to a slice */
+.beyond-grid[data-count="1"] .beyond-shot {
+  aspect-ratio: auto;
+  height: clamp(300px, 33vw, 460px);
+}
+
+.beyond-grid[data-count="1"] .beyond-shot img {
+  object-fit: contain;
+  background: #0d0d0d;
 }
 
 @media (max-width: 899px) {
@@ -3079,12 +3109,17 @@ html.hero-contain .hero-sound {
   }
 
   .beyond-grid {
-    columns: 2 130px;
-    column-gap: 10px;
+    gap: 10px;
   }
 
-  .beyond-grid .beyond-shot {
-    margin-bottom: 10px;
+  .beyond-grid[data-count="3"],
+  .beyond-grid[data-count="4"],
+  .beyond-grid[data-count="5"] {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .beyond-grid[data-count="1"] .beyond-shot {
+    height: clamp(260px, 62vw, 380px);
   }
 }
 
