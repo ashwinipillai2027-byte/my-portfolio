@@ -3133,3 +3133,14 @@ html.motion .beyond-shot:hover img {
     margin-bottom: 10px;
   }
 }
+
+/* no video behind the text on a phone, so no sound control either */
+@media (max-width: 899px) {
+  .hero-sound {
+    display: none;
+  }
+
+  html.hero-contain .hero-frame .hero-sound {
+    display: inline-flex;
+  }
+}
