@@ -2149,10 +2149,14 @@ section[id],
   margin-top: 12px;
 }
 
+/* these are portrait photographs, so the strip shows them as portrait photographs:
+   a fixed 4:5 band with the crop chosen, rather than a square that clips whatever
+   falls below the fold */
 .edu-photos img {
   width: 100%;
-  aspect-ratio: 1;
+  aspect-ratio: 4 / 5;
   object-fit: cover;
+  object-position: 50% 38%;
   border-radius: 6px;
   display: block;
   background: #101010;
