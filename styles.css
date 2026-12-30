@@ -2195,17 +2195,33 @@ section[id],
 .beyond-grid {
   display: grid;
   gap: 18px;
-  grid-template-columns: repeat(auto-fill, minmax(230px, 1fr));
+  grid-template-columns: 1fr;
+}
+
+@media (min-width: 620px) {
+  .beyond-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (min-width: 1000px) {
+  .beyond-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+
+.beyond-card--line {
+  grid-column: 1 / -1;
+}
+
+.beyond-card--line .beyond-body p {
+  max-width: 72ch;
 }
 
 .beyond-card {
   display: flex;
   flex-direction: column;
   min-width: 0;
-}
-
-.beyond-card--text {
-  justify-content: flex-end;
 }
 
 @media (min-width: 620px) {

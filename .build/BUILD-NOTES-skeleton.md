@@ -163,3 +163,18 @@ Four of the 39 pictures from her Telegram batches: drums (`beyond-drums.jpg`), t
 ### Print
 
 Three pages: hero and the three company cards, then the functions, then education and how I work. Companies print before functions. Letters and the Beyond work section are left out of print, and the contact line prints where the nav was.
+
+## Photos deliberately kept out of the site (do not restore)
+
+These files were removed from `assets/` and are not referenced by any page. They are still in git
+history and a copy is held outside the repo. Her standing rule: no client, senior or family faces on
+anything that could go public.
+
+- `goodfellows-01.jpg` to `goodfellows-07.jpg` - Ashwini with elderly companionship clients at
+  Goodfellows. Were left over from a companionship strip that was dropped. Never put these on a
+  deployable page.
+- `beyond-at-home.jpg`, `beyond-festival.jpg` - family and home photos.
+- `candid-3-stage.jpg` - unused stage shot, superseded by `beyond-theatre.jpg`.
+
+If a Goodfellows photo is ever needed on the page, it has to be an office, sign or team shot with no
+clients in frame, and it gets added deliberately with her say so.
