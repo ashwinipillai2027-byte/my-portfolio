@@ -2169,37 +2169,57 @@ section[id],
 
 /* beyond work */
 
+.beyond-group + .beyond-group {
+  margin-top: 30px;
+}
+
+.beyond-group-label {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  font-family: var(--font-display);
+  font-size: 17px;
+  font-weight: 400;
+  letter-spacing: 0.08em;
+  color: #ededed;
+  margin: 0 0 12px;
+}
+
+.beyond-group-label::after {
+  content: "";
+  flex: 1 1 auto;
+  height: 1px;
+  background: linear-gradient(90deg, #262626, rgba(38, 38, 38, 0));
+}
+
 .beyond-grid {
   display: grid;
-  gap: 12px;
-  grid-template-columns: 1fr;
-}
-
-@media (min-width: 620px) {
-  .beyond-grid {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-  }
-}
-
-@media (min-width: 1000px) {
-  .beyond-grid {
-    grid-template-columns: repeat(3, minmax(0, 1fr));
-  }
+  gap: 18px;
+  grid-template-columns: repeat(auto-fill, minmax(230px, 1fr));
 }
 
 .beyond-card {
-  background: var(--surface);
-  border: 1px solid #232323;
-  border-radius: 8px;
-  overflow: hidden;
   display: flex;
   flex-direction: column;
+  min-width: 0;
+}
+
+.beyond-card--text {
+  justify-content: flex-end;
+}
+
+@media (min-width: 620px) {
+  .beyond-card--wide {
+    grid-column: span 2;
+  }
 }
 
 .beyond-art {
   position: relative;
   aspect-ratio: 4 / 3;
   background: #101010;
+  border-radius: 6px;
+  overflow: hidden;
 }
 
 .beyond-art img {
@@ -2226,7 +2246,7 @@ section[id],
 }
 
 .beyond-body {
-  padding: 12px 14px 15px;
+  padding: 10px 2px 0;
 }
 
 .beyond-body h3 {
