@@ -803,130 +803,84 @@
       </section>
 
       <!-- BEYOND WORK -->
+      <!-- No categories, no captions: the photos carry themselves. One paragraph at the top,
+           and its wording is hers, so the slot below is not to be filled with copy of our own. -->
       <section class="row row--wide" id="beyond" data-row="beyond">
         <div class="wrap">
           <div class="row-head">
             <h2>Beyond work</h2>
-            <span class="row-sub">Dance, theatre, music, sport, and a microphone</span>
           </div>
 
+          <!-- SLOT: the section paragraph. Awaiting her approved wording; swap this text for it. -->
           <p class="section-lead">
             The rest of it: what I do when the laptop is shut, and the things I was doing long before
             I knew I wanted to work with people for a living.
           </p>
 
-          <div class="beyond-groups">
-            <section class="beyond-group">
-              <h3 class="beyond-group-label">Drama, Dance and Music</h3>
-              <div class="beyond-grid">
-                <article class="beyond-card">
-                  <div class="beyond-art">
-                    <img src="assets/me/candid-2-bharatanatyam.jpg" alt="Ashwini performing Bharatanatyam" />
-                  </div>
-                  <div class="beyond-body">
-                    <h3>Bharatanatyam</h3>
-                    <p>
-                      Years of training and stage performance. It is the earliest place I learned that preparation is what lets you be present in front of people.
-                    </p>
-                  </div>
-                </article>
-                <article class="beyond-card">
-                  <div class="beyond-art">
-                    <img src="assets/me/beyond-theatre.jpg" alt="Ashwini on stage at Carpe Diem, the inter-departmental fest, in January 2023" />
-                  </div>
-                  <div class="beyond-body">
-                    <h3>Theatre</h3>
-                    <p>
-                      Dance and drama under Kala at KC College, on stage and backstage. The photo is from Carpe Diem, the inter-departmental fest, in January 2023.
-                    </p>
-                  </div>
-                </article>
-                <article class="beyond-card">
-                  <div class="beyond-art">
-                    <img src="assets/me/beyond-drums.jpg" alt="Ashwini at the drum kit in the music room" />
-                  </div>
-                  <div class="beyond-body">
-                    <h3>Drums and cajon</h3>
-                    <p>
-                      I play the drums and the cajon, badly enough to be fun and often enough to keep at it.
-                    </p>
-                  </div>
-                </article>
-              </div>
-            </section>
-            <section class="beyond-group">
-              <h3 class="beyond-group-label">Sports</h3>
-              <div class="beyond-grid">
-                <article class="beyond-card">
-                  <div class="beyond-art">
-                    <img src="assets/me/candid-1-running.jpg" alt="Ashwini at the Wesness 5K finish with her medal" />
-                  </div>
-                  <div class="beyond-body">
-                    <h3>The 5K</h3>
-                    <p>
-                      Wesness 5K finish. Not fast, but finished, medal and all.
-                    </p>
-                  </div>
-                </article>
-                <article class="beyond-card">
-                  <div class="beyond-art">
-                    <div class="pair">
-                      <img src="assets/me/beyond-podium.jpg" alt="Ashwini on the podium at the HSNC University athletics meet with her medal" />
-                      <img src="assets/me/beyond-shotput-medals.jpg" alt="Ashwini holding two gold medals and her HSNC University athletics certificate" />
-                    </div>
-                  </div>
-                  <div class="beyond-body">
-                    <h3>Shot put and discus</h3>
-                    <p>
-                      Gold in shot put and discus at KC College, with district and state medals before that.
-                    </p>
-                  </div>
-                </article>
-                <article class="beyond-card">
-                  <div class="beyond-art">
-                    <img src="assets/me/beyond-fraternity-football.jpg" alt="The Meta Fraternity team with the fraternity banner on the turf" />
-                  </div>
-                  <div class="beyond-body">
-                    <h3>Fraternity sport</h3>
-                    <p>
-                      Team sport with my fraternity at Masters' Union.
-                    </p>
-                  </div>
-                </article>
-                <article class="beyond-card beyond-card--line">
-                  <div class="beyond-body">
-                    <h3>Netball and basketball</h3>
-                    <p>
-                      Represented Kollam district in Kerala State Sub-Junior Netball, and served as vice captain of my school basketball team.
-                    </p>
-                  </div>
-                </article>
-              </div>
-            </section>
-            <section class="beyond-group">
-              <h3 class="beyond-group-label">Speaking</h3>
-              <div class="beyond-grid">
-                <article class="beyond-card beyond-card--wide">
-                  <div class="beyond-art">
-                    <div class="pair">
-                      <img src="assets/me/beyond-onam-mic.jpg" alt="Ashwini compering the Onam celebration on stage with a microphone" />
-                      <img
-                        src="assets/me/beyond-mu-classroom.jpg"
-                        alt="Ashwini presenting to the cohort in a Masters' Union classroom"
-                      />
-                    </div>
-                  </div>
-                  <div class="beyond-body">
-                    <h3>On the mic</h3>
-                    <p>
-                      Compered the Onam celebration, and presented on the HROS stage at Masters' Union. Co-hosting the Bhoomi E-Cell podcast series at KC College is where that started.
-                    </p>
-                  </div>
-                </article>
-              </div>
-            </section>
+          <!-- The spread. Four columns of different widths, each starting at its own height,
+               so nothing lines up into rows. --cg is a column's share of the width, --co how far
+               it starts below the top, --wm and --om the same two on a phone. No cropping. -->
+          <div class="beyond-flow">
+          <div class="beyond-col" style="--cg: 25; --co: 0px">
+            <figure class="beyond-shot" style="--wm: 56%; --om: 0px">
+              <button class="beyond-shot-open" type="button" aria-haspopup="dialog">
+                <img src="assets/me/beyond-podium.jpg" alt="Ashwini on the podium at the HSNC University athletics meet with her medal" />
+              </button>
+            </figure>
+            <figure class="beyond-shot" style="--wm: 40%; --om: 22px">
+              <button class="beyond-shot-open" type="button" aria-haspopup="dialog">
+                <img src="assets/me/beyond-shotput-medals.jpg" alt="Ashwini holding two gold medals and her HSNC University athletics certificate" />
+              </button>
+            </figure>
+          </div>
+          <div class="beyond-col" style="--cg: 21; --co: 64px">
+            <figure class="beyond-shot" style="--wm: 56%; --om: 0px">
+              <button class="beyond-shot-open" type="button" aria-haspopup="dialog">
+                <img src="assets/me/candid-1-running.jpg" alt="Ashwini at the Wesness 5K finish with her medal" />
+              </button>
+            </figure>
+            <figure class="beyond-shot" style="--wm: 40%; --om: 18px">
+              <button class="beyond-shot-open" type="button" aria-haspopup="dialog">
+                <img src="assets/me/beyond-drums.jpg" alt="Ashwini at the drum kit in the music room" />
+              </button>
+            </figure>
+          </div>
+          <div class="beyond-col" style="--cg: 28; --co: 20px">
+            <figure class="beyond-shot" style="--wm: 56%; --om: 0px">
+              <button class="beyond-shot-open" type="button" aria-haspopup="dialog">
+                <img src="assets/me/candid-2-bharatanatyam.jpg" alt="Ashwini performing Bharatanatyam" />
+              </button>
+            </figure>
+            <figure class="beyond-shot" style="--wm: 40%; --om: 24px">
+              <button class="beyond-shot-open" type="button" aria-haspopup="dialog">
+                <img src="assets/me/beyond-fraternity-football.jpg" alt="The Meta Fraternity team with the fraternity banner on the turf" />
+              </button>
+            </figure>
+          </div>
+          <div class="beyond-col" style="--cg: 19; --co: 96px">
+            <figure class="beyond-shot" style="--wm: 40%; --om: 8px">
+              <button class="beyond-shot-open" type="button" aria-haspopup="dialog">
+                <img src="assets/me/beyond-theatre.jpg" alt="Ashwini on stage at Carpe Diem, the inter-departmental fest, in January 2023" />
+              </button>
+            </figure>
+            <figure class="beyond-shot" style="--wm: 56%; --om: 0px">
+              <button class="beyond-shot-open" type="button" aria-haspopup="dialog">
+                <img src="assets/me/beyond-onam-mic.jpg" alt="Ashwini compering the Onam celebration on stage with a microphone" />
+              </button>
+            </figure>
+            <figure class="beyond-shot" style="--wm: 62%; --om: 0px">
+              <button class="beyond-shot-open" type="button" aria-haspopup="dialog">
+                <img src="assets/me/beyond-mu-classroom.jpg" alt="Ashwini presenting to the cohort in a Masters' Union classroom" />
+              </button>
+            </figure>
           </div>
           </div>
+
+          <!-- Netball and basketball has no photo yet, so nothing on the page carries it.
+               Kept here so the fact is not lost: represented Kollam district in Kerala State
+               Sub-Junior Netball, and served as vice captain of my school basketball team.
+               Restore it when a netball photo arrives, or fold it into her approved paragraph. -->
+        </div>
       </section>
 
       <!-- CONNECT -->
@@ -1016,6 +970,16 @@
           <source src="assets/video/ashwini-intro.mp4" type="video/mp4" />
         </video>
       </div>
+    </div>
+
+    <!-- ================= ONE PHOTO, LARGER ================= -->
+    <div class="modal modal--shot" id="shotModal" role="dialog" aria-modal="true" aria-label="Photo">
+      <figure class="shot-box">
+        <img id="shotImg" alt="" />
+        <button class="shot-close" type="button" id="closeShot" aria-label="Close photo">
+          &times;
+        </button>
+      </figure>
     </div>
 
     <!-- ================= CASE STUDY MODAL ================= -->

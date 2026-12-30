@@ -4,6 +4,7 @@
    2. HR / Generalist switch reorders the rows in place
    3. row tracks get left and right arrows on desktop
    4. the video and the case studies open in modals
+   5. beyond work: the photo spread tilts under the cursor and opens one photo larger
 */
 
 (function () {
@@ -232,10 +233,94 @@
     /* no query string support, nothing to greet */
   }
 
+  // 7. beyond work: one spread of photos, a tilt that follows the cursor, one photo larger
+  var shotModal = document.getElementById("shotModal");
+  var shotImg = document.getElementById("shotImg");
+  var shotClose = document.getElementById("closeShot");
+  var shotReturn = null;
+
+  function openShot(src, alt) {
+    if (!shotModal || !shotImg || !src) return;
+    shotReturn = document.activeElement;
+    shotImg.src = src;
+    shotImg.alt = alt || "";
+    shotModal.classList.add("is-open");
+    document.body.style.overflow = "hidden";
+    if (shotClose) shotClose.focus();
+  }
+
+  function closeShotModal() {
+    if (!shotModal || !shotModal.classList.contains("is-open")) return;
+    shotModal.classList.remove("is-open");
+    document.body.style.overflow = "";
+    if (shotReturn && shotReturn.focus) shotReturn.focus();
+    shotReturn = null;
+  }
+
+  Array.prototype.forEach.call(document.querySelectorAll(".beyond-shot-open"), function (btn) {
+    var img = btn.querySelector("img");
+    if (!img) return;
+    btn.addEventListener("click", function () {
+      openShot(img.currentSrc || img.src, img.alt);
+    });
+  });
+
+  if (shotClose) shotClose.addEventListener("click", closeShotModal);
+
+  if (shotModal) {
+    shotModal.addEventListener("click", function (event) {
+      if (event.target === shotModal) closeShotModal();
+    });
+  }
+
+  var flow = document.querySelector(".beyond-flow");
+  if (flow) {
+    var still = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+    var pointer = window.matchMedia && window.matchMedia("(hover: hover) and (pointer: fine)").matches;
+
+    Array.prototype.forEach.call(flow.querySelectorAll(".beyond-shot"), function (fig, index) {
+      fig.style.setProperty("--i", index);
+      if (still || !pointer) return;
+
+      var box = null;
+      var clear = function () {
+        fig.style.setProperty("--rx", "0deg");
+        fig.style.setProperty("--ry", "0deg");
+        fig.style.setProperty("--px", "0px");
+        fig.style.setProperty("--py", "0px");
+      };
+
+      fig.addEventListener("pointerenter", function () {
+        // the resting position, so the tilt never chases its own transform
+        box = fig.getBoundingClientRect();
+      });
+
+      fig.addEventListener("pointermove", function (event) {
+        if (!box) box = fig.getBoundingClientRect();
+        var dx = (event.clientX - (box.left + box.width / 2)) / (box.width / 2);
+        var dy = (event.clientY - (box.top + box.height / 2)) / (box.height / 2);
+        dx = Math.max(-1, Math.min(1, dx));
+        dy = Math.max(-1, Math.min(1, dy));
+        fig.style.setProperty("--ry", (dx * 2.4).toFixed(2) + "deg");
+        fig.style.setProperty("--rx", (-dy * 1.9).toFixed(2) + "deg");
+        fig.style.setProperty("--px", (dx * 6).toFixed(1) + "px");
+        fig.style.setProperty("--py", (dy * 4).toFixed(1) + "px");
+      });
+
+      fig.addEventListener("pointerleave", function () {
+        box = null;
+        clear();
+      });
+
+      fig.addEventListener("blur", clear, true);
+    });
+  }
+
   document.addEventListener("keydown", function (event) {
     if (event.key === "Escape") {
       closeVideo();
       closeCaseModal();
+      closeShotModal();
     }
   });
 })();

@@ -178,3 +178,37 @@ anything that could go public.
 
 If a Goodfellows photo is ever needed on the page, it has to be an office, sign or team shot with no
 clients in frame, and it gets added deliberately with her say so.
+
+## Beyond work, as she asked for it on 30 December
+
+No categories and no captions. The three group headings (Drama Dance and Music, Sports, Speaking) are
+gone, and so is every per-photo title and line of copy. Nothing on the page labels a photo; the
+pictures carry themselves. The row subtitle that listed the categories went with them.
+
+One paragraph sits at the top of the section and it is the only copy in it. Its wording is hers: the
+text there now is the earlier lead paragraph, marked in `index.html` with a SLOT comment, and it gets
+replaced the moment she sends the approved line. Do not write a replacement.
+
+The photos are one spread, not a grid: four columns of different widths (25, 21, 28 and 19 shares),
+each starting at its own height (0, 64, 20 and 96px), so no two photos line up into a row. Sizes vary
+because the column widths vary. Nothing is cropped; every photo keeps its own proportions. On a phone
+the columns dissolve (`display: contents`) and the photos become a ragged two-up flow with their own
+widths and offsets.
+
+Motion, desktop only, and only for a real cursor: the hovered photo lifts 10px, scales to 1.035 and
+tilts up to about 2.4 degrees with the cursor (app.js writes `--px`, `--py`, `--rx`, `--ry` from the
+pointer position, measured against the resting box so the tilt never chases its own transform). Its
+neighbours in the column below give way by 12px and the one above by 8px, every other photo dims to
+86 per cent, and each photo starts 12ms later than the one before it so the whole set moves as a wave
+rather than all at once. `prefers-reduced-motion: reduce` turns all of it off.
+
+A phone has no cursor, so the spread breathes instead: a 6px drift over 24 seconds, each photo on its
+own offset in the cycle. Tapping any photo opens it larger in a modal; Escape, the close button or a
+tap on the dark closes it.
+
+Netball and basketball has no photo yet, so with every caption gone nothing on the page carries it.
+The line is kept in a comment inside the section rather than deleted, waiting on a netball photo or
+her paragraph.
+
+Below 900px the four columns dissolve into a two-up ragged flow, so a tablet does not end up with
+four thin strips of photos.
