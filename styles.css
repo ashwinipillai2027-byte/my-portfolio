@@ -3144,3 +3144,21 @@ html.motion .beyond-shot:hover img {
     display: inline-flex;
   }
 }
+
+/* contained hero: the text column starts at the page margin, the frame takes the right */
+html.hero-contain .hero .wrap {
+  margin-left: clamp(20px, 5vw, 90px);
+  margin-right: auto;
+  max-width: min(600px, 44vw);
+  padding-right: 0;
+}
+
+@media (max-width: 899px) {
+  html.hero-contain .hero .wrap {
+    margin-left: auto;
+    margin-right: auto;
+    max-width: none;
+    padding-left: 20px;
+    padding-right: 20px;
+  }
+}
