@@ -1,520 +1,693 @@
 (function () {
-  const RM = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  let RM = window.matchMedia("(prefers-reduced-motion: reduce)").matches; window.matchMedia("(prefers-reduced-motion: reduce)").addEventListener("change", e => { RM = e.matches; });
 
   // 1. Single-Home Card Data (Only Work Experience and Education keep own sub-items)
   const TITLES = {
-    "work-think-school": {
-      title: "Think School · Talent Acquisition Intern",
-      badge: "Mumbai · Jan 2026 to Apr 2026",
-      year: "Jan to Apr 2026",
-      org: "Think School",
-      problem: "A fast-growing 15-member startup needed structured candidate evaluation across multiple functions alongside core hiring workflows.",
-      did: "Screened 250+ profiles across 6+ business functions, conducted 50+ interviews, shortlisted 25 finalists in 4 months through skill-based tests, built core HR systems, and worked with founders on workforce planning and team design.",
-      moved: "25 finalists shortlisted in 4 months from 250+ profiles screened and 50+ interviews conducted.",
-      tags: ["Talent Acquisition", "Skill Assessments", "Workforce Planning"],
-      lenses: ["all", "org", "hrbp", "analytics"],
-      url: "https://thethinkschool.com/",
-      links: [
-        { label: "Think School Website ↗", href: "https://thethinkschool.com/" },
-        { label: "IG @thethinkschool ↗", href: "https://www.instagram.com/thethinkschool" },
-        { label: "IG @thinkschoolinsights ↗", href: "https://www.instagram.com/thinkschoolinsights" },
-      ],
-      episodesHeading: "Think School · Work Breakdown",
-      episodes: [
-        {
-          num: "1",
-          title: "Talent Acquisition Pipeline",
-          dur: "Jan to Apr 2026",
-          desc: "Screened 250+ profiles across 6+ business functions, conducted 50+ interviews, and shortlisted 25 finalists in 4 months via structured skill-based tests.",
-        },
-        {
-          num: "2",
-          title: "Workforce Planning & Core HR Systems",
-          dur: "Jan to Apr 2026",
-          desc: "Partnered with founders on workforce planning and foundational HR workflows for the 15-member startup.",
-        },
-      ],
-    },
-
-    "work-goodfellows": {
-      title: "Goodfellows India · HR Executive & HR Intern",
-      badge: "Mumbai · Exec (Apr–Dec 2025) · Intern (Jun 2024–Mar 2025)",
-      year: "Jun 2024 to Dec 2025",
-      org: "Goodfellows India",
-      problem: "Rapid scaling across 9 departments (45 to 75+ staff) required reliable weekly hiring throughput, clean workforce records, and supportive onboarding.",
-      did: "As HR Executive (Apr to Dec 2025): supported 67% workforce growth across 9 departments, ran 25 weekly interviews, managed HR records for 45 to 75+ staff, and onboarded 15 to 30 staff monthly. As HR Intern (Jun 2024 to Mar 2025): redesigned onboarding journeys and buddy systems and delivered 900+ companionship hours over 18 months.",
-      moved: "Supported 67% workforce growth across 9 departments (45 to 75+ staff) and became the first part-time intern to win Goodfellow of the Month.",
-      tags: ["Talent Acquisition", "Employee Lifecycle", "Onboarding", "HR Operations"],
-      lenses: ["all", "hrbp", "analytics", "org"],
-      url: "https://www.thegoodfellows.in/",
-      links: [
-        { label: "Goodfellows Website ↗", href: "https://www.thegoodfellows.in/" },
-        { label: "IG @goodfellowsindia ↗", href: "https://www.instagram.com/goodfellowsindia" },
-      ],
-      episodesHeading: "Goodfellows India · Role Timeline",
-      episodes: [
-        {
-          num: "1",
-          title: "Goodfellows India · HR Executive",
-          dur: "Apr to Dec 2025",
-          desc: "Supported 67% workforce growth across 9 departments (45 to 75+ staff), conducted 25 interviews weekly, managed HR records, and onboarded 15 to 30 staff monthly.",
-        },
-        {
-          num: "2",
-          title: "Goodfellows India · HR Intern",
-          dur: "Jun 2024 to Mar 2025",
-          desc: "Redesigned onboarding journeys and buddy programmes, delivered 900+ companionship hours over 18 months, and became the first part-time intern to receive Goodfellow of the Month.",
-        },
-      ],
-    },
-
-    "work-younity": {
-      title: "Younity.in · HR Team Lead",
-      badge: "Remote · Jul 2023 to Jun 2024",
-      year: "Jul 2023 to Jun 2024",
-      org: "Younity.in",
-      problem: "Remote cohorts of 30 to 40 interns needed fast onboarding, regular coaching feedback, and structured performance reviews.",
-      did: "Led hiring, onboarding, skill coaching, and performance reviews for 30 to 40 interns while generating direct revenue through lead conversion.",
-      moved: "Earned 2 promotions in 11 months (Business Development Intern to HR Team Lead), generated over Rs 1.3 lakh in direct sales, and won 8+ awards.",
-      tags: ["HR Team Lead", "Intern Onboarding", "Performance Coaching", "L&D"],
-      lenses: ["all", "hrbp", "org"],
-      url: "https://www.linkedin.com/company/younity-in/about/",
-      links: [
-        { label: "Younity on LinkedIn ↗", href: "https://www.linkedin.com/company/younity-in/about/" },
-        { label: "IG @younity.in ↗", href: "https://www.instagram.com/younity.in" },
-      ],
-      episodesHeading: "Younity.in · Progression & Scope",
-      episodes: [
-        {
-          num: "1",
-          title: "HR Team Lead · Cohort Operations",
-          dur: "Jul 2023 to Jun 2024",
-          desc: "Managed hiring, onboarding, coaching, and performance reviews for 30 to 40 interns; generated Rs 1.3 lakh+ in direct sales and earned 8+ awards.",
-        },
-        {
-          num: "2",
-          title: "Progression · 2 Promotions in 11 Months",
-          dur: "2023 to 2024",
-          desc: "Progressed from Business Development Intern to HR Team Lead through consistent people and revenue execution.",
-        },
-      ],
-    },
-
-    // EDUCATION MODALS
-    "edu-mu": {
-      title: "Masters' Union · PGP HR & Organisation Strategy",
-      badge: "Gurugram · 2026 to Present",
-      year: "2026 to Present",
-      org: "Masters' Union",
-      problem: "",
-      did: "Pursuing the Postgraduate Programme in Human Resources and Organisation Strategy while serving as Founding Vice President of the HROS Club.",
-      moved: "Launched the HROS for Better story campaign and club initiatives for peer HR strategy learning.",
-      tags: ["HR & Organisation Strategy", "Founding VP, HROS Club"],
-      lenses: ["all", "hrbp", "org"],
-      url: "https://mastersunion.org/",
-      links: [
-        { label: "mastersunion.org ↗", href: "https://mastersunion.org/" },
-        { label: "HROS for Better ↗", href: "https://hros4better.lovable.app/" },
-      ],
-      episodesHeading: "Masters' Union · Highlights",
-      episodes: [
-        {
-          num: "1",
-          title: "PGP in HR and Organisation Strategy",
-          dur: "2026 to Present",
-          desc: "Focus areas across strategic HR partnering, organisation design, and people analytics.",
-        },
-        {
-          num: "2",
-          title: "Founding Vice President · HROS Club",
-          dur: "2026 to Present",
-          desc: "Built the HROS for Better interactive campaign for student-led HR community initiatives.",
-        },
-      ],
-    },
-
-    "edu-isb": {
-      title: "Indian School of Business · Applied Business Analytics",
-      badge: "Certification · Apr 2026",
-      year: "Apr 2026",
-      org: "Indian School of Business (ISB Online)",
-      problem: "",
-      did: "Completed the executive Applied Business Analytics certification covering quantitative analysis, regression modelling, and data-driven business decisions.",
-      moved: "Achieved a verified score of 95.43%.",
-      tags: ["Applied Business Analytics", "Quantitative Analysis"],
-      lenses: ["all", "analytics"],
-      url: "",
-      links: [],
-      episodesHeading: "ISB · Programme Record",
-      episodes: [
-        {
-          num: "1",
-          title: "Applied Business Analytics Certification",
-          dur: "Apr 2026 · 95.43%",
-          desc: "Completed executive analytics coursework with a 95.43% score.",
-        },
-      ],
-    },
-
-    "edu-kc": {
-      title: "KC College, HSNC University · BMS (Human Resources)",
-      badge: "Mumbai · 2022 to 2025",
-      year: "2022 to 2025",
-      org: "Kishinchand Chellaram College, HSNC University",
-      problem: "",
-      did: "Graduated in Management Studies (HR) with a 9.96/10 CGPA, ranking Top 5 of 250+ students throughout undergrad. Served as Head of Networking at E-Cell (leading a 5-member outreach team), co-curated and hosted E-Cell's annual podcast series, served as Secretary of Outreach at IIT (National Entrepreneurship Challenge), and served as Class Representative & Assistant Contingent Leader for a 40-member BMS contingent.",
-      moved: "CGPA 9.96/10 (Top 5 of 250+ students), Best Department of the Year contribution, and KC College gold medals in shot put and discus.",
-      tags: ["BMS HR (9.96/10)", "Head of Networking at E-Cell", "Podcast Co-Host", "Athletics Gold"],
-      lenses: ["all", "hrbp", "org"],
-      url: "https://kccollege.edu.in/",
-      links: [{ label: "kccollege.edu.in ↗", href: "https://kccollege.edu.in/" }],
-      episodesHeading: "KC College · Academic & Campus Roles",
-      episodes: [
-        {
-          num: "1",
-          title: "BMS (Human Resources) · Top 5 of 250+",
-          dur: "2022 to 2025 · 9.96/10",
-          desc: "Consistent Top 5 rank across 250+ students throughout undergraduate studies.",
-        },
-        {
-          num: "2",
-          title: "Head of Networking at E-Cell & Podcast Co-Host",
-          dur: "KC College",
-          desc: "Led a 5-member networking team across speaker sessions and alumni outreach; co-curated and hosted the annual podcast series; Secretary of Outreach at IIT (NEC).",
-        },
-        {
-          num: "3",
-          title: "Class Rep, Assistant Contingent Leader & Athletics Gold",
-          dur: "BMS Dept",
-          desc: "Represented class and co-led engagement for a 40-member BMS contingent; won KC College gold medals in shot put and discus.",
-        },
-      ],
-    },
-
-    "edu-toch": {
-      title: "TOC-H (RES) Public School",
-      badge: "Kerala · 2020 to 2022",
-      year: "2020 to 2022",
-      org: "TOC-H (RES) Public School, Punalur",
-      problem: "",
-      did: "Completed CBSE Science stream (Class XII: 87%, Class X: 94.4%) while serving as House Captain leading event plans for a 200-member house.",
-      moved: "Awarded Best Outgoing Student for academics, leadership, and extracurricular achievements.",
-      tags: ["Best Outgoing Student", "House Captain (200 Members)", "CBSE"],
-      lenses: ["all"],
-      url: "https://tochpunalur.com/",
-      links: [{ label: "tochpunalur.com ↗", href: "https://tochpunalur.com/" }],
-      episodesHeading: "TOC-H · School Record",
-      episodes: [
-        {
-          num: "1",
-          title: "Academics & Best Outgoing Student",
-          dur: "2020 to 2022",
-          desc: "CBSE XII (Science): 87% · CBSE X: 94.4% · Recognised as Best Outgoing Student.",
-        },
-      ],
-    },
-
-    "edu-jhu": {
-      title: "Johns Hopkins University · Psychological First Aid & RAPID",
-      badge: "Certification · Aug 2024",
-      year: "Aug 2024",
-      org: "Johns Hopkins University",
-      problem: "",
-      did: "Completed formal Psychological First Aid & RAPID Model training focused on active reflective listening, stabilization, and empathetic workplace support.",
-      moved: "Applied structured active-listening practices across employee relations check-ins and one-on-ones.",
-      tags: ["Psychological First Aid", "RAPID Model", "Employee Support"],
-      lenses: ["all", "hrbp"],
-      url: "",
-      links: [],
-      episodesHeading: "Certification Scope",
-      episodes: [
-        {
-          num: "1",
-          title: "RAPID Model & Reflective Listening",
-          dur: "Aug 2024",
-          desc: "Rapport, Assessment, Prioritisation, Intervention, and Disposition framework training.",
-        },
-      ],
-    },
-
-    // PEOPLE ANALYTICS MODALS
-    "goodfellows-funnel": {
-      title: "Recruitment Funnel Intelligence (3 Dashboards)",
-      badge: "Goodfellows · People Analytics",
-      year: "2024 to 2025",
-      org: "Goodfellows India",
-      problem: "Interviews produced candidate notes at every stage, but leadership lacked visibility into stage drop-off ratios and rejection drivers.",
-      did: "Built 3 recruitment dashboards (first built in the 2nd week after joining, a mid-tenure update, and one at the end of 2025) to track funnel conversions and weight candidate rejection reasons.",
-      moved: "Replaced fragmented interview tracking with structured stage-conversion reporting.",
-      tags: ["Recruitment Analytics", "3 Dashboards", "Pipeline Diagnostics"],
-      lenses: ["all", "analytics", "hrbp"],
-      url: "",
-      links: [],
-    },
-
-    "goodfellows-retention": {
-      title: "Engagement Initiative · Intern Journal & One-on-Ones",
-      badge: "Goodfellows · Employee Relations",
-      year: "2024 to 2025",
-      org: "Goodfellows India",
-      problem: "Intern cohorts were routinely churning at the end of fixed 6-month stints.",
-      did: "Headed employee relations and co-ran an engagement initiative with the Head of HR pairing regular one-on-ones with a structured reflection journal for interns.",
-      moved: "Next year's dashboard showed 40% of interns due to leave after their 6-month internship chose to extend.",
-      tags: ["Employee Relations", "Engagement Initiative", "One-on-Ones"],
-      lenses: ["all", "hrbp", "analytics"],
-      url: "",
-      links: [],
-    },
-
-    "motivation-study": {
-      title: "What Motivates Young Startup Talent",
-      badge: "Primary Quantitative Research · KC College",
-      year: "2025",
-      org: "KC College (Primary Research Study)",
-      problem: "Early startups often rely on guesswork around pay vs autonomy when trying to engage young professionals.",
-      did: "Designed and ran a 75-respondent study (aged 18 to 35 in Mumbai startups) using Likert surveys, Pearson correlation, multiple regression, and qualitative theme coding.",
-      moved: "Intrinsic motivation correlated strongly at R = 0.5135 (R² = 26.37%, p < 0.00001) vs extrinsic R = 0.2891 (R² = 8.36%); top qualitative themes were Recognition (51%), Career Growth (47%), and Work-Life Balance (41%).",
-      tags: ["People Analytics", "Linear Regression", "75 Respondents"],
-      lenses: ["all", "analytics", "hrbp"],
-      url: "Ashwini_Pillai_75_Respondent_Study.pdf",
-      links: [
-        { label: "Read Full 92-Page Study PDF ↗", href: "Ashwini_Pillai_75_Respondent_Study.pdf" },
-      ],
-    },
-
-    // ORG DESIGN MODALS
-    "think-school-org": {
-      title: "Reporting Lines & Core HR Systems",
-      badge: "Think School · Org Design & Systems",
-      year: "Jan to Apr 2026",
-      org: "Think School",
-      problem: "A fast-moving 15-member startup operated without formal reporting clarity or written competency and performance rubrics.",
-      did: "Worked alongside founders on team design, reporting lines, competency frameworks, skill-based candidate tests, and foundational HR workflows.",
-      moved: "Established clear reporting structures and repeatable HR systems across a 15-person team.",
-      tags: ["Org Design", "Reporting Lines", "Core HR Systems"],
-      lenses: ["all", "org", "hrbp"],
-      url: "",
-      links: [],
-    },
-
-    "goodfellows-handbook": {
-      title: "Handbook, KPI Frameworks, SOPs & MIS Systems",
-      badge: "Goodfellows · People Systems",
-      year: "2024 to 2025",
-      org: "Goodfellows India",
-      problem: "Consistent onboarding, performance expectations, and HR processes needed documented handbooks, SOPs, and structured tracking across teams.",
-      did: "Authored the staff handbook, HR policies, SOPs, KPI frameworks, review systems, HR MIS dashboards, and team design frameworks to standardise people operations.",
-      moved: "Delivered a unified people documentation and KPI review framework across departments.",
-      tags: ["Staff Handbook", "KPI Frameworks", "SOPs", "HR MIS Dashboards"],
-      lenses: ["all", "org", "hrbp"],
-      url: "",
-      links: [],
-    },
-
-    // SIDE BUILDS
-    "piece-by-piece": {
-      title: "Piece by Piece · Collaborative Mystery Game",
-      badge: "Side Build · Live Game",
-      year: "2026",
-      org: "Live Interactive Build",
-      problem: "Built an asymmetric collaborative story experience where communication between players drives discovery.",
-      did: "Designed game mechanics, dialogue flow, and live interactive state.",
-      moved: "Shipped playable game live on AI Studio.",
-      tags: ["Game Design", "UX", "Interactive"],
-      lenses: ["all"],
-      url: "https://piece-by-piece.ai.studio/",
-      links: [{ label: "Play Piece by Piece ↗", href: "https://piece-by-piece.ai.studio/" }],
-    },
-
-    "nxt-ai": {
-      title: "NXT · Executive Intelligence Interface",
-      badge: "Side Build · Work in Progress",
-      year: "2026",
-      org: "Product Experiment",
-      problem: "Exploring an executive workflow interface for sharper operational clarity.",
-      did: "Designed and shipped live interface iterations while continuing active improvements.",
-      moved: "Live web build evolving continuously at nxt-ai.me.",
-      tags: ["Product Build", "Work in Progress"],
-      lenses: ["all"],
-      url: "https://nxt-ai.me/",
-      links: [{ label: "Open nxt-ai.me ↗", href: "https://nxt-ai.me/" }],
-    },
-
-    "local-lens": {
-      title: "LocalLens India · Travel & Discovery Planner",
-      badge: "Side Build · Shipped",
-      year: "2026",
-      org: "Web Product",
-      problem: "Built a cleaner local-first travel discovery interface spotlighting custom routes and lesser-known places.",
-      did: "Designed curated city flows and responsive itinerary cards.",
-      moved: "Shipped live web app at local-lens-india-me.lovable.app.",
-      tags: ["Product Design", "Travel", "Web App"],
-      lenses: ["all"],
-      url: "https://local-lens-india-me.lovable.app/",
-      links: [{ label: "Open LocalLens India ↗", href: "https://local-lens-india-me.lovable.app/" }],
-    },
-
-    "hros-better": {
-      title: "HROS for Better · Interactive Club Campaign",
-      badge: "Masters' Union · HROS Club",
-      year: "2026",
-      org: "Masters' Union HROS Club",
-      problem: "Translating student-led HR & Organisation Strategy club initiatives into an interactive digital showcase.",
-      did: "Co-created and shipped the HROS for Better story campaign as Founding Vice President.",
-      moved: "Live interactive showcase at hros4better.lovable.app.",
-      tags: ["Community", "Founding VP", "Interactive Story"],
-      lenses: ["all", "hrbp"],
-      url: "https://hros4better.lovable.app/",
-      links: [{ label: "Open HROS for Better ↗", href: "https://hros4better.lovable.app/" }],
-    },
-
-    // BEYOND WORK
-    "beyond-stage": {
-      title: "Public Speaking & Live Hosting",
-      badge: "Beyond Work · Stage",
-      year: "Ongoing",
-      org: "Stage & Events",
-      problem: "",
-      did: "Live event hosting, panel moderation, and structured public speaking on campus and stage events.",
-      moved: "Comfortable leading rooms clearly without scripts.",
-      tags: ["Public Speaking", "Hosting", "Moderation"],
-      lenses: ["all"],
-      img: "assets/me/candid-3-stage.jpg",
-      url: "",
-      links: [],
-    },
-
-    "beyond-running": {
-      title: "Wesness 5K & Athletics",
-      badge: "Beyond Work · Sports",
-      year: "School & College",
-      org: "Sports & Endurance",
-      problem: "",
-      did: "Completed the Wesness 5K run alongside years of competitive athletics: school district and state shot put & discus medals, Kerala State Sub-Junior Netball championship, school basketball Vice Captain, and KC College gold medals in shot put and discus.",
-      moved: "Consistent endurance training and team sport discipline.",
-      tags: ["Wesness 5K", "Shot Put & Discus Gold", "Netball & Basketball"],
-      lenses: ["all"],
-      img: "assets/me/candid-1-running.jpg",
-      url: "",
-      links: [],
-    },
-
-    "beyond-dance": {
-      title: "Kala · Classical Dance & Stage Craft",
-      badge: "Beyond Work · Arts",
-      year: "Ongoing",
-      org: "Bharatanatyam & Theatre",
-      problem: "",
-      did: "Dedicated years to Bharatanatyam classical dance training, live stage choreography, acting, and cultural showcases.",
-      moved: "Sustained artistic discipline across classical dance and theatre.",
-      tags: ["Bharatanatyam", "Acting", "Cultural Awards"],
-      lenses: ["all"],
-      img: "assets/me/candid-2-bharatanatyam.jpg",
-      url: "",
-      links: [],
-    },
-  };
-
-  // 2. Profile Gate, Track Ordering & Hub Tab Switching
-  const gate = document.getElementById("profileGate");
-  const heroModeBadge = document.getElementById("heroModeBadge");
-  const heroFocusPill = document.getElementById("heroFocusPill");
-  const heroSynopsis = document.getElementById("heroSynopsis");
-  const navAvatar = document.getElementById("navAvatar");
-
-  const hubTabs = document.querySelectorAll("[data-hub-tab]");
-  const hubPanels = document.querySelectorAll(".hub-panel");
-
-  function setHubTab(name) {
-    hubTabs.forEach((btn) => {
-      const active = btn.getAttribute("data-hub-tab") === name;
-      btn.classList.toggle("is-active", active);
-      btn.setAttribute("aria-selected", String(active));
-    });
-    hubPanels.forEach((panel) => {
-      panel.classList.toggle("is-active", panel.id === "hub-" + name);
-    });
+  "employer-brand": {
+    "title": "LinkedIn Hiring Ads",
+    "badge": "Think School · Goodfellows",
+    "org": "Think School and Goodfellows",
+    "year": "2024–2026",
+    "problem": "I worked on talent attraction across Think School and Goodfellows.",
+    "did": "Ran LinkedIn hiring ads as part of the wider employer-branding strategy.",
+    "moved": "Published hiring communications on LinkedIn.",
+    "tags": [
+      "Talent Attraction",
+      "LinkedIn"
+    ],
+    "lenses": [
+      "all",
+      "hrbp"
+    ],
+    "links": [],
+    "url": "",
+    "task": "Reach potential candidates through LinkedIn hiring communications.",
+    "narrative": [
+      "Published LinkedIn hiring ads at Think School and Goodfellows to reach potential candidates as both growing organisations worked on talent attraction. I handled hiring communications alongside their broader employer-branding efforts."
+    ]
+  },
+  "think-school-hiring": {
+    "title": "Skill-Based Candidate Assessment",
+    "badge": "Think School · Talent Acquisition",
+    "org": "Think School",
+    "year": "Jan to Apr 2026",
+    "problem": "A growing startup needed a structured way to evaluate candidates across business functions.",
+    "did": "Screened 250+ profiles across 6+ functions and conducted 50+ interviews using skill-based assessments.",
+    "moved": "Shortlisted 25 finalists in four months.",
+    "tags": [
+      "Talent Acquisition",
+      "Assessments"
+    ],
+    "lenses": [
+      "all",
+      "hrbp",
+      "org"
+    ],
+    "links": [],
+    "url": "",
+    "task": "Build a skills-based shortlist and support workforce planning.",
+    "narrative": [
+      "Shortlisted 25 finalists in four months through structured, competency-based assessments. At Think School, a 15-member startup recruiting across six or more business functions with a particular focus on Product, I screened 250+ profiles and conducted 50+ interviews, using skill-based tests and consistent candidate reviews to support hiring and workforce planning."
+    ]
+  },
+  "goodfellows-onboarding": {
+    "title": "Buddy Onboarding",
+    "badge": "Goodfellows · Onboarding",
+    "org": "Goodfellows India",
+    "year": "2024–2025",
+    "problem": "A growing workforce needed a supportive, repeatable way to welcome new hires.",
+    "did": "Reworked the onboarding process and buddy system, and supported monthly onboarding as HR Executive.",
+    "moved": "Supported onboarding for 15–30 staff each month.",
+    "tags": [
+      "Onboarding",
+      "Employee Experience"
+    ],
+    "lenses": [
+      "all",
+      "hrbp",
+      "org"
+    ],
+    "links": [],
+    "url": "",
+    "task": "Redesign onboarding journeys and buddy programmes.",
+    "narrative": [
+      "Supported the onboarding of 15–30 staff each month as HR Executive, following my work as an HR Intern redesigning onboarding journeys and buddy programmes. With the workforce expanding, I structured orientation and team coordination to help new joiners settle into their roles."
+    ]
+  },
+  "younity-cohort": {
+    "title": "Cohort Onboarding & Reviews",
+    "badge": "Younity · HR Team Lead",
+    "org": "Younity.in",
+    "year": "Jul 2023 to Jun 2024",
+    "problem": "Remote intern cohorts needed structured onboarding, feedback and coaching.",
+    "did": "Managed hiring, onboarding, peer coaching and performance reviews.",
+    "moved": "Supported cohorts of 30–40 interns while progressing to HR Team Lead.",
+    "tags": [
+      "Onboarding",
+      "Coaching"
+    ],
+    "lenses": [
+      "all",
+      "hrbp",
+      "org"
+    ],
+    "links": [],
+    "url": "",
+    "task": "Lead onboarding and reviews across the cohort.",
+    "narrative": [
+      "Led hiring, onboarding, coaching and reviews for monthly remote cohorts of 30–40 interns at Younity. I coordinated day-to-day people operations, provided regular feedback and supported interns' skills and execution, giving each cohort a structured way to develop and track performance as I progressed into the HR Team Lead role."
+    ]
+  },
+  "work-think-school": {
+    "title": "Think School · Talent Acquisition Intern",
+    "badge": "Mumbai · Jan 2026 to Apr 2026",
+    "year": "Jan to Apr 2026",
+    "org": "Think School",
+    "problem": "A fast-growing, 15-member startup needed structured hiring and foundational people systems.",
+    "did": "Screened profiles, ran interviews and skill-based tests, built core HR systems and partnered with founders on workforce planning.",
+    "moved": "Shortlisted 25 finalists from 250+ profiles and 50+ interviews in four months.",
+    "tags": [
+      "Talent Acquisition",
+      "Skill Assessments",
+      "Workforce Planning"
+    ],
+    "lenses": [
+      "all",
+      "org",
+      "hrbp",
+      "analytics"
+    ],
+    "url": "https://thethinkschool.com/",
+    "links": [
+      {
+        "label": "Think School Website ↗",
+        "href": "https://thethinkschool.com/"
+      },
+      {
+        "label": "IG @thethinkschool ↗",
+        "href": "https://www.instagram.com/thethinkschool"
+      },
+      {
+        "label": "IG @thinkschoolinsights ↗",
+        "href": "https://www.instagram.com/thinkschoolinsights"
+      }
+    ],
+    "task": "Support talent acquisition, candidate evaluation and team design.",
+    "narrative": [
+      "At Think School, I supported talent acquisition and organisational development within a 15-member startup, recruiting across six or more functions with a particular focus on Product. Through structured skill-based assessments, I screened 250+ profiles, conducted 50+ interviews and shortlisted 25 finalists in four months.",
+      "Working directly with the founders, I also developed reporting structures, clarified team design, built competency frameworks and foundational people processes, and supported workforce planning to align hiring priorities with business expansion."
+    ]
+  },
+  "work-goodfellows": {
+    "title": "Goodfellows India · HR Executive & HR Intern",
+    "badge": "Mumbai · Exec (Apr–Dec 2025) · Intern (Jun 2024–Mar 2025)",
+    "year": "Jun 2024 to Dec 2025",
+    "org": "Goodfellows India",
+    "problem": "Rapid scaling across nine departments required hiring capacity, reliable HR records and supportive onboarding.",
+    "did": "Ran weekly interviews, maintained HR records, created onboarding and buddy journeys, and delivered companionship to senior citizens.",
+    "moved": "Supported 67% workforce growth; received Goodfellow of the Month as the first part-time intern to earn it.",
+    "tags": [
+      "Talent Acquisition",
+      "Employee Lifecycle",
+      "Onboarding",
+      "HR Operations"
+    ],
+    "lenses": [
+      "all",
+      "hrbp",
+      "analytics",
+      "org"
+    ],
+    "url": "https://www.thegoodfellows.in/",
+    "links": [
+      {
+        "label": "Goodfellows Website ↗",
+        "href": "https://www.thegoodfellows.in/"
+      },
+      {
+        "label": "IG @goodfellowsindia ↗",
+        "href": "https://www.instagram.com/goodfellowsindia"
+      }
+    ],
+    "task": "Support hiring, employee relations, onboarding and people operations.",
+    "narrative": [
+      "As HR Executive at Goodfellows India, I supported 67% workforce growth across nine departments, managed employee lifecycle records for 45–75 staff, conducted 25 interviews weekly and onboarded 15–30 people monthly. I built three recruitment dashboards, KPI and performance review frameworks, HR MIS, SOPs, policies, the staff handbook, and team design frameworks; I also co-led structured engagement and employee relations initiatives.",
+      "I began as an HR Intern, redesigning onboarding and buddy programmes while delivering 900+ hours of companionship to senior citizens over 18 months. I became the first part-time intern to earn Goodfellow of the Month. The following year's dashboard showed that 40% of interns due to leave chose to extend."
+    ]
+  },
+  "work-younity": {
+    "title": "Younity.in · HR Team Lead",
+    "badge": "Remote · Jul 2023 to Jun 2024",
+    "year": "Jul 2023 to Jun 2024",
+    "org": "Younity.in",
+    "problem": "Remote cohorts needed structured hiring, onboarding and performance feedback.",
+    "did": "Managed hiring and coaching for cohorts of 30–40 interns, reviewed performance and converted leads into sales.",
+    "moved": "Earned two promotions in 11 months, generated ₹1.3 lakh+ in direct sales and received eight or more awards.",
+    "tags": [
+      "HR Team Lead",
+      "Intern Onboarding",
+      "Performance Coaching",
+      "L&D"
+    ],
+    "lenses": [
+      "all",
+      "hrbp",
+      "org"
+    ],
+    "url": "https://www.linkedin.com/company/younity-in/about/",
+    "links": [
+      {
+        "label": "Younity on LinkedIn ↗",
+        "href": "https://www.linkedin.com/company/younity-in/about/"
+      },
+      {
+        "label": "IG @younity.in ↗",
+        "href": "https://www.instagram.com/younity.in"
+      }
+    ],
+    "task": "Lead intern people operations while contributing to business development.",
+    "narrative": [
+      "Earned two promotions in 11 months, progressing from Business Development and Research Specialist Intern through Management Trainee to HR Team Lead. At Younity, I coordinated monthly remote cohorts of 30–40 interns, managing recruitment, onboarding, coaching, performance tracking, team engagement and regular feedback.",
+      "Alongside people leadership, I generated over ₹1.3 lakh in direct sales through lead generation and conversion and earned 8+ awards for sales and people leadership."
+    ]
+  },
+  "edu-mu": {
+    "title": "Masters' Union · PGP HR & Organisation Strategy",
+    "badge": "Gurugram · 2026 to Present",
+    "year": "2026 to Present",
+    "org": "Masters' Union",
+    "problem": "During the PGP in Human Resources and Organisation Strategy, I took on campus leadership and live company challenges.",
+    "did": "As Founding Vice President of the HROS Club, hosted two events and launched the HROS for Better campaign. Participated in one-day live company challenges for Perfora and WOW! Momo, and launched Elencia, a dropshipping brand selling toys for children and adults.",
+    "moved": "Selected to pitch to the founder of Perfora on a new product idea, and selected to pitch for WOW! Momo. Generated ₹1.28 lakh in revenue through the dropshipping challenge.",
+    "tags": [
+      "HR & Organisation Strategy",
+      "Founding VP, HROS Club",
+      "Live company challenges",
+      "Entrepreneurship"
+    ],
+    "lenses": [
+      "all",
+      "hrbp",
+      "org"
+    ],
+    "url": "https://mastersunion.org/",
+    "links": [
+      {
+        "label": "mastersunion.org ↗",
+        "href": "https://mastersunion.org/"
+      },
+      {
+        "label": "HROS for Better ↗",
+        "href": "https://hros4better.lovable.app/"
+      }
+    ],
+    "task": "Apply HR and business strategy to real problem statements and contribute to the student community.",
+    "gallery": "bachpana",
+    "narrative": [
+      "Since 2026, I have been pursuing the Postgraduate Programme in Human Resources and Organisation Strategy at Masters' Union, Gurugram, with a focus on strategic HR partnering, organisation design and people analytics. As Founding Vice President of the HROS Club, I hosted two events and launched the HROS for Better campaign.",
+      "Through the one-day live company challenges, I was selected to pitch a new product idea to the founder of Perfora and also selected to pitch for WOW! Momo. In the dropshipping challenge, I launched Elencia, selling toys for children and adults, and generated ₹1.28 lakh in revenue. These experiences allowed me to apply business and people strategy beyond the classroom."
+    ]
+  },
+  "edu-isb": {
+    "title": "Indian School of Business · Applied Business Analytics",
+    "badge": "Certification · Apr 2026",
+    "year": "Apr 2026",
+    "org": "Indian School of Business (ISB Online)",
+    "problem": "I wanted to complement people-focused work with analytical rigour.",
+    "did": "Completed the Applied Business Analytics certification, covering quantitative analysis, regression and data-driven decision-making.",
+    "moved": "Achieved a score of 95.43%.",
+    "tags": [
+      "Applied Business Analytics",
+      "Quantitative Analysis"
+    ],
+    "lenses": [
+      "all",
+      "analytics"
+    ],
+    "url": "",
+    "links": [],
+    "task": "Develop applied business analytics skills.",
+    "narrative": [
+      "Achieved 95.43% in the Indian School of Business Applied Business Analytics programme, completed in April 2026. To strengthen the quantitative side of my people-focused work, I studied statistical analysis, regression and decision models, developing an applied foundation in evidence-informed business decisions."
+    ]
+  },
+  "edu-kc": {
+    "title": "KC College, HSNC University · BMS (Human Resources)",
+    "badge": "Mumbai · 2023 to 2025",
+    "year": "2023 to 2025",
+    "org": "Kishinchand Chellaram College, HSNC University",
+    "problem": "During my BMS in HR at KC College, I pursued academics and campus leadership.",
+    "did": "Led E-Cell networking with a five-member outreach team, managed alumni outreach and guest coordination, co-curated and hosted entrepreneur-alumni podcasts, served as Secretary of Outreach at IIT NEC, and represented my class and a 40-member BMS contingent.",
+    "moved": "Graduated with a 9.96/10 CGPA, consistently ranked in the top five of 250+ students, contributed to Best Department of the Year, and won KC College gold in shot put and discus.",
+    "tags": [
+      "BMS HR (9.96/10)",
+      "Head of Networking at E-Cell",
+      "Podcast Co-Host",
+      "Athletics Gold"
+    ],
+    "lenses": [
+      "all",
+      "hrbp",
+      "org"
+    ],
+    "url": "https://kccollege.edu.in/",
+    "links": [
+      {
+        "label": "kccollege.edu.in ↗",
+        "href": "https://kccollege.edu.in/"
+      }
+    ],
+    "task": "Contribute to student outreach, entrepreneurship and the wider college community.",
+    "gallery": "ecell",
+    "narrative": [
+      "Graduated with a 9.96/10 CGPA in Bachelor of Management Studies (Human Resources) at Kishinchand Chellaram College, HSNC University, Mumbai, consistently ranking among the top five of 250+ students across my undergraduate studies. I began my BMS at Shree L.R. Tiwari Degree College in 2022 and continued at KC College from 2023 to 2025.",
+      "As Head of Networking at KC College's Entrepreneurship Cell, I led a five-member team developing outreach strategy, coordinating guest speakers and entrepreneur-alumni engagement, and co-curating and hosting the annual alumni podcast series. I also served as Secretary of Outreach at IIT NEC and won gold in shot put and discus at KC College."
+    ]
+  },
+  "edu-toch": {
+    "title": "TOC-H (RES) Public School",
+    "badge": "Kerala · 2020 to 2022",
+    "year": "2020 to 2022",
+    "org": "TOC-H (RES) Public School, Punalur",
+    "problem": "I studied the CBSE science stream while taking on school leadership.",
+    "did": "Led event plans as House Captain of a 200-member house.",
+    "moved": "Achieved 87% in Class XII and 94.4% in Class X, and was recognised as Best Outgoing Student.",
+    "tags": [
+      "Best Outgoing Student",
+      "House Captain (200 Members)",
+      "CBSE"
+    ],
+    "lenses": [
+      "all"
+    ],
+    "url": "https://tochpunalur.com/",
+    "links": [
+      {
+        "label": "tochpunalur.com ↗",
+        "href": "https://tochpunalur.com/"
+      }
+    ],
+    "task": "Balance academic performance and house responsibilities.",
+    "narrative": [
+      "Completed CBSE Class XII (Science) with 87% and Class X with 94.4% at TOC-H (RES) Public School, Punalur, Kerala, and received Best Outgoing Student recognition for academics, leadership and extracurricular achievements. As House Captain, I led event plans for a 200-member house, supporting representation and performance in school competitions."
+    ]
+  },
+  "edu-jhu": {
+    "title": "Johns Hopkins University · Psychological First Aid & RAPID",
+    "badge": "Certification · Aug 2024",
+    "year": "Aug 2024",
+    "org": "Johns Hopkins University",
+    "problem": "I wanted to strengthen my understanding of empathetic support in people-facing roles.",
+    "did": "Completed the Johns Hopkins University training.",
+    "moved": "Completed the certification in August 2024.",
+    "tags": [
+      "Psychological First Aid",
+      "RAPID Model",
+      "Employee Support"
+    ],
+    "lenses": [
+      "all",
+      "hrbp"
+    ],
+    "url": "",
+    "links": [],
+    "task": "Learn the principles of Psychological First Aid and the RAPID model.",
+    "narrative": [
+      "Completed Psychological First Aid and RAPID Model training from Johns Hopkins University in August 2024 to develop a stronger understanding of empathetic support in people-facing roles. The programme covered rapport and reflective listening, assessment, prioritisation, intervention and disposition."
+    ]
+  },
+  "goodfellows-funnel": {
+    "title": "Recruitment Funnel Intelligence (3 Dashboards)",
+    "badge": "Goodfellows · People Analytics",
+    "year": "2024 to 2025",
+    "org": "Goodfellows India",
+    "problem": "Interviews produced candidate notes at every stage, but leadership lacked visibility into stage drop-offs and rejection drivers.",
+    "did": "Built three recruitment dashboards: first in my second week after joining, again at the end of 2024, and at the end of 2025. Tracked conversions by stage and weighted candidate rejection reasons.",
+    "moved": "Replaced fragmented interview tracking with structured stage-conversion reporting.",
+    "tags": [
+      "Recruitment Analytics",
+      "3 Dashboards",
+      "Pipeline Diagnostics"
+    ],
+    "lenses": [
+      "all",
+      "analytics",
+      "hrbp"
+    ],
+    "url": "",
+    "links": [],
+    "task": "Create a structured reporting system for funnel conversions and rejection reasons.",
+    "narrative": [
+      "At Goodfellows, candidate notes were collected at every interview stage, but leadership lacked visibility into drop-off ratios and why candidates were rejected. To turn those records into useful hiring intelligence, I created three recruitment dashboards: in my second week after joining, at the end of 2024, and at the end of 2025. I tracked conversion rates at each stage and weighted rejection reasons, replacing fragmented tracking with structured stage-conversion reporting."
+    ]
+  },
+  "goodfellows-retention": {
+    "title": "Engagement Initiative · Intern Journal & One-on-Ones",
+    "badge": "Goodfellows · Employee Relations",
+    "year": "2024 to 2025",
+    "org": "Goodfellows India",
+    "problem": "Intern cohorts were routinely leaving at the end of fixed six-month stints.",
+    "did": "Headed employee relations and co-ran an initiative with the Head of HR pairing regular one-on-ones with structured reflection journals.",
+    "moved": "The following year’s dashboard showed that 40% of interns due to leave at the end of their six-month internship chose to extend.",
+    "tags": [
+      "Employee Relations",
+      "Engagement Initiative",
+      "One-on-Ones"
+    ],
+    "lenses": [
+      "all",
+      "hrbp",
+      "analytics"
+    ],
+    "url": "",
+    "links": [],
+    "task": "Understand employee concerns and support intern engagement.",
+    "narrative": [
+      "At Goodfellows, interns routinely left after their fixed six-month stints. As part of employee relations, I worked with the Head of HR on regular one-on-ones and structured reflection journals to understand concerns and strengthen engagement. The following year's dashboard showed that 40% of interns due to leave at the end of their six-month internship chose to extend."
+    ]
+  },
+  "motivation-study": {
+    "title": "What Motivates Young Startup Talent",
+    "badge": "Primary Quantitative Research · KC College",
+    "year": "2025",
+    "org": "KC College (Primary Research Study)",
+    "problem": "Early startups often rely on assumptions about what engages young professionals.",
+    "did": "Designed and conducted a study of 75 respondents aged 18–35 in Mumbai startups using Likert surveys, Pearson correlation, multiple regression and qualitative theme coding.",
+    "moved": "Intrinsic motivation showed R = 0.5135 (R² = 26.37%, p < 0.00001) compared with extrinsic motivation at R = 0.2891 (R² = 8.36%). Recognition (51%), career growth (47%) and work-life balance (41%) emerged as leading themes. These are associations, not causal effects.",
+    "tags": [
+      "People Analytics",
+      "Linear Regression",
+      "75 Respondents"
+    ],
+    "lenses": [
+      "all",
+      "analytics",
+      "hrbp"
+    ],
+    "url": "Ashwini_Pillai_75_Respondent_Study.pdf",
+    "links": [
+      {
+        "label": "Read Full 92-Page Study PDF ↗",
+        "href": "Ashwini_Pillai_75_Respondent_Study.pdf"
+      }
+    ],
+    "task": "Investigate associations between intrinsic and extrinsic motivation and engagement.",
+    "narrative": [
+      "Investigated what motivates young professionals in Mumbai startups through a primary mixed-method study of 75 respondents aged 18–35. To examine assumptions about engagement, I designed Likert-scale surveys, ran Pearson correlation and multiple regression analyses, and coded qualitative responses.",
+      "Intrinsic motivation had a stronger association with engagement (R = 0.5135; R² = 26.37%; p < 0.00001) than extrinsic motivation (R = 0.2891; R² = 8.36%). Recognition (51%), career growth (47%) and work-life balance (41%) emerged as leading themes. These are associations, not causal effects."
+    ]
+  },
+  "think-school-org": {
+    "title": "Reporting Lines & Core HR Systems",
+    "badge": "Think School · Org Design & Systems",
+    "year": "Jan to Apr 2026",
+    "org": "Think School",
+    "problem": "A fast-moving 15-member startup lacked formal reporting clarity and written competency rubrics.",
+    "did": "Developed team design, reporting structures, competency frameworks, skill-based assessments and HR workflows.",
+    "moved": "Established reporting structures and repeatable HR systems for the team.",
+    "tags": [
+      "Org Design",
+      "Reporting Lines",
+      "Core HR Systems"
+    ],
+    "lenses": [
+      "all",
+      "org",
+      "hrbp"
+    ],
+    "url": "",
+    "links": [],
+    "task": "Work with the founders to establish foundational people systems.",
+    "narrative": [
+      "Established reporting structures and foundational HR systems for Think School's 15-member startup team. As roles evolved across Product, Marketing and Operations, I worked directly with founders to clarify team design and ownership, build competency frameworks and skill-based assessments, and develop performance management workflows and core HR processes aligned with workforce planning."
+    ]
+  },
+  "goodfellows-handbook": {
+    "title": "Handbook, KPI Frameworks, SOPs & MIS Systems",
+    "badge": "Goodfellows · People Systems",
+    "year": "2024 to 2025",
+    "org": "Goodfellows India",
+    "problem": "Growing teams needed clear expectations, policies and consistent people processes.",
+    "did": "Authored the employee handbook, HR policies, SOPs, KPI frameworks, review systems, HR MIS dashboards and team design frameworks.",
+    "moved": "Delivered a unified people documentation and KPI review framework.",
+    "tags": [
+      "Staff Handbook",
+      "KPI Frameworks",
+      "SOPs",
+      "HR MIS Dashboards"
+    ],
+    "lenses": [
+      "all",
+      "org",
+      "hrbp"
+    ],
+    "url": "",
+    "links": [],
+    "task": "Standardise documentation and performance reviews across departments.",
+    "narrative": [
+      "Created a unified people documentation and KPI review framework for Goodfellows as its teams grew across nine departments. I authored the employee handbook, HR policies, SOPs and performance framework, and built KPI review systems, HR MIS dashboards and team design frameworks to standardise expectations and support evidence-informed performance decisions for 45–75 staff."
+    ]
+  },
+  "piece-by-piece": {
+    "title": "Piece by Piece · Collaborative Mystery Game",
+    "badge": "Side Build · Live Game",
+    "year": "2026",
+    "org": "Live Interactive Build",
+    "problem": "I explored how communication could drive a collaborative mystery experience.",
+    "did": "Designed game mechanics, dialogue flow and live interactive state.",
+    "moved": "Shipped a playable game on AI Studio.",
+    "tags": [
+      "Game Design",
+      "UX",
+      "Interactive"
+    ],
+    "lenses": [
+      "all"
+    ],
+    "url": "https://piece-by-piece.ai.studio/",
+    "links": [
+      {
+        "label": "Play Piece by Piece ↗",
+        "href": "https://piece-by-piece.ai.studio/"
+      }
+    ],
+    "task": "Create an interactive asymmetric mystery game.",
+    "narrative": [
+      "Designed and shipped Piece by Piece, a playable collaborative mystery game on AI Studio, to explore how a digital product could encourage people to put their phones down and talk to each other. I developed the game mechanics, dialogue flow and live interactive state so face-to-face communication and listening are central to advancing the story."
+    ]
+  },
+  "nxt-ai": {
+    "title": "NXT · Executive Intelligence Interface",
+    "badge": "Side Build · Work in Progress",
+    "year": "2026",
+    "org": "Product Experiment",
+    "problem": "I was exploring how executive workflows could support operational clarity.",
+    "did": "Designed and shipped live interface iterations.",
+    "moved": "The product is live and continues to evolve.",
+    "tags": [
+      "Product Build",
+      "Work in Progress"
+    ],
+    "lenses": [
+      "all"
+    ],
+    "url": "https://nxt-ai.me/",
+    "links": [
+      {
+        "label": "Open nxt-ai.me ↗",
+        "href": "https://nxt-ai.me/"
+      }
+    ],
+    "task": "Prototype an executive intelligence interface.",
+    "narrative": [
+      "Designed and shipped live iterations of NXT, an executive intelligence interface, to explore how executive workflows might support operational clarity. The product is live and remains a work in progress."
+    ]
+  },
+  "local-lens": {
+    "title": "LocalLens India · Travel & Discovery Planner",
+    "badge": "Side Build · Shipped",
+    "year": "2026",
+    "org": "Web Product",
+    "problem": "I wanted to spotlight lesser-known places and custom routes.",
+    "did": "Designed curated city flows and responsive itinerary cards.",
+    "moved": "Shipped the LocalLens India web app.",
+    "tags": [
+      "Product Design",
+      "Travel",
+      "Web App"
+    ],
+    "lenses": [
+      "all"
+    ],
+    "url": "https://local-lens-india-me.lovable.app/",
+    "links": [
+      {
+        "label": "Open LocalLens India ↗",
+        "href": "https://local-lens-india-me.lovable.app/"
+      }
+    ],
+    "task": "Create a local-first travel discovery experience.",
+    "narrative": [
+      "Shipped LocalLens India, a local-first travel discovery planner designed to spotlight lesser-known places and custom routes. I developed curated city flows and responsive itinerary cards to make it easier to explore a destination."
+    ]
+  },
+  "beyond-stage": {
+    "title": "Public Speaking & Live Hosting",
+    "badge": "Beyond Work · Stage",
+    "year": "Ongoing",
+    "org": "Stage & Events",
+    "problem": "I have taken on speaking and hosting opportunities on campus and on stage.",
+    "did": "Hosted events, moderated panels and took part in public speaking.",
+    "moved": "Built experience leading rooms and engaging live audiences.",
+    "tags": [
+      "Public Speaking",
+      "Hosting",
+      "Moderation"
+    ],
+    "lenses": [
+      "all"
+    ],
+    "img": "assets/me/candid-3-stage.jpg",
+    "url": "",
+    "links": [],
+    "task": "Communicate clearly and facilitate live events.",
+    "narrative": [
+      "I have developed my public speaking and live hosting experience through campus and stage opportunities, hosting events and moderating panels. Leading rooms and engaging audiences has helped me build confidence in communicating clearly and facilitating conversations."
+    ]
+  },
+  "beyond-running": {
+    "title": "Wesness 5K & Athletics",
+    "badge": "Beyond Work · Sports",
+    "year": "School & College",
+    "org": "Sports & Endurance",
+    "problem": "I participated in competitive sports throughout school and college.",
+    "did": "Competed in shot put, discus, netball and basketball, and completed the Wesness 5K.",
+    "moved": "Won KC College gold in shot put and discus, earned district and state medals and served as school basketball Vice Captain.",
+    "tags": [
+      "Wesness 5K",
+      "Shot Put & Discus Gold",
+      "Netball & Basketball"
+    ],
+    "lenses": [
+      "all"
+    ],
+    "img": "assets/me/candid-1-running.jpg",
+    "url": "",
+    "links": [],
+    "task": "Develop athletic skill, endurance and team discipline.",
+    "narrative": [
+      "My sporting journey spans district- and state-level shot put and discus medals, gold in both events at KC College, representation of Kollam district at Kerala State Sub-Junior Netball, school basketball Vice Captain and completing the Wesness 5K. Across individual and team sports, I have pursued athletic skill, endurance and team discipline."
+    ]
+  },
+  "beyond-dance": {
+    "title": "Kala · Classical Dance & Stage Craft",
+    "badge": "Beyond Work · Arts",
+    "year": "Ongoing",
+    "org": "Bharatanatyam & Theatre",
+    "problem": "Classical dance and theatre have been a long-running part of my life.",
+    "did": "Trained in Bharatanatyam, performed on stage and participated in acting and cultural showcases.",
+    "moved": "Sustained an artistic practice across dance and theatre.",
+    "tags": [
+      "Bharatanatyam",
+      "Acting",
+      "Cultural Awards"
+    ],
+    "lenses": [
+      "all"
+    ],
+    "img": "assets/me/candid-2-bharatanatyam.jpg",
+    "url": "",
+    "links": [],
+    "task": "Develop artistic expression and stage craft.",
+    "narrative": [
+      "Years of Bharatanatyam training and stage performance have shaped my artistic practice. Beyond classical dance, I have explored acting, theatre, music and cultural showcases, earning cultural awards and developing my creative expression."
+    ]
+  },
+  "employer-brand-strategy": {
+    "title": "Employer Brand Strategy",
+    "badge": "Think School · Goodfellows",
+    "org": "Think School and Goodfellows",
+    "year": "2024–2026",
+    "problem": "I worked on talent attraction across Think School and Goodfellows.",
+    "did": "Worked on employer-branding strategy across Think School and Goodfellows alongside hiring communications.",
+    "moved": "Contributed employer-branding work to the talent-attraction effort.",
+    "tags": [
+      "Talent Attraction",
+      "Employer Branding"
+    ],
+    "lenses": [
+      "all",
+      "hrbp"
+    ],
+    "links": [],
+    "url": "",
+    "task": "Present the organisations as places to work as part of talent attraction.",
+    "narrative": [
+      "At Think School and Goodfellows, I worked on how the organisations presented themselves to prospective employees. Alongside LinkedIn hiring communications, I contributed to their employer-brand positioning to support talent attraction in early-stage teams."
+    ]
+  },
+  "edu-lrt": {
+    "title": "Shree L.R. Tiwari Degree College · BMS",
+    "badge": "2022 to 2023",
+    "year": "2022 to 2023",
+    "org": "Shree L.R. Tiwari Degree College",
+    "tags": [
+      "Bachelor of Management Studies",
+      "Class Representative",
+      "Assistant Contingent Leader"
+    ],
+    "links": [],
+    "url": "",
+    "lenses": [
+      "all"
+    ],
+    "narrative": [
+      "I began my Bachelor of Management Studies in 2022 at Shree L.R. Tiwari Degree College, before continuing at KC College in 2023. As Class Representative and Assistant Contingent Leader, I led engagement initiatives for a 40-member BMS contingent, contributing to the Best Department of the Year recognition."
+    ]
   }
+};
 
-  hubTabs.forEach((btn) => {
-    btn.addEventListener("click", () => setHubTab(btn.getAttribute("data-hub-tab")));
-  });
-
-  let currentMode = "hr";
-  let currentLens = "all";
-
-  function selectMode(mode) {
-    currentMode = mode === "generalist" ? "generalist" : "hr";
-
-    // HR Generalist opens Org Design & Systems first; HR opens Top 5 Releases
-    setHubTab(currentMode === "generalist" ? "org" : "releases");
-
-    if (heroModeBadge) {
-      heroModeBadge.textContent = currentMode === "generalist" ? "Track: HR Generalist" : "Track: HR";
-    }
-    if (navAvatar) {
-      navAvatar.className = "mini-avatar " + (currentMode === "generalist" ? "mini-avatar--gen" : "mini-avatar--hr");
-    }
-
-    document.querySelectorAll(".mode-chip[data-select-mode]").forEach((btn) => {
-      btn.classList.toggle("is-active", btn.getAttribute("data-select-mode") === currentMode);
-    });
-
-    if (gate) gate.classList.add("is-hidden");
-    showToast(currentMode === "generalist" ? "Track: HR Generalist" : "Track: HR");
-  }
-
-  document.querySelectorAll("[data-select-mode]").forEach((btn) => {
-    btn.addEventListener("click", () => selectMode(btn.getAttribute("data-select-mode")));
-  });
-
-  const LENS_STYLES = {
-    all: {
-      pill: "All Experience",
-      synopsis:
-        "I turn messy people problems into clear HR systems, structured hiring pipelines, and people-first cultures.",
-    },
-    hrbp: {
-      pill: "HRBP & Culture",
-      synopsis:
-        "Highlighting people partnering, employee relations, onboarding, and culture-building across roles.",
-    },
-    analytics: {
-      pill: "People Analytics",
-      synopsis:
-        "Highlighting recruitment funnel diagnostics, HR dashboards, and quantitative people research.",
-    },
-    org: {
-      pill: "Org Design",
-      synopsis:
-        "Highlighting reporting lines, core HR systems, SOPs, and team design from zero.",
-    },
-  };
-
-  function applyLensFilter(lens) {
-    currentLens = LENS_STYLES[lens] ? lens : "all";
-    const cfg = LENS_STYLES[currentLens];
-    if (heroSynopsis) heroSynopsis.textContent = cfg.synopsis;
-    if (heroFocusPill) heroFocusPill.textContent = cfg.pill;
-
-    if (currentLens === "analytics") setHubTab("analytics");
-    else if (currentLens === "org") setHubTab("org");
-
-    document.querySelectorAll("[data-lens-chip]").forEach((chip) => {
-      chip.classList.toggle("is-active", chip.getAttribute("data-lens-chip") === currentLens);
-    });
-
-    document.querySelectorAll(".card[data-show]").forEach((card) => {
-      const s = TITLES[card.getAttribute("data-show")];
-      if (!s) return;
-      card.style.opacity = currentLens === "all" || s.lenses.includes(currentLens) ? "1" : "0.4";
-    });
-  }
-
-  document.querySelectorAll("[data-lens-chip]").forEach((chip) => {
-    chip.addEventListener("click", () => applyLensFilter(chip.getAttribute("data-lens-chip")));
-  });
-
+  const gate = null;
   // 3. Header Scroll + Tabs + Home Wordmark Return + Search + Jump Menu
   const header = document.getElementById("nfHeader");
   window.addEventListener(
@@ -532,12 +705,13 @@
   const searchToggleBtn = document.getElementById("searchToggleBtn");
   const searchInput = document.getElementById("searchInput");
 
+  let activeView = "home";
   function setNavTab(target) {
+    activeView = target;
+    if (target === "mylist") document.getElementById("profileMenu")?.classList.remove("is-open");
     document.body.classList.remove("quick-mode");
     navTabs.forEach((t) => t.classList.toggle("is-active", t.getAttribute("data-nav-tab") === target));
 
-    if (target === "analytics") setHubTab("analytics");
-    else if (target === "hr" && currentMode === "generalist") setHubTab("org");
 
     rows.forEach((row) => {
       const tabs = (row.getAttribute("data-row-tab") || "").split(" ");
@@ -556,7 +730,7 @@
     tab.addEventListener("click", () => {
       const target = tab.getAttribute("data-nav-tab");
       setNavTab(target);
-      window.scrollTo({ top: target === "home" ? 0 : 420, behavior: RM ? "auto" : "smooth" });
+      if(target === "mylist") myListRow?.scrollIntoView({behavior: RM ? "auto" : "smooth",block:"start"}); else window.scrollTo({ top: target === "home" ? 0 : 420, behavior: RM ? "auto" : "smooth" });
     });
   });
 
@@ -567,7 +741,7 @@
       e.preventDefault();
       closeInfoModal();
       closePlayer();
-      if (notifMenu) notifMenu.classList.remove("is-open");
+      if (notifMenu) { notifMenu.classList.remove("is-open"); notifBtn?.setAttribute("aria-expanded","false"); }
       if (profileMenu) profileMenu.classList.remove("is-open");
       if (gate) gate.classList.add("is-hidden");
       if (searchWrap) searchWrap.classList.remove("is-open");
@@ -607,6 +781,7 @@
         : card.textContent.toLowerCase();
       card.classList.toggle("is-filtered-out", !hay.includes(query));
     });
+    document.dispatchEvent(new CustomEvent("portfolio-search", {detail:query}));
   }
 
   const notifBtn = document.getElementById("notifBtn");
@@ -619,13 +794,13 @@
     notifBtn.addEventListener("click", (e) => {
       e.stopPropagation();
       if (profileMenu) profileMenu.classList.remove("is-open");
-      notifMenu.classList.toggle("is-open");
+      notifMenu.classList.toggle("is-open"); notifBtn.setAttribute("aria-expanded",String(notifMenu.classList.contains("is-open")));
     });
   }
   if (profileMenuBtn && profileMenu) {
     profileMenuBtn.addEventListener("click", (e) => {
       e.stopPropagation();
-      if (notifMenu) notifMenu.classList.remove("is-open");
+      if (notifMenu) { notifMenu.classList.remove("is-open"); notifBtn?.setAttribute("aria-expanded","false"); }
       profileMenu.classList.toggle("is-open");
     });
   }
@@ -638,9 +813,10 @@
   }
 
   document.querySelectorAll("[data-jump-target]").forEach((btn) => {
-    btn.addEventListener("click", () => {
+    btn.addEventListener("click", (event) => {
+      event.preventDefault();
       const targetId = btn.getAttribute("data-jump-target");
-      if (notifMenu) notifMenu.classList.remove("is-open");
+      if (notifMenu) { notifMenu.classList.remove("is-open"); notifBtn?.setAttribute("aria-expanded","false"); }
       setNavTab("home");
       const el = document.getElementById(targetId);
       if (el) el.scrollIntoView({ behavior: RM ? "auto" : "smooth", block: "start" });
@@ -648,7 +824,7 @@
   });
 
   document.addEventListener("click", () => {
-    if (notifMenu) notifMenu.classList.remove("is-open");
+    if (notifMenu) { notifMenu.classList.remove("is-open"); notifBtn?.setAttribute("aria-expanded","false"); }
     if (profileMenu) profileMenu.classList.remove("is-open");
   });
 
@@ -694,6 +870,7 @@
       const el = document.createElement("article");
       el.className = "card";
       el.setAttribute("data-open-modal", id);
+      el.tabIndex=0;
       el.innerHTML = `
         <div class="card-body">
           <span class="card-subtitle">${s.org}</span>
@@ -708,7 +885,7 @@
       myListTrack.appendChild(el);
     });
 
-    const activeTab = document.querySelector(".nf-tab.is-active")?.getAttribute("data-nav-tab");
+    const activeTab = activeView;
     if (activeTab === "home" || activeTab === "mylist") {
       myListRow.classList.toggle("is-hidden", shortlist.size === 0 && activeTab === "home");
     }
@@ -753,7 +930,7 @@
       return;
     }
 
-    if (e.target.closest("a")) return;
+    if (e.target.closest("a, [data-gallery]")) return;
 
     const modalTrigger = e.target.closest("[data-open-modal]");
     if (modalTrigger) {
@@ -769,6 +946,7 @@
   const mMeta = document.getElementById("mMeta");
   const mProblemWrap = document.getElementById("mProblemWrap");
   const mProblem = document.getElementById("mProblem");
+  const mTask = document.getElementById("mTask");
   const mDidWrap = document.getElementById("mDidWrap");
   const mDid = document.getElementById("mDid");
   const mMovedWrap = document.getElementById("mMovedWrap");
@@ -784,6 +962,7 @@
   const seasonEpisodes = document.getElementById("seasonEpisodes");
 
   let activeModalId = null;
+  let previousModalFocus = null;
 
   function renderOwnedEpisodes(s) {
     if (!modalEpisodesBar || !seasonEpisodes) return;
@@ -813,22 +992,17 @@
     const s = TITLES[id];
     if (!s || !infoModal) return;
     activeModalId = id;
+    previousModalFocus = document.activeElement;
     mTitle.textContent = s.title;
     mMeta.textContent = s.badge && s.badge.includes(s.year) ? s.badge : `${s.year} · ${s.badge}`;
 
-    if (mProblemWrap && mProblem) {
-      mProblem.textContent = s.problem || "";
-      mProblemWrap.style.display = s.problem ? "block" : "none";
-    }
-    if (mDidWrap && mDid) {
-      mDid.textContent = s.did || "";
-      mDidWrap.style.display = s.did ? "block" : "none";
-    }
-    if (mMovedWrap && mMoved) {
-      mMoved.textContent = s.moved || "";
-      mMovedWrap.style.display = s.moved ? "block" : "none";
-    }
-
+    const narrative = document.getElementById("mNarrative");
+    narrative.replaceChildren();
+    (s.narrative || [s.problem, s.task, s.did, s.moved].filter(Boolean)).forEach(text => {
+      const p=document.createElement("p"); p.textContent=text; narrative.append(p);
+    });
+    const galleryBtn=document.getElementById("mGallery");
+    if(galleryBtn){galleryBtn.hidden=!s.gallery;galleryBtn.dataset.gallery=s.gallery||"";galleryBtn.textContent=id==="edu-kc"?"View E-Cell photos":"View dropshipping challenge photos";}
     mTags.textContent = s.tags.join(", ");
     mOrg.textContent = s.org;
 
@@ -879,6 +1053,7 @@
     if (!infoModal) return;
     infoModal.classList.remove("is-open");
     infoModal.setAttribute("aria-hidden", "true");
+    if(previousModalFocus?.isConnected) previousModalFocus.focus({preventScroll:true});
   }
 
   if (mListBtn) {
@@ -904,119 +1079,7 @@
     });
   }
 
-  // 6. Reel Player
-  const REEL = [
-    {
-      ep: "Episode 1 of 4 · About Me & Think School",
-      title: "0-to-1 Hiring & Systems at Think School",
-      body: "250+ profiles screened across 6+ business functions, 50+ interviews, and 25 finalists shortlisted in 4 months via skill-based tests, alongside building core HR systems and reporting lines for a 15-member startup.",
-      img: "assets/me/headshot.jpg",
-      pct: 25,
-    },
-    {
-      ep: "Episode 2 of 4 · Goodfellows India",
-      title: "45 to 75+ Staff & Engagement Initiative",
-      body: "HR Executive (Apr to Dec 2025): supported 67% growth across 9 departments, 25 weekly interviews, 15 to 30 monthly onboardings, staff handbooks, KPIs, and SOPs. Next year's dashboard showed 40% of interns due to leave after their 6-month stint chose to extend.",
-      img: "assets/me/candid-3-stage.jpg",
-      pct: 50,
-    },
-    {
-      ep: "Episode 3 of 4 · Analytics & Research",
-      title: "ISB Analytics & 75-Respondent Study",
-      body: "3 recruitment dashboards built at Goodfellows (2nd week after joining, mid-tenure, and end of 2025), ISB Applied Business Analytics (95.43%), and KC College 75-respondent research (R = 0.5135 intrinsic vs R = 0.2891 extrinsic).",
-      img: "assets/me/headshot.jpg",
-      pct: 75,
-    },
-    {
-      ep: "Episode 4 of 4 · Beyond Work",
-      title: "Stage, Athletics & Kala",
-      body: "Founding VP of the Masters' Union HROS Club alongside Wesness 5K finishing, school/college athletics gold, live stage hosting, and Bharatanatyam.",
-      img: "assets/me/candid-1-running.jpg",
-      pct: 100,
-    },
-  ];
-
-  const playerModal = document.getElementById("playerModal");
-  const closePlayerBtn = document.getElementById("closePlayerBtn");
-  const playerEp = document.getElementById("playerEp");
-  const playerTitle = document.getElementById("playerTitle");
-  const playerBody = document.getElementById("playerBody");
-  const playerImg = document.getElementById("playerImg");
-  const playerFill = document.getElementById("playerFill");
-  const playerPrev = document.getElementById("playerPrev");
-  const playerNext = document.getElementById("playerNext");
-  let reelIdx = 0;
-
-  function renderPlayer() {
-    const r = REEL[reelIdx];
-    playerEp.textContent = r.ep;
-    playerTitle.textContent = r.title;
-    playerBody.textContent = r.body;
-    playerImg.src = r.img;
-    playerImg.alt = r.title;
-    playerFill.style.width = r.pct + "%";
-  }
-
-  function openPlayer() {
-    reelIdx = 0;
-    renderPlayer();
-    playerModal.classList.add("is-open");
-    playerModal.setAttribute("aria-hidden", "false");
-    closePlayerBtn.focus();
-  }
-
-  function closePlayer() {
-    if (!playerModal) return;
-    playerModal.classList.remove("is-open");
-    playerModal.setAttribute("aria-hidden", "true");
-  }
-
-  document.querySelectorAll("[data-play-reel]").forEach((b) => {
-    b.addEventListener("click", (e) => {
-      e.stopPropagation();
-      openPlayer();
-    });
-  });
-
-  if (playerNext) {
-    playerNext.addEventListener("click", () => {
-      reelIdx = (reelIdx + 1) % REEL.length;
-      renderPlayer();
-    });
-  }
-  if (playerPrev) {
-    playerPrev.addEventListener("click", () => {
-      reelIdx = (reelIdx - 1 + REEL.length) % REEL.length;
-      renderPlayer();
-    });
-  }
-  if (closePlayerBtn) closePlayerBtn.addEventListener("click", closePlayer);
-  if (playerModal) {
-    playerModal.addEventListener("click", (e) => {
-      if (e.target === playerModal) closePlayer();
-    });
-  }
-
-  // 7. Panel Q&A
-  const QA_ANSWERS = {
-    ep1: "The work found me before the title did. At Think School I helped set up core HR systems and reporting lines for a 15-member startup. At Goodfellows I built 3 recruitment dashboards and authored the employee handbook, KPI frameworks, and SOPs myself. Masters' Union is me matching the degree to the work I already do.",
-    ep2: "At Goodfellows, hiring produced interview notes at every step, but nobody knew where good candidates dropped out. I built 3 recruitment dashboards to map stage conversions and weight rejection reasons, and co-ran an intern reflection journal and one-on-ones initiative with the Head of HR where 40% of interns due to leave after their 6-month stint chose to extend.",
-    ep3: "Two ways. At Goodfellows, 3 recruitment dashboards tracking conversion by stage and rejection reasons across hiring cycles. In my KC College study, 75 respondents aged 18 to 35 in Mumbai startups: Likert surveys, Pearson correlation (R = 0.5135 intrinsic vs R = 0.2891 extrinsic), multiple regression, and theme coding (association, not causality).",
-    ep4: "Listen first so I understand the human context before drafting rules. Isolate the real leak under the first symptom using stage data and honest check-ins. Ship lightweight, clear systems with numbers attached so teams decide with evidence instead of guesswork.",
-    ep5: "Five plain rules: get close to the people first; find the real problem under the first one; use structure to help people thrive, not control them; let data settle arguments; make it fun, then make it work.",
-  };
-
-  const qaRows = document.querySelectorAll("[data-qa-ep]");
-  const qaActiveAns = document.getElementById("qaActiveAns");
-  qaRows.forEach((row) => {
-    row.addEventListener("click", () => {
-      qaRows.forEach((r) => r.classList.remove("is-active"));
-      row.classList.add("is-active");
-      const key = row.getAttribute("data-qa-ep");
-      if (qaActiveAns && QA_ANSWERS[key]) qaActiveAns.textContent = QA_ANSWERS[key];
-    });
-  });
-
+  function closePlayer() {}
   // 8. Copy Email & Escape
   function copyEmail() {
     if (navigator.clipboard && navigator.clipboard.writeText) {
@@ -1031,9 +1094,10 @@
   if (copyConnectBtn) copyConnectBtn.addEventListener("click", copyEmail);
 
   document.addEventListener("keydown", (e) => {
-    if (e.key === "Escape") {
+    if (e.key === "Escape" && !document.querySelector("dialog[open]")) {
       closeInfoModal();
       closePlayer();
     }
   });
 })();
+
